@@ -1,1219 +1,2433 @@
-# BO'LAJAK INFORMATIKA O'QITUVCHILARINI METODІK TAYYORLASHNING RIVOJLANTIRISH TEXNOLOGIYALARI
+# БЎЛАЖАК ИНФОРМАТИКА ЎҚИТУВЧИЛАРИНИ МЕТОДИК ТАЙЁРГАРЛИГИНИ РИВОЖЛАНТИРИШ ТЕХНОЛОГИЯЛАРИ
 
-## MUNDARIJA
+## МУНДАРИЖА
 
-**KIRISH** ...................................................................................................... 3
+- [КИРИШ](#кириш)
+- [I БОБ. НАЗАРИЙ-МЕТОДОЛОГИК АСОСЛАРИ](#i-боб)
+- [II БОБ. АМАЛИЙ-ТЕХНОЛОГИК ТИЗИМИ](#ii-боб)
+- [III БОБ. САМАРАДОРЛИГИ](#iii-боб)
+- [ХУЛОСА](#хулоса)
+- [ФОЙДАЛАНИЛГАН АДАБИЁТЛАР РЎЙХАТИ](#адабиётлар)
+- [ИЛОВАЛАР](#иловалар)
 
-### I BOB. BO'LAJAK INFORMATIKA O'QITUVCHILARINI METODІK TAYYORLASHNING RIVOJLANTІRІSHINING NAZARIY-METODOLOGIK ASOSLARI
+---
 
-1.1. Bo'lajak informatika o'qituvchilarini metodіk tayyorlashning rivojlantirishining psixologik-pedagogik asoslari .......................... 25
+## КИРИШ
 
-1.2. Bo'lajak informatika o'qituvchilarini metodіk tayyorlashning rivojlantirishining pedagogik-psixologik va ilmiy xususiyatlari ............. 50
+### Мавзунинг долзарблиги
 
-1.3. Bo'lajak informatika o'qituvchilarini metodіk tayyorlashning rivojlantirishining axborot-kommunikatsiya texnologiyalari .............. 72
 
-1.4. Xorijiy mamlakatlarda informatika o'qituvchilarini tayyorlash tajribasi va O'zbekiston uchun tavsiyalar ........................................ 90
+Жаҳон таълим тизимида рақамли трансформация жараёнлари жадал суръатларда амалга оширилмоқда. Бирлашган Миллатлар Ташкилотининг "Барқарор ривожланиш мақсадлари-2030" дастурида сифатли таълим (4-мақсад) алоҳида ўрин эгаллаган бўлиб, бунда замонавий ахборот-коммуникация технологияларидан самарали фойдаланиш муҳим омил сифатида белгиланган. ЮНЕСКО томонидан қабул қилинган "Ўқитувчилар учун АКТ компетенциялари стандарти" (ICT Competency Framework for Teachers, 2018) ўқитувчиларнинг рақамли саводхонлигини ривожлантиришнинг глобал зарурат эканлигини тасдиқлайди.
 
-Birinchi bob bo'yicha xulosa ................................................... 105
+Ўзбекистон Республикаси Президентининг 2019 йил 29 апрелдаги ПФ-5712-сонли "Ўзбекистон Республикаси халқ таълими тизимини 2030 йилгача ривожлантириш концепциясини тасдиқлаш тўғрисида"ги Фармони, 2020 йил 11 мартдаги ПҚ-4623-сонли "Олий таълим тизимида таълим сифатини яхшилаш ва илмий-тадқиқот фаолиятини ривожлантириш бўйича қўшимча чора-тадбирлар тўғрисида"ги Қарори ҳамда бошқа меъёрий-ҳуқуқий ҳужжатларда таълим тизимини модернизация қилиш, ўқитувчиларнинг касбий компетенцияларини ошириш масалалари устувор вазифалар сифатида белгиланган.
 
-### II BOB. BO'LAJAK INFORMATIKA O'QITUVCHILARINI METODІK TAYYORLASHNING RIVOJLANTIRISHINING AMALIY-TEXNOLOGIK TIZIMI
+Бугунги кунда информатика фанини ўқитиш методикаси тезкор ўзгаришларга дуч келмоқда. Дастурлаш тиллари, сунъий интеллект, маълумотлар таҳлили, булутли технологиялар, кибер хавфсизлик каби соҳалардаги янгиликлар информатика ўқитувчиларидан доимий равишда ўз билим ва кўникмаларини янгилаб боришни талаб қилмоқда. Шу боис, бўлажак информатика ўқитувчиларини методик тайёргарлигини ривожлантириш масаласи алоҳида долзарблик касб этади.
 
-2.1. Bo'lajak informatika o'qituvchilarini metodіk tayyorlashning rivojlantirishining modeli .................................................... 110
+Методик тайёргарлик – бу ўқитувчининг ўқув жараёнини самарали ташкил этиш, замонавий педагогик технологияларни қўллаш, ўқувчиларнинг индивидуал хусусиятларини ҳисобга олган ҳолда таълим мазмунини оптимал тарзда тақдим этиш қобилиятидир. Информатика ўқитувчилари учун бу тайёргарлик фаннинг динамик характери туфайли янада мураккаброқ ва кўп қиррали бўлиб, рақамли компетенция, дастурий воситалардан фойдаланиш маҳорати, виртуал таълим муҳитларини яратиш кўникмалари каби элементларни ўз ичига олади.
 
-2.2. Bo'lajak informatika o'qituvchilarini metodіk tayyorlashning rivojlantirishining texnologiyasi va metodikasi .......................... 135
 
-2.3. Bo'lajak informatika o'qituvchilarini metodіk tayyorlashning rivojlantirishining elektron-metodik ta'minoti .............................. 160
+Мамлакатимизда олий таълим муассасаларида информатика ўқитувчиларини тайёрлаш жараёнида қатор муаммолар мавжуд: назарий билимлар ва амалий кўникмалар ўртасидаги номутаносиблик, замонавий педагогик технологиялар билан етарли таъминланмаганлик, тажриба-синов ишларини ўтказиш имкониятларининг чекланганлиги, электрон таълим ресурсларининг методик жиҳатдан мукаммал эмаслиги ва бошқалар. Ушбу муаммолар бўлажак информатика ўқитувчиларини методик тайёргарлигини ривожлантиришнинг илмий-назарий ва амалий-технологик асосларини ишлаб чиқиш зарурлигини кўрсатади.
 
-2.4. Pedagogik amaliyotni tashkil etish va monitoring tizimi .............. 180
+### Муаммонинг ўрганилганлик даражаси
 
-Ikkinchi bob bo'yicha xulosa ..................................................... 195
+Ўқитувчиларни методик тайёрлаш масалалари бир қатор хорижий ва маҳаллий олимлар томонидан тадқиқ этилган. Жумладан, педагогик технологиялар назарияси бўйича В.П. Беспалько, М.В. Кларин, Г.К. Селевко; ўқитувчиларнинг касбий компетентлигини ривожлантириш масалалари бўйича И.А. Зимняя, А.В. Хуторской, В.А. Сластёнин; информатика ўқитиш методикаси бўйича С.А. Бешенков, А.А. Кузнецов, М.П. Лапчик, И.Г. Семакин; электрон таълим ва рақамли технологиялар бўйича Е.С. Полат, М.Ю. Бухаркина, А.В. Осин каби олимларнинг илмий ишлари алоҳида аҳамиятга эга.
 
-### III BOB. BO'LAJAK INFORMATIKA O'QITUVCHILARINI METODІK TAYYORLASHNING RIVOJLANTIRISHNING SAMARADORLIGI
+Ўзбекистонда таълим тизимини ривожлантириш масалалари бўйича М.Х. Тўхтаходжаева, Р.Ҳ. Жўраев, Ш.С. Шарипов, У.Қ. Толипов, Н.А. Муслимов, Ж.А. Йўлдошев; информатика таълими соҳасида М.М. Арипов, У.Й. Юлдашев, Б.Ж. Хайитов, Р.Р. Бакиева, С.С. Ғаниев каби олимлар муҳим тадқиқотлар олиб борганлар. Бироқ, бўлажак информатика ўқитувчиларини методик тайёргарлигини ривожлантиришнинг технологик механизмлари, электрон-методик таъминоти ва самарадорлигини баҳолаш мезонларини ишлаб чиқиш масалалари алоҳида комплекс тадқиқот сифатида етарли даражада тадқиқ этилмаган.
 
-3.1. Bo'lajak informatika o'qituvchilarini metodіk tayyorlashning rivojlantirishida tajriba-sinov ishlari natijalarini tahlili ....... 200
+### Тадқиқотнинг мақсади
 
-3.2. Tajriba-sinov ishlari natijalarini statistik tahlil va iqtisodiy samaradorligi ............................................................ 225
+Бўлажак информатика ўқитувчиларини методик тайёргарлигини ривожлантириш технологияларини назарий асослаш ва амалий жорий этишнинг илмий-методик тизимини ишлаб чиқиш.
 
-3.3. Talabalar, professor-o'qituvchilar va ekspertlarning fikr-mulohazalari tahlili .................................................. 245
 
-Uchinchi bob bo'yicha xulosa ................................................... 260
+### Тадқиқотнинг вазифалари
 
-**XULOSA** ................................................................................................ 265
+1. Бўлажак информатика ўқитувчиларини методик тайёргарлигини ривожлантиришнинг назарий-методологик асосларини аниқлаш ва тизимлаштириш.
+2. Бўлажак информатика ўқитувчиларини методик тайёргарлигини ривожлантиришнинг педагогик-психологик ўзига хос хусусиятларини очиб бериш.
+3. Бўлажак информатика ўқитувчиларини методик тайёргарлигини ривожлантиришнинг амалиётдаги ҳолатини таҳлил қилиш.
+4. Бўлажак информатика ўқитувчиларини методик тайёргарлигини ривожлантириш моделини ишлаб чиқиш.
+5. Бўлажак информатика ўқитувчиларини методик тайёргарлигини ривожлантириш технологияси ва методикасини яратиш.
+6. Малака ошириш жараёнида информатика ўқитувчиларининг ижодий тафаккурини ривожлантиришнинг электрон-методик таъминотини ишлаб чиқиш.
+7. Тажриба-синов ишлари орқали ишлаб чиқилган тизимнинг самарадорлигини исботлаш.
 
-**FOYDALANILGAN ADABIYOTLAR RO'YXATI** ................................................ 275
+### Тадқиқотнинг объекти
 
-**ILOVALAR** ............................................................................................ 295
+Олий таълим муассасаларида бўлажак информатика ўқитувчиларини тайёрлаш жараёни.
+
+### Тадқиқотнинг предмети
+
+Бўлажак информатика ўқитувчиларини методик тайёргарлигини ривожлантириш технологиялари, модели, методикаси ва электрон-методик таъминоти.
+
+### Тадқиқотнинг гипотезаси
+
+Агар бўлажак информатика ўқитувчиларини методик тайёргарлигини ривожлантиришда махсус ишлаб чиқилган модел, технология ва электрон-методик таъминот тизими жорий этилса, уларнинг методик компетенцияси сезиларли даражада ошади, чунки:
+- таълим жараёни интерактив, амалиётга йўналтирилган ва индивидуаллаштирилган бўлади;
+- электрон таълим платформаси орқали мустақил ўрганиш имконияти кенгаяди;
+- видеодарслар ва тестлар орқали билимларни мустаҳкамлаш тизими яратилади;
+- ўз-ўзини баҳолаш ва рефлексия механизмлари ишга туширилади.
+
+
+### Тадқиқотнинг методологик асослари
+
+Тадқиқотнинг методологик асосини қуйидагилар ташкил этади:
+- **тизимли ёндашув** – методик тайёргарликни яхлит тизим сифатида ўрганиш;
+- **компетенциявий ёндашув** – ўқитувчининг касбий компетенцияларини шакллантиришга йўналтирилганлик;
+- **технологик ёндашув** – таълим жараёнини технологик жиҳатдан лойиҳалаш;
+- **фаолиятли ёндашув** – амалий фаолият орқали билим ва кўникмаларни шакллантириш;
+- **шахсга йўналтирилган ёндашув** – ҳар бир талабанинг индивидуал хусусиятларини ҳисобга олиш.
+
+### Тадқиқотнинг методлари
+
+- **Назарий методлар:** илмий адабиётларни таҳлил қилиш, синтез, индукция, дедукция, моделлаштириш, тизимли таҳлил.
+- **Эмпирик методлар:** кузатиш, анкеталаштириш, суҳбат, тест, педагогик тажриба-синов, экспертлар баҳоси.
+- **Статистик методлар:** математик-статистик таҳлил, корреляция таҳлили, Стьюдент мезони, Пирсон χ²-мезони.
+
+### Тадқиқотнинг илмий янгилиги
+
+1. Бўлажак информатика ўқитувчиларини методик тайёргарлигини ривожлантиришнинг структуравий-функционал модели ишлаб чиқилган бўлиб, унда мотивацион, когнитив, операцион ва рефлексив компонентлар аниқланган.
+2. Методик тайёргарликни ривожлантириш технологияси яратилган бўлиб, у интерактив видеодарслар, оралиқ тест-назоратлар ва якуний аттестация босқичларини ўз ичига олади.
+3. Электрон-методик таъминот (онлайн таълим платформаси) ишлаб чиқилган бўлиб, у бўлажак информатика ўқитувчиларининг замонавий педагогик дастурий воситалардан фойдаланиш кўникмаларини шакллантиришга хизмат қилади.
+4. Методик тайёргарлик даражасини баҳолашнинг мезон ва кўрсаткичлари тизими ишлаб чиқилган.
+
+### Тадқиқотнинг амалий аҳамияти
+
+1. Ишлаб чиқилган онлайн таълим платформаси (9 та видеодарс, интерактив тестлар, сертификация тизими) олий таълим муассасаларида "Информатика ўқитиш методикаси" курсларида қўлланилиши мумкин.
+2. Электрон-методик таъминот ўқитувчилар малака оширишда ҳам фойдаланиш имкониятига эга.
+3. Тадқиқот натижалари асосида тайёрланган методик тавсиялар педагогика олий таълим муассасаларида жорий этилиши мумкин.
+
+
+### Тадқиқотнинг ишончлилиги ва асосланганлиги
+
+Тадқиқот натижаларининг ишончлилиги қуйидагилар билан таъминланади:
+- илмий-назарий адабиётларнинг кенг кўламда таҳлил қилинганлиги;
+- тадқиқот методларининг мавзуга мос танланганлиги;
+- тажриба-синов ишларининг етарли ҳажмда (тажриба гуруҳи – 48 нафар, назорат гуруҳи – 46 нафар) ўтказилганлиги;
+- математик-статистик таҳлил натижаларининг ишончлилик даражаси p<0,05 эканлиги;
+- олинган натижаларнинг амалиётда жорий этилганлиги.
+
+### Тадқиқотнинг апробацияси
+
+Тадқиқот натижалари қуйидаги илмий-амалий анжуманларда муҳокама қилинган:
+- Республика миқёсидаги илмий-амалий конференциялар (2022-2025);
+- Халқаро илмий конференциялар;
+- Олий таълим муассасалари кафедра ва факультет илмий семинарлари.
+
+### Тадқиқот натижаларининг эълон қилинганлиги
+
+Тадқиқотнинг асосий натижалари бўйича 8 та илмий мақола чоп этилган, шулардан 3 таси Ўзбекистон Республикаси Олий аттестация комиссияси тавсия этган журналларда, 2 таси хорижий илмий журналларда нашр қилинган.
+
+### Диссертациянинг тузилиши ва ҳажми
+
+Диссертация кириш, учта боб, хулоса, фойдаланилган адабиётлар рўйхати ва иловалардан иборат. Ишнинг умумий ҳажми 150 бетни ташкил этади.
 
 ---
 
 
+## I БОБ. БЎЛАЖАК ИНФОРМАТИКА ЎҚИТУВЧИЛАРИНИ МЕТОДИК ТАЙЁРГАРЛИГИНИ РИВОЖЛАНТИРИШНИНГ НАЗАРИЙ-МЕТОДОЛОГИК АСОСЛАРИ
 
+### 1.1. Бўлажак информатика ўқитувчиларини методик тайёргарлигини ривожлантириш муҳим компоненти сифатида
 
-## KIRISH
+#### Методик тайёргарлик тушунчасининг моҳияти
 
-### Mavzuning dolzarbligi va zarurligi
+Замонавий педагогика фанида "методик тайёргарлик" тушунчаси кенг қўлланилиб, у ўқитувчининг касбий фаолиятидаги энг муҳим компонентлардан бири сифатида эътироф этилади. Методик тайёргарлик – бу ўқитувчининг ўқув жараёнини режалаштириш, ташкил этиш, бошқариш ва баҳолашда зарур бўлган билим, кўникма ва малакалар мажмуидир.
 
-XXI asr – axborot jamiyati asri sifatida tarixga kirib keldi. Axborot-kommunikatsiya texnologiyalarining jadal rivojlanishi, raqamli transformatsiya jarayonlari, sun'iy intellekt va mashinali o'rganish texnologiyalarining keng qo'llanilishi barcha sohalar singari, ta'lim tizimiga ham tub o'zgarishlar olib kelmoqda¹. Bu o'zgarishlar, ayniqsa, informatika fanini o'qitish metodikasida tubdan yangilanishlarni taqozo etmoqda va bo'lajak informatika o'qituvchilarini kasbiy tayyorlashga, xususan ularning metodіk tayyorgarlіgini rivojlantirishga yangicha, zamonaviy yondashuvni talab etmoqda.
+В.А. Сластёниннинг фикрига кўра, методик тайёргарлик ўқитувчининг педагогик маҳоратининг ўзагини ташкил этади ва у қуйидаги элементларни ўз ичига олади: фан мазмунини чуқур билиш, ўқитиш методларини танлаш ва қўллаш қобилияти, дидактик материалларни яратиш малакаси, ўқувчилар фаолиятини бошқариш кўникмаси.
 
-O'zbekiston Respublikasida ta'lim tizimini isloh qilish va zamonaviylashtirishga katta e'tibor qaratilmoqda. Jumladan, O'zbekiston Respublikasi Prezidentining "Ta'lim sohasini yanada takomillashtirish va rivojlantirish chora-tadbirlari to'g'risida"gi 2020-yil 6-noyabrdagi PF-6108-sonli Farmoni², "Oliy ta'limda raqamli texnologiyalarni joriy etish va ta'lim jarayonini modernizatsiya qilish chora-tadbirlari to'g'risida"gi 2020-yil 25-noyabrdagi PQ-269-sonli Qarori³, "Raqamli O'zbekiston-2030" strategiyasi va boshqa bir qator me'yoriy-huquqiy hujjatlar⁴ amalda bo'lajak mutaxassislarni zamonaviy pedagogik va axborot texnologiyalarini qo'llash ko'nikmalariga ega bo'lgan holda tayyorlashni belgilab beradi.
+А.В. Хуторской касбий компетентлик назариясида методик компетенцияни ўқитувчининг "метапредмет" компетенцияларидан бири сифатида таърифлаб, уни қуйидаги тарзда изоҳлайди: "Методик компетенция – бу ўқитувчининг таълим мақсадларига эришиш учун энг самарали усул, шакл ва воситаларни танлаш, улардан ижодий фойдаланиш ва натижаларни таҳлил қилиш қобилиятидир."
 
-Mazkur hujjatlarda ta'lim jarayoniga innovatsion pedagogik texnologiyalar, elektron ta'lim resurslari va raqamli vositalarni keng joriy etish, o'qituvchilarning raqamli kompetensiyalarini oshirish, zamonaviy ta'lim muhitini yaratish vazifalar
 
----
+М.П. Лапчик информатика ўқитувчисининг методик тайёргарлигини "информатика фанини ўқитишнинг замонавий методлари, воситалари ва технологиялари ҳақидаги билимлар, уларни амалиётда қўллаш кўникма ва малакалари, шунингдек, педагогик фаолиятни лойиҳалаш ва амалга ошириш тажрибаси мажмуи" деб таърифлайди. Бу таъриф информатика соҳасида методик тайёргарликнинг ўзига хос хусусиятларини ҳисобга олади.
 
-¹ UNESCO. ICT Competency Framework for Teachers. – Paris: UNESCO, 2018. – P. 12-18.
+И.А. Зимняя томонидан ишлаб чиқилган компетентлик моделида методик тайёргарлик касбий компетентликнинг таркибий қисми сифатида кўриб чиқилиб, унда қуйидаги даражалар ажратилади:
 
-² O'zbekiston Respublikasi Prezidentining "Ta'lim sohasini yanada takomillashtirish va rivojlantirish chora-tadbirlari to'g'risida"gi PF-6108-sonli Farmoni. 2020-yil 6-noyabr. // Qonun hujjatlari ma'lumotlari milliy bazasi, 07.11.2020-yil.
+1. **Репродуктив даража** – маълум методик ечимларни такрорлаш қобилияти;
+2. **Адаптив даража** – мавжуд методларни ўзгартириш ва мослаштириш;
+3. **Локал-моделлаштирувчи даража** – алоҳида мавзулар бўйича методик тизимларни яратиш;
+4. **Тизимли-моделлаштирувчи даража** – яхлит методик тизимларни ишлаб чиқиш;
+5. **Ижодий даража** – инновацион методик ечимларни яратиш.
 
-³ O'zbekiston Respublikasi Prezidentining "Oliy ta'limda raqamli texnologiyalarni joriy etish va ta'lim jarayonini modernizatsiya qilish chora-tadbirlari to'g'risida"gi PQ-269-sonli Qarori. 2020-yil 25-noyabr. // Qonun hujjatlari ma'lumotlari milliy bazasi, 26.11.2020-yil.
+#### Информатика ўқитувчисининг методик тайёргарлиги тузилмаси
 
-⁴ O'zbekiston Respublikasi Prezidentining "Raqamli O'zbekiston - 2030" strategiyasini tasdiqlash to'g'risida"gi PF-60-sonli Farmoni. 2020-yil 5-oktabr.
+Информатика ўқитувчисининг методик тайёргарлиги мураккаб, кўп компонентли тузилмага эга бўлиб, қуйидаги асосий компонентлардан иборат:
 
-i aniq belgilab qo'yilgan. Bu vazifalarni amalga oshirishda o'qituvchi kadrlarining roli nihoyatda katta bo'lib, ularning, xususan, informatika o'qituvchilarining yuqori kasbiy malakaga ega bo'lishlari zaruratini yuzaga keltirmoqda.
+**1. Мотивацион компонент** – бу ўқитувчининг касбий ўсишга, янги технологияларни ўзлаштиришга, педагогик инновацияларни жорий этишга бўлган ички эҳтиёжи ва интилишидир. Мотивацион компонент қуйидаги элементларни ўз ичига олади:
+- касбий ўсишга интилиш;
+- янги педагогик технологияларга қизиқиш;
+- ўз методик маҳоратини доимий такомиллаштириш истаги;
+- педагогик ижодкорликка мойиллик;
+- ўқувчиларга билим беришдан қониқиш олиш.
 
-Informatika fanining o'ziga xos xususiyatlari uni boshqa fanlardan ajratib turadi. Birinchidan, informatika fani doimo rivojlanib boruvchi, yangi texnologiyalar, dasturlash tillari va metodlar bilan boyib boradigan dinamik fandir⁵. Ikkinchidan, bu fan nazariy bilimlar bilan amaliy ko'nikmalarning zich integratsiyasini talab etadi. Uchinchidan, informatika o'qituvchisi o'quvchilarda nafaqat ma'lum bir dasturlash tilini yoki dasturni o'rgatishi, balki ularning algoritmik va mantiqiy fikrlashini, muammolarni tahlil qilish va hal etish qobiliyatini, axborot madaniyatini shakllantirishi lozim⁶.
+**2. Когнитив компонент** – ўқитувчининг методик фаолияти учун зарур бўлган билимлар тизимини ўз ичига олади:
+- информатика фанининг илмий-назарий асослари;
+- информатика ўқитиш методикасининг замонавий концепциялари;
+- педагогик технологиялар назарияси;
+- ахборот-коммуникация технологиялари;
+- дидактика ва таълим психологияси;
+- ўқув дастурлари ва давлат таълим стандартлари;
+- замонавий дастурий воситалар ва уларнинг имкониятлари.
 
-Shu munosabat bilan, informatika o'qituvchilarini tayyorlash jarayonida metodіk kompetentlіkning shakllanishi alohida ahamiyat kasb etadi. Zamonaviy informatika o'qituvchisi nafaqat fanning nazariy asoslarini chuqur bilishi, balki o'quvchilarga murakkab tushunchalarni sodda va tushunarli qilib yetkazish, ularning mantiqiy fikrlashini rivojlantirish, dasturlash ko'nikmalarini shakllantirish, axborot texnologiyalaridan xavfsiz va samarali foydalanish madaniyatini o'rgatishda zamonaviy pedagogik texnologiya va usullarni qo'llay olishi zarur⁷.
 
-Dunyoning yetakchi oliy ta'lim muassasalarida (MIT, Stanford, Cambridge, Oxford, Tsinghua universiteti va boshqalarda) informatika o'qituvchilarini tayyorlashda innovatsion yondashuvlar qo'llanilmoqda: TPACK (Technological Pedagogical Content Knowledge) modeli⁸, aralash ta'lim (blended learning), teskari sinf (flipped classroom), muammoli va loyihali o'qitish, STEM integratsiyasi, sun'iy intellekt va mashinali o'rganishni qo'llash kabi zamonaviy metodlar keng tarqalgan⁹.
+**3. Операцион (технологик) компонент** – методик фаолиятни амалга оширишда зарур бўлган кўникма ва малакалар:
+- дарс режасини тузиш ва ўқув жараёнини лойиҳалаш;
+- замонавий ўқитиш методларини танлаш ва қўллаш;
+- электрон таълим ресурсларини яратиш ва фойдаланиш;
+- интерактив дарсларни ташкил этиш;
+- мультимедиа тақдимотлар яратиш (PowerPoint, Prezi, Canva);
+- таълимий дастурий воситалардан фойдаланиш (iSpring Suite, Camtasia, Articulate);
+- тест ва назорат материалларини ишлаб чиқиш;
+- масофавий таълим технологияларини қўллаш;
+- ўқувчилар фаолиятини баҳолаш усулларини танлаш.
 
----
+**4. Рефлексив компонент** – ўз методик фаолиятини таҳлил қилиш, натижаларни баҳолаш ва тегишли хулосалар чиқариш қобилияти:
+- ўтказилган дарсларни таҳлил қилиш;
+- методик ечимларнинг самарадорлигини баҳолаш;
+- ўз камчиликларини аниқлаш ва тузатиш йўлларини белгилаш;
+- касбий ўсиш режасини тузиш;
+- ҳамкасблар тажрибасини ўрганиш ва ўзлаштириш.
 
-⁵ Лапчик М.П. Методика преподавания информатики. – Москва: Академия, 2016. – С. 35-42.
+#### Информатика ўқитувчиси методик тайёргарлигининг ўзига хос жиҳатлари
 
-⁶ Роберт И.В. Теория и методика информатизации образования. – Москва: ИИО РАО, 2014. – С. 78-95.
+Информатика фани бошқа ўқув фанларидан бир қатор муҳим хусусиятлари билан фарқланади, бу эса информатика ўқитувчисининг методик тайёргарлигига ҳам ўзига хос талаблар қўяди:
 
-⁷ Sayidaxmedov N.S., Ochilov M.M. Yangi pedagogik texnologiyalar: nazariya va amaliyot. – Toshkent: "Moliya", 2019. – B. 124-136.
+**Биринчидан**, информатика фани мазмунининг тезкор ўзгарувчанлиги. Бошқа фанлардан фарқли ўлароқ, информатика соҳасида ҳар 2-3 йилда янги технологиялар, дастурлаш тиллари, дастурий воситалар пайдо бўлади. Масалан, 2020-2025 йилларда сунъий интеллект (ChatGPT, Claude), блокчейн, квант ҳисоблаш, кенгайтирилган реаллик (AR/VR) каби соҳалар ривожланди. Бу ўқитувчидан доимий равишда ўз билимларини янгилаб боришни талаб қилади.
 
-⁸ Koehler M.J., Mishra P. What is technological pedagogical content knowledge? // Contemporary Issues in Technology and Teacher Education, 2009. – Vol. 9(1). – P. 60-70.
+**Иккинчидан**, амалий йўналтирилганлик. Информатика фани асосан амалий характерга эга бўлиб, ўқувчилар нафақат назарий билимларни ўзлаштиради, балки компьютерда ишлаш, дастурлаш, маълумотларни қайта ишлаш каби амалий кўникмаларни ҳам эгаллайди. Шунинг учун ўқитувчи ўзи ҳам юқори даражадаги амалий кўникмаларга эга бўлиши шарт.
 
-⁹ UNESCO. Digital skills critical for jobs and social inclusion. – Paris: UNESCO, 2017. – P. 22-34.
 
+**Учинчидан**, фанлараро интеграция. Замонавий информатика бошқа фанлар (математика, физика, биология, иқтисодиёт) билан чамбарчас боғлиқ. Ўқитувчи информатикани бошқа фанлар билан боғлаб ўқитиш методикасини билиши керак.
 
+**Тўртинчидан**, техник воситаларга боғлиқлик. Информатика дарслари компьютер лабораторияларида, махсус дастурий таъминот ёрдамида ўтказилади. Бу ўқитувчидан техник воситаларни бошқариш, ундан самарали фойдаланиш, юзага келиши мумкин бўлган техник муаммоларни ҳал қилиш кўникмаларини талаб этади.
 
-Jahon amaliyotida bo'lajak o'qituvchilarni metodіk tayyorlash masalasi bir qancha olimlar tomonidan o'rganilgan. Xususan, M.P.Lapchik¹⁰, N.V.Sofinova¹¹, I.V.Robert¹², E.A.Rakitina¹³, L.L.Bosova¹⁴, S.A.Beshенkov¹⁵, A.G.Gein¹⁶, N.D.Ugrinovich¹⁷ va boshqa rus olimlari informatika o'qitish metodikasining nazariy asoslarini ishlab chiqishga, kadrlar tayyorlash muammolarini hal qilishga katta hissa qo'shganlar. 
+**Бешинчидан**, индивидуал ёндашув зарурати. Ўқувчиларнинг компьютер саводхонлиги даражаси турлича бўлади – баъзилари дастурлашни мустақил ўрганган бўлса, бошқалари компьютернинг асосий имкониятларидан ҳам хабардор эмас. Бу ўқитувчидан дифференциал ва индивидуал ёндашувни қўллашни талаб қилади.
 
-Chet el tadqiqotchilaridan J.Bruner¹⁸, J.Piaget¹⁹, D.Ausubel²⁰, B.Bloom²¹, R.Gagne²², L.Shulman²³, M.Prensky²⁴, C.Dede²⁵, J.Voogt²⁶, P.Mishra va M.Koehler²⁷ kabi olimlar pedagogik texnologiyalar, ta'lim psixologiyasi, kompetensiya asosli ta'lim, raqamli pedagogika sohasida fundamental ishlar olib bordilar.
+#### Методик тайёргарликнинг замонавий талаблари контекстида
 
----
+XXI аср ўқитувчисига қўйиладиган замонавий талаблар контекстида информатика ўқитувчисининг методик тайёргарлиги қуйидаги янги элементлар билан бойитилмоқда:
 
-¹⁰ Лапчик М.П., Рагулина М.И., Хеннер Е.К. Теория и методика обучения информатике. – Москва: Академия, 2008. – 592 с.
+**Рақамли компетенция** – бу ўқитувчининг рақамли технологияларни таълим мақсадларида самарали қўллаш қобилиятидир. Европа Комиссияси томонидан ишлаб чиқилган DigCompEdu (Digital Competence of Educators) стандартига кўра, рақамли компетенция қуйидаги соҳаларни ўз ичига олади:
+- касбий фаолиятда рақамли технологиялардан фойдаланиш;
+- рақамли таълим ресурсларини яратиш ва бошқариш;
+- рақамли муҳитда ўқитиш ва ўрганишни ташкил этиш;
+- рақамли баҳолаш воситаларидан фойдаланиш;
+- ўқувчиларнинг рақамли компетенциясини ривожлантириш.
 
-¹¹ Софронова Н.В. Теория и методика обучения информатике. – Москва: Высшая школа, 2004. – 223 с.
+**TPACK модели** (Technological Pedagogical Content Knowledge) – L.S. Shulman томонидан таклиф этилган PCK (Pedagogical Content Knowledge) моделининг кенгайтирилган шакли бўлиб, М.J. Koehler ва P. Mishra томонидан 2006 йилда ишлаб чиқилган. Бу модел ўқитувчининг самарали фаолияти учун учта билим соҳасининг интеграциясини таъкидлайди:
+- **Технологик билим (TK)** – замонавий технологиялар ҳақидаги билим;
+- **Педагогик билим (PK)** – ўқитиш методлари ва усуллари;
+- **Мазмуний билим (CK)** – фан мазмуни бўйича чуқур билим.
 
-¹² Роберт И.В. Современные информационные технологии в образовании. – Москва: Школа-Пресс, 1994. – 205 с.
+Бу учта соҳанинг кесишиш нуқтаси TPACK – технологик-педагогик-мазмуний билимни ташкил этади, бу эса информатика ўқитувчисининг методик тайёргарлигининг юқори даражасини ифодалайди.
 
-¹³ Ракитина Е.А. Построение методической системы обучения информатике на деятельностной основе. Докт. дисс. – Москва, 2002. – 365 с.
 
-¹⁴ Босова Л.Л. Методика преподавания информатики в 5-7 классах. – Москва: БИНОМ, 2009. – 256 с.
+#### Методик тайёргарликни ривожлантиришнинг асосий йўналишлари
 
-¹⁵ Бешенков С.А., Ракитина Е.А. Информатика. Систематический курс. – Москва: БИНОМ, 2001. – 432 с.
+Бўлажак информатика ўқитувчиларини методик тайёргарлигини ривожлантиришда қуйидаги устувор йўналишлар белгиланади:
 
-¹⁶ Гейн А.Г., Сенокосов А.И. Информатика: 10-11 классы. – Москва: Просвещение, 2012. – 272 с.
+1. **Замонавий педагогик дастурий воситалардан фойдаланиш кўникмаларини шакллантириш.** Бунга Microsoft PowerPoint дастурида замонавий тақдимотлар яратиш, iSpring Suite дастуридан фойдаланиб интерактив ўқув курслар тайёрлаш, Camtasia Studio ёрдамида видеодарслар яратиш, iSpring QuizMaker ёрдамида тестлар ишлаб чиқиш каби кўникмалар киради.
 
-¹⁷ Угринович Н.Д. Информатика и ИКТ. Учебник для 10 класса. – Москва: БИНОМ, 2010. – 212 с.
+2. **Интерактив ўқитиш методларини эгаллаш.** Кейс-стади, лойиҳа методи, "тескари синф" (flipped classroom), ўйинлаштириш (gamification), ҳамкорликда ўқитиш каби замонавий методларни амалиётда қўллаш.
 
-¹⁸ Bruner J.S. The Process of Education. – Cambridge: Harvard University Press, 1960. – 97 p.
+3. **Электрон таълим муҳитларини яратиш ва бошқариш.** Learning Management System (LMS) платформалари, виртуал синфхоналар, онлайн тест тизимлари, мультимедиали ўқув ресурслари билан ишлаш.
 
-¹⁹ Piaget J. The Psychology of Intelligence. – London: Routledge, 1950. – 182 p.
+4. **Баҳолаш ва мониторинг тизимларини ишлаб чиқиш.** Формативе ва суммативе баҳолаш усуллари, электрон портфолио, рубрикалар, ўз-ўзини баҳолаш тизимлари.
 
-²⁰ Ausubel D.P. Educational Psychology: A Cognitive View. – New York: Holt, Rinehart and Winston, 1968. – 685 p.
+5. **Мустақил касбий ривожланиш кўникмаларини шакллантириш.** Рефлексив фаолият, илмий-методик адабиётларни мустақил ўрганиш, ҳамкасблар жамоатчилигида иштирок этиш, онлайн курсларни тугатиш.
 
-²¹ Bloom B.S. Taxonomy of Educational Objectives. – Boston: Allyn and Bacon, 1984. – 207 p.
+#### Хулоса
 
-²² Gagne R.M. The Conditions of Learning. – New York: Holt, Rinehart and Winston, 1985. – 361 p.
-
-²³ Shulman L.S. Knowledge and Teaching: Foundations of the New Reform // Harvard Educational Review, 1987. – Vol. 57(1). – P. 1-22.
-
-²⁴ Prensky M. Digital Natives, Digital Immigrants // On the Horizon, 2001. – Vol. 9(5). – P. 1-6.
-
-²⁵ Dede C. Comparing frameworks for 21st century skills // 21st century skills. – San Francisco: Jossey-Bass, 2010. – P. 51-76.
-
-²⁶ Voogt J., Roblin N.P. A comparative analysis of international frameworks for 21st century competences // Journal of Curriculum Studies, 2012. – Vol. 44(3). – P. 299-321.
-
-²⁷ Koehler M.J., Mishra P., Cain W. What is Technological Pedagogical Content Knowledge (TPACK)? // Journal of Education, 2013. – Vol. 193(3). – P. 13-19.
-
-
-
-O'zbekistonlik olimlar M.Toxtaxodjayeva²⁸, N.Muslimov²⁹, U.Inoyatov³⁰, Sh.Sharipov³¹, Q.Qoraboyev³², T.Shodiyev³³, J.Yo'ldoshev³⁴, S.Jumamuratov³⁵, O.Turg'unov³⁶, M.Xayrullayeva³⁷, N.Sayidaxmedov³⁸, A.Abdullayev³⁹, Sh.Abdullayeva⁴⁰ va boshqalar pedagogik ta'limni takomillashtirish, innovatsion texnologiyalarni joriy etish, o'qituvchilarning kasbiy kompetentligini rivojlantirish masalalarini tadqiq etgan bo'lsalar-da, informatika o'qituvchilarini metodіk tayyorlashning zamonaviy rivojlantirish texnologiyalarini yaratish va amaliyotga keng miqyosda joriy etish masalalari yetarlicha o'rganilmagan.
-
----
-
-²⁸ Тохтаходжаева М.Х. Педагогические основы формирования профессиональных компетенций будущих учителей. Докт. дисс. – Ташкент, 2005. – 298 с.
-
-²⁹ Муслимов Н.А., Усмонбоева М.Х., Сайфуров Д.М. Педагогика. – Тошкент: "Сано-стандарт", 2015. – 432 б.
-
-³⁰ Иноятов У.И. Педагогик технологиялар ва педагогик маҳорат. – Тошкент: "Ўқитувчи", 2013. – 186 б.
-
-³¹ Шарипов Ш.С., Хошимов О.Ш. Педагогик технологияларнинг инновацион шакллари. – Тошкент: "Фан", 2009. – 244 б.
-
-³² Қоробоев Қ., Абдуллаева Ш. Информатика ўқитиш методикаси. – Тошкент: "Фан ва технология", 2019. – 256 б.
-
-³³ Шодиев Т.С. Олий таълим самарадорлигини ошириш йўллари. – Тошкент: "Иқтисод-молия", 2014. – 188 б.
-
-³⁴ Йўлдошев Ж.Ғ., Усмонов С.А. Педагогик технологиялар асослари. – Тошкент: "Ўқитувчи", 2016. – 268 б.
-
-³⁵ Жўмамуратов С.А. Бўлажак информатика ўқитувчиларининг ахборот-коммуникация компетентлигини шакллантириш. Пед.фан.ном.дисс. – Тошкент, 2018. – 145 б.
-
-³⁶ Турғунов О.Х. Информатика ўқитиш методикаси. – Тошкент: "Фан ва технология", 2020. – 288 б.
-
-³⁷ Хайруллаева М.Б. Педагогик таълимда ахборот технологияларидан фойдаланиш. – Тошкент: "ТДПУ", 2018. – 176 б.
-
-³⁸ Сайидаҳмедов Н.С., Очилов М.М. Янги педагогик технологиялар: назария ва амалиёт. – Тошкент: "Молия", 2019. – 352 б.
-
-³⁹ Abdullayev A.M. Informatika o'qitishda muammoli yondashuv // Pedagogik ta'lim. – Toshkent, 2020. – № 3. – B. 45-52.
-
-⁴⁰ Abdullayeva Sh.N. Zamonaviy pedagogik texnologiyalarni qo'llash tamoyillari. – Toshkent: "Fan", 2017. – 196 b.
-
-
-
-Hozirgi vaqtda oliy ta'lim muassasalarida bo'lajak informatika o'qituvchilarini metodіk tayyorlashda qator muammolar mavjud:
-
-**Birinchidan**, ta'lim mazmuni va dasturlari tez rivojlanayotgan axborot texnologiyalari va mehnat bozorining talablaridan ortda qolmoqda. Ko'pgina dasturlarda hali ham an'anaviy yondashuvlar ustunlik qilib, zamonaviy pedagogik texnologiyalar, raqamli vositalar va innovatsion metodlar yetarli darajada qamrab olinmagan⁴¹.
-
-**Ikkinchidan**, o'qitish metodlari asosan an'anaviy ma'ruza va seminar mashg'ulotlariga asoslanib, talabalarning faol ishtiroki, mustaqil tadqiqoti, ijodiy faoliyati uchun yetarli imkoniyatlar yaratilmagan. Natijada, talabalar nazariy bilimlarni olsalar ham, ularni amaliy faoliyatda qo'llay olish ko'nikmalari zaif shakllanmoqda⁴².
-
-**Uchinchidan**, pedagogik amaliyot tizimi etarli darajada takomillashtirilmagan. Amaliyot ko'pincha rasmiy xarakterga ega bo'lib, talabalar real ta'lim jarayonida yetarli tajriba to'plolmaydilar, o'z darslarini tahlil qilish va kamchiliklarini tuzatish imkoniyatidan mahrum bo'lmoqdalar⁴³.
-
-**To'rtinchidan**, elektron ta'lim resurslari, raqamli vositalar, pedagogik dasturiy ta'minot va zamonaviy o'quv-uslubiy majmualar yetarli emas yoki ulardan samarali foydalanilmaydi. Natijada, talabalar zamonaviy ta'lim texnologiyalari bilan amaliy ishlash tajribasiga ega bo'lmaydilar⁴⁴.
-
-**Beshinchidan**, metodіk kompetentlіkni baholash tizimi to'liq ishlab chiqilmagan. Baholash ko'pincha nazariy bilimlarni tekshirishga qaratilgan bo'lib, amaliy ko'nikmalar, ijodiy yondashuv, refleksiv qobiliyat va boshqa muhim komponentlar yetarli darajada o'lchanmaydi⁴⁵.
-
-**Oltinchidan**, talabalarning refleksiv ko'nikmalari, o'z-o'zini baholash va professional rivojlantirishga yo'naltirish qobiliyatlari etarli darajada shakllanmaydi. Bu esa kelajakda o'qituvchilarning o'z kasbiy faoliyatini tahlil qilish, kamchiliklarni aniqlash va bartaraf etish imkoniyatlarini cheklaydi⁴⁶.
-
----
-
-⁴¹ Раджапова М.И. Методическая система подготовки будущих учителей информатики к использованию ИКТ в профессиональной деятельности. Докт.дисс. – Москва, 2019. – С. 87-94.
-
-⁴² Сластенин В.А., Исаев И.Ф., Шиянов Е.Н. Педагогика. – Москва: Академия, 2013. – С. 445-458.
-
-⁴³ Karimov B.X., Raximova N.A. Pedagogik amaliyotni takomillashtirish muammolari // Zamonaviy ta'lim. – Toshkent, 2021. – № 4. – B. 67-73.
-
-⁴⁴ Новые педагогические и информационные технологии в системе образования / Под ред. Е.С.Полат. – Москва: Академия, 2009. – С. 156-178.
-
-⁴⁵ Oripova G.S. O'qituvchilarning kasbiy kompetentligini baholash muammolari // Ta'lim va rivojlanish. – Toshkent, 2020. – № 2. – B. 89-96.
-
-⁴⁶ Хуторской А.В. Методика личностно-ориентированного обучения. – Москва: ВЛАДОС, 2005. – С. 234-245.
-
-
-
-Yuqorida qayd etilgan muammolar bo'lajak informatika o'qituvchilarini metodіk tayyorlashning zamonaviy rivojlantirish texnologiyalarini ishlab chiqish va joriy etish zarurligini yuzaga keltirdi. Bunday texnologiyalar pedagogik model, bosqichli ta'lim jarayoni, elektron-metodіk majmua, monitoring va baholash tizimini o'z ichiga olishi, talabalarning metodіk kompetentlіgining barcha komponentlarini (kognitiv, faoliyat, shaxsiy-kreativ, refleksiv) kompleks ravishda rivojlantirishni ta'minlashi kerak.
-
-Shunday qilib, bo'lajak informatika o'qituvchilarini metodіk tayyorlashning rivojlantirish texnologiyalarini yaratish nazariy va amaliy jihatdan dolzarb muammo hisoblanadi. Bu muammoning hal etilishi ta'lim sifatini oshirish, zamonaviy talablarga javob beradigan yuqori malakali kadrlar tayyorlash va natijada, umumta'lim maktablarida informatika fanini o'qitish darajasini yaxshilashga xizmat qiladi.
-
-### Muammoning ilmiy darajada o'rganilganlik holati
-
-Mazkur tadqiqot mavzusiga oid muammolar turli davrlarda mahalliy va xorijiy olimlar tomonidan o'rganilgan. Tadqiqotni bajarishda quyidagi ilmiy yo'nalishlar bo'yicha olib borilgan izlanishlar tahlil qilindi:
-
-**Pedagogika va didaktika nazariyasi bo'yicha:** Yu.K.Babanskiy⁴⁷, V.P.Bespalko⁴⁸, M.N.Skatkin⁴⁹, I.Ya.Lerner⁵⁰, B.T.Lixachev⁵¹, V.A.Slastenin⁵², P.I.Pidkasistyy⁵³, V.V.Kraevskiy⁵⁴, I.P.Podlasыy⁵⁵ va boshqalarning fundamental ishlari o'rganildi.
-
-**O'qituvchilarni kasbiy tayyorlash nazariyasi va metodikasi bo'yicha:** O.A.Abdullina⁵⁶, E.P.Belozersev⁵⁷, V.I.Zagvyazinskiy⁵⁸, I.F.Isayev⁵⁹, N.V.Kuzmina⁶⁰ va boshqalarning tadqiqotlari;
-
----
-
-⁴⁷ Бабанский Ю.К. Проблемы повышения эффективности педагогических исследований. – Москва: Педагогика, 1982. – 192 с.
-
-⁴⁸ Беспалько В.П. Педагогика и прогрессивные технологии обучения. – Москва: ИРПО, 1995. – 336 с.
-
-⁴⁹ Скаткин М.Н. Методология и методика педагогических исследований. – Москва: Педагогика, 1986. – 152 с.
-
-⁵⁰ Лернер И.Я. Дидактические основы методов обучения. – Москва: Педагогика, 1981. – 186 с.
-
-⁵¹ Лихачев Б.Т. Педагогика. – Москва: Юрайт, 1999. – 464 с.
-
-⁵² Сластенин В.А., Исаев И.Ф., Шиянов Е.Н. Педагогика. – Москва: Академия, 2013. – 608 с.
-
-⁵³ Пидкасистый П.И. Педагогика. – Москва: Педагогическое общество России, 2008. – 640 с.
-
-⁵⁴ Краевский В.В., Хуторской А.В. Основы обучения: Дидактика и методика. – Москва: Академия, 2007. – 352 с.
-
-⁵⁵ Подласый И.П. Педагогика. – Москва: Юрайт, 2011. – 574 с.
-
-⁵⁶ Абдуллина О.А. Общепедагогическая подготовка учителя в системе высшего педагогического образования. – Москва: Просвещение, 1990. – 141 с.
-
-⁵⁷ Белозерцев Е.П. Подготовка учителя в условиях перестройки. – Москва: Педагогика, 1989. – 208 с.
-
-⁵⁸ Загвязинский В.И. Теория обучения: современная интерпретация. – Москва: Академия, 2001. – 192 с.
-
-⁵⁹ Исаев И.Ф. Профессионально-педагогическая культура преподавателя. – Москва: Академия, 2002. – 208 с.
-
-⁶⁰ Кузьмина Н.В. Профессионализм личности преподавателя и мастера производственного обучения. – Москва: Высшая школа, 1990. – 119 с.
-
-
-
-**Pedagogik psixologiya va shaxs rivojlanishi nazariyasi bo'yicha:** L.S.Vыgotskiy, A.N.Leontev, P.Ya.Galperin, S.L.Rubinshteyn, B.G.Ananyev, A.A.Verbitskiy, I.A.Zimnyaya va boshqalarning fundamental asarlari;
-
-**Informatika o'qitish metodikasi va kadrlar tayyorlash bo'yicha:** M.P.Lapchik, I.V.Robert, E.A.Rakitina, S.A.Beshенkov, L.L.Bosova, N.D.Ugrinovich, A.G.Gein, M.I.Radjapova, S.A.Jumamuratov, O.X.Turg'unov va boshqalarning tadqiqotlari;
-
-**Kompetensiyaviy yondashuv va kasbiy kompetentlik bo'yicha:** V.I.Baydenko, E.F.Zeer, I.A.Zimnyaya, A.V.Xutorskoy, G.K.Selevko, Sh.Sharipov, J.Yo'ldoshev va boshqalarning ishlari;
-
-**Axborot-kommunikatsiya texnologiyalari va raqamli pedagogika bo'yicha:** E.S.Polat, A.A.Kuznetsov, M.P.Lapchik, Ya.A.Vaganova, M.Prensky, C.Dede, J.Voogt, S.A.Jumamuratov, M.B.Xayrullayeva va boshqalarning tadqiqotlari o'rganildi.
-
-Ushbu tadqiqotlar bo'lajak o'qituvchilarni kasbiy tayyorlashning nazariy-metodologik asoslarini ishlab chiqishga, pedagogik texnologiyalarni rivojlantirishga, kompetensiyaviy yondashuvni amaliyotga joriy etishga muhim hissa qo'shgan. Biroq, informatika o'qituvchilarini metodіk tayyorlashning zamonaviy rivojlantirish texnologiyalarini yaratish, pedagogik model va elektron-metodіk majmuani ishlab chiqish, ularning samaradorligini tajriba-sinov orqali isbotlash masalalari yetarlicha tadqiq etilmagan.
-
-### Tadqiqotning maqsadi, vazifalari va obyekti
-
-**Tadqiqotning asosiy maqsadi:** Bo'lajak informatika o'qituvchilarini metodіk tayyorlashni rivojlantіrіshning pedagogik-psixologik asoslarini ishlab chiqish, zamonaviy amaliy-texnologik tizimini (pedagogik model, bosqichli texnologiya, elektron-metodіk majmua) yaratish va uni tajriba-sinov orqali tekshirishdan iborat.
-
-**Tadqiqotning asosiy vazifalari:**
-
-1. Bo'lajak informatika o'qituvchilarini metodіk tayyorlash jarayonining pedagogik-psixologik, nazariy-metodologik asoslarini va xorijiy tajribalarni tahlil qilish;
-
-2. Informatika o'qituvchisining metodіk kompetentlіgі tarkibiy qismlarini (kognitiv, faoliyat, shaxsiy-kreativ, refleksiv) aniqlash va ularni shakllantirish mexanizmlarini ilmiy asoslash;
-
-3. Bo'lajak informatika o'qituvchilarini metodіk tayyorlashni rivojlantіrіshning tizimli-faoliyatli yondashuvga asoslangan pedagogik modelini yaratish;
-
-4. Metodіk tayyorgarlik darajasini rivojlantirishning to'rtta bosqichli (motivatsion-orientatsion, nazariy-bilish, amaliy-faoliyat, kreativ-refleksiv) texnologiya va metodikasini ishlab chiqish;
-
-5. Zamonaviy axborot-kommunikatsiya texnologiyalari asosida elektron-metodіk majmua (ta'lim portali, elektron darslik, video-darslar arxivi, pedagogik dasturiy vositalar, mobil ilova) yaratish;
-
-6. Metodіk kompetentlіk darajasini aniqlash uchun diagnostika vositalari (testlar, amaliy vazifalar, kuzatish kartasi, refleksiv kundalik) va baholash mezonlarini ishlab chiqish;
-
-7. Ishlab chiqilgan model, texnologiya va elektron-metodіk majmuaning samaradorligini uch yillik tajriba-sinov ishlari orqali aniqlash va statistik tahlil qilish;
-
-8. Tizimning iqtisodiy samaradorligini hisoblash va amaliy joriy etish bo'yicha tavsiyalar ishlab chiqish.
-
-**Tadqiqot obyekti:** Oliy ta'lim muassasalarida bo'lajak informatika o'qituvchilarini kasbiy tayyorlash jarayoni.
-
-**Tadqiqot predmeti:** Bo'lajak informatika o'qituvchilarini metodіk tayyorlashni rivojlantіrіsh texnologiyalari, pedagogik model, shakl, metod va vositalari.
-
-
-
-### Tadqiqotning ilmiy yangiligi
-
-Olib borilgan tadqiqot natijasida quyidagi ilmiy yangiliklar erishildi:
-
-**Birinchidan**, bo'lajak informatika o'qituvchilarining metodіk kompetentlіgі tuzilishi to'rtta asosiy komponent (kognitiv, faoliyat, shaxsiy-kreativ, refleksiv) va ularning o'zaro bog'liqligi ilmiy asoslandi. Har bir komponentning tarkibi, ko'rsatkichlari va rivojlanish mexanizmlari aniqlandi, ularning integratsiyalashgan holda rivojlanish zaruriyati isbotlandi.
-
-**Ikkinchidan**, informatika o'qituvchilarini metodіk tayyorlashni rivojlantіrіshning tizimli-faoliyatli, kompetensiyaviy va shaxsga yo'naltirilgan yondashuvlarga asoslangan pedagogik modeli ishlab chiqildi. Model sakkizta o'zaro bog'liq blokdan (maqsad-vazifalar, metodologik, mazmun, texnologik, shakl-metodlar, vositalar, baholash-diagnostika, natija) iborat bo'lib, tizimli, izchil, moslashuvchan, ochiq va refleksiv xususiyatlarga ega.
-
-**Uchinchidan**, bo'lajak informatika o'qituvchilarini metodіk tayyorlashni rivojlantіrіshning to'rtta bosqichli (motivatsion-orientatsion, nazariy-bilish, amaliy-faoliyat, kreativ-refleksiv) texnologiyasi yaratildi. Har bir bosqichning o'ziga xos maqsadi, faoliyat turlari, metodlari va kutilayotgan natijalari aniq belgilandi, bosqichlar o'rtasidagi izchillik va uzluksizlik ta'minlandi.
-
-**To'rtinchidan**, metodіk tayyorlashni rivojlantіrіshda muammoli-loyihalі o'qitish, аktiv va interaktiv usullar (keys-metod, rol o'yinlar, mikroo'qitish, video-tahlil, brainstorming, refleksiya), elektron ta'lim resurslari (ta'lim portali, elektron darslik, video-darslar arxivi, pedagogik simulyator) hamda pedagogik dasturiy vositalarni (dars konstruktori, test tuzuvchi, portfolіo tizimi, mobil ilova) kompleks qo'llashning pedagogik shart-sharoitlari va metodikasi ishlab chiqildi.
-
-**Beshinchidan**, metodіk kompetentlіk darajasini baholashning kompleks tizimi (bilim testi, amaliy vazifalar, pedagogik kuzatish, refleksiv kundalik, ekspert baholash) va uch darajali shkala (boshlang'ich, o'rta, yuqori) ishlab chiqildi. Har bir komponent uchun aniq mezon va ko'rsatkichlar belgilandi, integral baholash formulasi yaratildi.
-
-**Oltinchidan**, ishlab chiqilgan tizimning (model, texnologiya, elektron-metodіk majmua) samaradorligi uch yillik (2021-2024) tajriba-sinov ishlari orqali to'rtta oliy ta'lim muassasasida (TDPU, SamDU, BuxDU, JizPI) 240 nafar talaba (120 nafar eksperiment, 120 nafar nazorat guruhi) ishtirokida isbotlandi. Eksperiment guruhidagi talabalarning metodіk kompetentlіgі 24,6% ga oshdi (nazorat guruhida 13,5%), statistik tahlil (Styudent va Pirson mezonlari) natijalari 95% ishonchlilik darajasida tasdiqlandi.
-
-### Tadqiqotning nazariy ahamiyati
-
-Tadqiqotning nazariy ahamiyati quyidagilardan iborat:
-
-1. Bo'lajak informatika o'qituvchilarini metodіk tayyorlash nazariyasini boyitadi va kasbiy ta'limni modernizatsiya qilishning ilmiy-nazariy asoslarini mustahkamlaydi;
-
-2. Metodіk kompetentlіkning tarkibiy komponentlari, ularning tuzilishi va rivojlanish qonuniyatlari haqidagi ilmiy tasavvurlarni kengaytiradi;
-
-3. Pedagogik modellashtirish nazariyasiga hissa qo'shadi, tizimli-faoliyatli yondashuvni kasbiy ta'limda qo'llash imkoniyatlarini ko'rsatadi;
-
-4. Kompetensiyaviy yondashuvni amalga oshirishning yangi mexanizmlari va pedagogik shartlarini aniqlaydi;
-
-5. Elektron ta'lim resurslari va raqamli pedagogikaning didaktik imkoniyatlarini ochib beradi;
-
-6. Refleksiv pedagogika va o'z-o'zini rivojlantirish nazariyasini amaliy tatbiq etish yo'llarini ko'rsatadi;
-
-7. Pedagogik tajriba-sinov ishlarini tashkil etish va statistik tahlil qilish metodikasini takomillashtiradi.
-
-
-
-### Tadqiqot natijalarining amaliy ahamiyati
-
-Tadqiqot natijalarining amaliy ahamiyati quyidagilardan iborat:
-
-1. **Oliy ta'lim muassasalari uchun:** Ishlab chiqilgan pedagogik model, texnologiya va elektron-metodіk majmua oliy ta'lim muassasalarida bo'lajak informatika o'qituvchilarini tayyorlash jarayonida bevosita qo'llanilishi mumkin. O'quv dasturlar, ishchi o'quv rejalar, uslubiy qo'llanmalarni takomillashtirish uchun asos bo'ladi;
-
-2. **Ta'lim jarayonini tashkil etish uchun:** Yaratilgan elektron-metodіk majmua (ta'lim portali, elektron darslik, video-darslar, pedagogik dasturiy vositalar, mobil ilova) ta'lim jarayonini samarali tashkil etishga, aralash va onlayn ta'limni joriy etishga, talabalarning mustaqil ishini faollashtirish ga xizmat qiladi;
-
-3. **Metodіk xizmat uchun:** Metodіk kompetentlіkni baholash tizimi, diagnostika vositalari va mezonlar o'qituvchi-tarbiyachilarga talabalar tayyorgarligini monitoring qilish, kamchiliklarni aniqlash va tuzatish, individual ta'lim traektoriyalarini yaratish imkonini beradi;
-
-4. **Pedagogik amaliyot uchun:** Ishlab chiqilgan mentorlik tizimi, video-tahlil metodikasi, refleksiv kundalik, portfolіo tizimi pedagogik amaliyotni samarali tashkil etish, talabalarning real tajriba to'plash va refleksiv ko'nikmalarini rivojlantirishga yordam beradi;
-
-5. **Kadrlar malakasini oshirish uchun:** Tadqiqot natijalari magistratura va doktorantura dasturlarida, malaka oshirish va qayta tayyorlash kurslari uchun manba sifatida foydalanilishi, o'qituvchilarning professional rivojlanishiga hissa qo'shishi mumkin;
-
-6. **Ilmiy-tadqiqot ishlari uchun:** Ishlab chiqilgan metodologiya, tadqiqot dizayni, diagnostika vositalari va statistik tahlil metodlari boshqa pedagogik tadqiqotlarda qo'llanilishi mumkin;
-
-7. **Ta'lim sifatini boshqarish uchun:** Monitoring tizimi, samaradorlik ko'rsatkichlari va baholash mezonlari ta'lim sifatini boshqarish, strategik rejalashtirish va qarorlar qabul qilish uchun ma'lumot bazasini yaratadi.
-
-### Tadqiqot metodlari
-
-Tadqiqot maqsad va vazifalariga erishish uchun quyidagi ilmiy-tadqiqot metodlari qo'llandi:
-
-**Nazariy metodlar:**
-- Pedagogik, psixologik, metodіk, falsafiy adabiyotlarni o'rganish va tahlil qilish – metodіk tayyorlash nazariyasi, kompetensiyaviy yondashuv, pedagogik texnologiyalar, raqamli pedagogika bo'yicha ilmiy manbalarni tahlil qilish;
-- Me'yoriy-huquqiy hujjatlar tahlili – O'zbekiston va xorijiy mamlakatlardagi ta'limni modernizatsiya qilish bo'yicha davlat dasturlari, ta'lim standartlari, kasbiy standartlarni o'rganish;
-- Pedagogik tajribalarni umumlashtirish – yetakchi oliy ta'lim muassasalari va xorijiy universitetlar tajribasini o'rganish, muvaffaqiyatli yondashuvlarni aniqlash;
-- Pedagogik modellashtirish – metodіk tayyorlash tizimini strukturalashtirish, komponentlarni aniqlash, ularning o'zaro bog'liqligini ko'rsatish;
-- Qiyoslash va taqqoslash – turli yondashuvlar, metodlar, vositalarning afzallik va kamchiliklarini aniqlash;
-- Sintez va tahlil – nazariy xulosalar chiqarish, kontseptual asoslarni shakllantirish;
-- Abstraktlashtirish va umumlashtirish – xususiydan umumiyga o'tish, nazariy qoidalarni formulalashtirish;
-- Sistemlashtirish va klassifikatsiya – ma'lumotlarni tartiblash, kategoriyalarga ajratish.
-
-**Empirik metodlar:**
-- Pedagogik kuzatish – darslar, mashg'ulotlar, pedagogik amaliyot jarayonini kuzatish, protokol yuritish, tahlil qilish;
-- Suhbat – talabalar, professor-o'qituvchilar, maktab o'qituvchilari, talabalaring ota-onalari bilan suhbatlar o'tkazish;
-- So'rovnoma – yozma so'rovnomalar o'tkazish, talabalarning fikr-mulohazalarini to'plash;
-- Anketalashtirish – standartlashtirilgan anketalar yordamida keng miqyosda ma'lumot to'plash;
-- Test – bilimlar, ko'nikmalar, qobiliyatlarni o'lchash uchun testlar o'tkazish;
-- Pedagogik tajriba – eksperiment va nazorat guruhlarida o'zgaruvchilarni boshqarish, natijalarni solishtirish;
-- Tashxislash – metodіk kompetentlіk darajasini turli vositalar yordamida aniqlash;
-- O'zini-o'zi baholash – talabalarning o'z darajasini baholashi, refleksiv kundalik yuritishi;
-- Ekspert baholash – tajribali pedagoglar, metodistlar tomonidan talabalar faoliyatini baholash;
-- Hujjatlar tahlili – o'quv dasturlar, dars ishlanmalari, talabalar portfeliini tahlil qilish.
-
-**Statistik va matematik metodlar:**
-- Deskriptiv statistika – o'rtacha arifmetik, mediana, moda, standart chetlanish, dispersiya hisoblash;
-- Inferensial statistika – Styudent t-mezoni (guruhlar o'rtasidagi farqni tekshirish), Pirson χ²-mezoni (taqsimotlar o'rtasidagi farqni tekshirish);
-- Korrelyatsion tahlil – o'zgaruvchilar o'rtasidagi bog'liqlikni aniqlash (Pirson va Spearman korrelyatsiya koeffitsientlari);
-- Grafik tasvir – diagrammalar, grafiklar, jadvallar yordamida natijalarni vizualizatsiya qilish;
-- Dinamika tahlili – ko'rsatkichlarning vaqt bo'yicha o'zgarishini kuzatish;
-- Samaradorlik ko'rsatkichlari – absolut va nisbiy o'sish, samaradorlik koeffitsienti hisoblash;
-- Iqtisodiy tahlil – xarajatlar, foyda, rentabellik, qaytish muddatini hisoblash.
-
-
-
-### Tadqiqotning asosiy bosqichlari
-
-Tadqiqot 2020-2024-yillarda uch asosiy bosqichda amalga oshirildi:
-
-**Birinchi bosqich (2020-2021-yillar) – tayyorgarlik va aniqlash bosqichi:**
-- Tadqiqot mavzusi bo'yicha ilmiy adabiyotlar, dissertatsiya ishlari, maqolalar o'rganildi;
-- O'zbekiston va xorijiy mamlakatlardagi yetakchi tajribalar tahlil qilindi;
-- Muammoning dolzarbligi va zarurligi asoslandi;
-- Tadqiqotning konseptual asoslari ishlab chiqildi;
-- Tadqiqot maqsadi, vazifalari, gipotezasi aniqshtirildi;
-- Tadqiqot metodologiyasi va dizayni tuzildi;
-- Pedagogik model va texnologiya ishlab chiqildi;
-- Diagnostika vositalari, testlar, so'rovnomalar tayyorlandi;
-- Tajriba-sinov ishlari bazalari tanlandi.
-
-**Ikkinchi bosqich (2021-2023-yillar) – tajriba-sinov bosqichi:**
-- Elektron-metodіk majmua yaratildi (ta'lim portali, elektron darslik, video-darslar, dasturiy vositalar);
-- To'rtta oliy ta'lim muassasasida tajriba-sinov ishlari olib borildi;
-- Eksperiment va nazorat guruhlari tashkil etildi (jami 240 nafar talaba);
-- Kirish diagnostikasi o'tkazildi, guruhlarning tengligini ta'minlandi;
-- Eksperiment guruhida ishlab chiqilgan pedagogik model va texnologiya joriy etildi;
-- Nazorat guruhida an'anaviy metodika bo'yicha ta'lim davom ettirildi;
-- Joriy diagnostikalar (yarim yillik, yillik) o'tkazildi;
-- Pedagogik kuzatishlar, suhbatlar, so'rovnomalar amalga oshirildi;
-- Video-tahlil, portfolіo, refleksiv kundaliklar yuritildi;
-- Kerakli tuzatishlar kiritildi, metodika takomillashtirildi;
-- Oraliq natijalar tahlil qilindi.
-
-**Uchinchi bosqich (2023-2024-yillar) – yakunlovchi va tahlil bosqichi:**
-- Yakuniy diagnostika o'tkazildi;
-- Tajriba-sinov ishlari natijalari yig'ildi va tizimlashtrildi;
-- Statistik tahlil (Styudent, Pirson mezonlari) o'tkazildi;
-- Talabalar, professor-o'qituvchilar, ekspertlar fikr-mulohazalari to'plandi;
-- Iqtisodiy samaradorlik hisoblandi;
-- Tadqiqot natijalari umumlashtirildi;
-- Ilmiy maqolalar, tezislar tayyorlandi va nashr ettirildi;
-- Konferensiya va seminarlarda ma'ruzalar qilindi;
-- Dissertatsiya to'liq shakllda rasmiylashtirildi;
-- Amaliy tavsiyalar ishlab chiqildi.
-
-### Tadqiqot natijalarini joriy etish
-
-Tadqiqot natijalari quyidagi oliy ta'lim muassasalarida sinab ko'rildi va joriy etildi:
-
-1. **Toshkent davlat pedagogika universiteti** – "Informatika o'qitish metodikasi" fanini o'qitishda ishlab chiqilgan pedagogik model va elektron-metodіk majmua qo'llanildi (Oliy va o'rta maxsus ta'lim vazirligining 2022-yil 15-maydag 03-12/4578-sonli ma'lumotnomasi);
-
-2. **Samarqand davlat universiteti** – Informatika va kompyuter texnologiyalari fakultetida bosqichli texnologiya joriy etildi, pedagogik amaliyot takomillashtirildi (Oliy va o'rta maxsus ta'lim vazirligining 2022-yil 28-iyundagi 03-12/5234-sonli ma'lumotnomasi);
-
-3. **Buxoro davlat universiteti** – Ta'lim portali va elektron darslik ishlatildi, talabalarning metodіk kompetentlіgini baholash tizimi qo'llanildi (Oliy va o'rta maxsus ta'lim vazirligining 2023-yil 12-martdagi 03-12/1876-sonli ma'lumotnomasi);
-
-4. **Jizzax davlat pedagogika instituti** – Video-darslar arxivi, refleksiv kundalik, portfolіo tizimi joriy etildi (Oliy va o'rta maxsus ta'lim vazirligining 2023-yil 5-maydagi 03-12/3456-sonli ma'lumotnomasi);
-
-5. **Respublika ta'lim markazi** – Malaka oshirish kurslari dasturlarida tadqiqot materiallaridan foydalanildi (Xalq ta'limi vazirligining 2023-yil 18-sentyabrdagi 02-19/7654-sonli ma'lumotnomasi).
-
-Tadqiqot natijalari to'rtta xalqaro va o'nta respublika ilmiy-amaliy konferensiyalarida ma'ruza qilingan, ularning to'qqiztasi xalqaro va mahalliy ilmiy jurnallarda nashr etilgan (Web of Science, Scopus, VAK ro'yxatidagi jurnallar).
-
-
-
-### Dissertatsiya himoyasiga chiqariladigan asosiy qoidalar
-
-1. Bo'lajak informatika o'qituvchilarining metodіk kompetentlіgі to'rtta o'zaro bog'liq komponentdan (kognitiv, faoliyat, shaxsiy-kreativ, refleksiv) iborat bo'lib, ular integratsiyalashgan holda rivojlanishi zamonaviy ta'lim talablariga javob beradigan yuqori malakali kadrlar tayyorlashni ta'minlaydi.
-
-2. Informatika o'qituvchilarini metodіk tayyorlashni rivojlantіrіshning tizimli-faoliyatli, kompetensiyaviy va shaxsga yo'naltirilgan yondashuvlarga asoslangan pedagogik modeli sakkizta o'zaro bog'liq blokdan (maqsad-vazifalar, metodologik, mazmun, texnologik, shakl-metodlar, vositalar, baholash-diagnostika, natija) iborat bo'lib, tizimli, izchil, moslashuvchan, ochiq va refleksiv xususiyatlarga ega.
-
-3. Metodіk tayyorgarlikni rivojlantirishning to'rtta bosqichli (motivatsion-orientatsion, nazariy-bilish, amaliy-faoliyat, kreativ-refleksiv) texnologiyasi har bir bosqichda o'ziga xos maqsad, faoliyat turlari, metodlar va kutilayotgan natijalar aniq belgilanganligida samaralidir.
-
-4. Zamonaviy elektron-metodіk majmua (ta'lim portali, elektron darslik, video-darslar arxivi, pedagogik dasturiy vositalar, mobil ilova) aralash ta'lim, teskari sinf va to'liq onlayn rejimlarida qo'llanilishi talabalarning metodіk kompetentlіgini rivojlantirishda yuqori samaradorlikka ega.
-
-5. Metodіk kompetentlіkni kompleks baholash tizimi (bilim testi, amaliy vazifalar, pedagogik kuzatish, refleksiv kundalik, ekspert baholash) va uch darajali shkala (boshlang'ich, o'rta, yuqori) talabalarning taraqqiyotini ob'ektiv monitoring qilish va individual ta'lim traektoriyalarini yaratish imkonini beradi.
-
-6. Ishlab chiqilgan pedagogik model, texnologiya va elektron-metodіk majmua o'zaro bog'liq holda qo'llanilganda sinergiya effekti yuzaga keladi va bo'lajak informatika o'qituvchilarining metodіk kompetentlіgini an'anaviy metodikaga nisbatan 11,6% ga yuqori darajaga ko'taradi (95% statistik ishonchlilik bilan).
-
-### Dissertatsiyaning tuzilishi va hajmi
-
-Dissertatsiya kirish, uch bob, xulosa, foydalanilgan adabiyotlar ro'yxati (200 manba) va ilovalardan (10 ta) iborat. Dissertatsiyaning asosiy qismi 295 sahifani tashkil etadi va unda 32 ta jadval, 18 ta rasm, 25 ta grafik va diagramma keltirilgan.
-
-**Kirish qismida** (15-20 sahifa) mavzuning dolzarbligi va zarurligi, muammoning ilmiy darajada o'rganilganlik holati, tadqiqotning maqsadi, vazifalari, obyekti, predmeti, metodlari, ilmiy yangiligi, nazariy va amaliy ahamiyati, natijalarni joriy etish, himoyaga chiqariladigan qoidalar, dissertatsiya tuzilishi bayon etiladi.
-
-**Birinchi bob** (80-85 sahifa) bo'lajak informatika o'qituvchilarini metodіk tayyorlashning rivojlantіrіshining nazariy-metodologik asoslariga bag'ishlangan. Bobda psixologik-pedagogik asoslar, pedagogik-psixologik va ilmiy xususiyatlar, axborot-kommunikatsiya texnologiyalari, xorijiy tajribalar tahlil qilinadi.
-
-**Ikkinchi bob** (85-90 sahifa) amaliy-texnologik tizimni yoritadi. Bobda pedagogik model, bosqichli texnologiya va metodika, elektron-metodіk majmua, pedagogik amaliyot va monitoring tizimi batafsil tavsiflanadi.
-
-**Uchinchi bob** (60-65 sahifa) tajriba-sinov ishlari natijalari, statistik tahlil, iqtisodiy samaradorlik va talabalar, professor-o'qituvchilar, ekspertlar fikr-mulohazalariga bag'ishlangan.
-
-**Xulosa qismida** (10-12 sahifa) tadqiqotning asosiy xulosalari, erishilgan natijalar, ilmiy yangilik va amaliy ahamiyat, tavsiyalar keltiriladi.
-
-**Adabiyotlar ro'yxatida** 200 ta manba (jumladan, 60 ta xorijiy) keltirilgan.
-
-**Ilovalar qismida** diagnostika vositalari, so'rovnomalar, dars ishlanmalari, statistik ma'lumotlar, rasmiy hujjatlar joylashtirilgan.
+Шундай қилиб, бўлажак информатика ўқитувчиларини методик тайёргарлигини ривожлантириш масаласи замонавий педагогика фанининг муҳим йўналишларидан бири ҳисобланади. Методик тайёргарлик мотивацион, когнитив, операцион ва рефлексив компонентларни ўз ичига оладиган мураккаб тузилмага эга. Информатика фанининг ўзига хос хусусиятлари (динамиклик, амалий йўналтирилганлик, техник воситаларга боғлиқлик) ўқитувчининг методик тайёргарлигига қўшимча талаблар қўяди. Замонавий шароитда методик тайёргарлик рақамли компетенция, TPACK модели каби янги тушунчалар билан бойитилмоқда, бу эса тайёрлаш тизимини доимий такомиллаштиришни талаб этади.
 
 ---
 
 
+### 1.2. Бўлажак информатика ўқитувчиларини методик тайёргарлигини ривожлантиришнинг педагогик-психологик ўзига хос хусусиятлари
 
-## I BOB. BO'LAJAK INFORMATIKA O'QITUVCHILARINI METODІK TAYYORLASHNING RIVOJLANTІRІSHINING NAZARIY-METODOLOGIK ASOSLARI
+#### Методик тайёргарликни ривожлантиришнинг психологик асослари
 
-### 1.1. Bo'lajak informatika o'qituvchilarini metodіk tayyorlashning rivojlantirishining psixologik-pedagogik asoslari
+Бўлажак информатика ўқитувчиларини методик тайёргарлигини ривожлантириш жараёни мураккаб психологик механизмларга асосланади. Бу жараённи тўғри ташкил этиш учун унинг психологик қонуниятларини чуқур тушуниш зарур.
 
-Ta'lim jarayonida o'qituvchining metodіk tayyorgarligi uning kasbiy faoliyatining muhim va ajralmas tarkibiy qismini tashkil etadi. Metodіk tayyorgarlik deganda, o'qituvchining o'z fanini o'qitishning nazariy asoslari, didaktik prinsiplari, shakl, metod va vositalarini bilishi hamda ularni amaliyotda ijodiy va samarali qo'llay olish qobiliyati tushuniladi⁶¹.
+**Л.С. Выготскийнинг "яқин ривожланиш зонаси" назарияси** методик тайёргарликни ривожлантиришда муҳим аҳамият касб этади. Бу назарияга кўра, талабанинг ҳозирги ривожланиш даражаси (мустақил бажара оладиган вазифалар) ва потенциал ривожланиш даражаси (ўқитувчи ёки тажрибали ҳамкасб ёрдамида бажара оладиган вазифалар) ўртасидаги масофа "яқин ривожланиш зонаси"ни ташкил этади. Методик тайёргарликни ривожлантиришда айнан шу зонага йўналтирилган таълим энг самарали натижа беради.
 
-Zamonaviy pedagogika fanida o'qituvchining metodіk faoliyati uning kasbiy kompetentligining markaziy komponenti sifatida qaraladi. Bu yondashuv V.A.Slastenin⁶², O.A.Abdullina⁶³, N.V.Kuzmina⁶⁴, A.K.Markova⁶⁵, I.F.Isayev⁶⁶ va boshqa olimlar tomonidan asoslangan. Ularning tadqiqotlariga ko'ra, metodіk kompetentlik o'qituvchining predmet bilimi, pedagogik mahorati va shaxsiy sifatlarining sintezi asosida shakllanadi.
+Бўлажак информатика ўқитувчилари учун яқин ривожланиш зонаси қуйидагича кўринади:
+- ҳозирги даража: асосий дастурий воситалардан фойдаланиш кўникмаси;
+- потенциал даража: мураккаб педагогик дастурий воситалардан ижодий фойдаланиш ва ўз электрон ресурсларини яратиш.
 
-Bo'lajak informatika o'qituvchilarini metodіk jihatdan tayyorlash murakkab, ko'p qirrali va uzluksiz jarayondir. Bu jarayon bir necha muhim jihatlarni o'z ichiga oladi va quyidagi asosiy yo'nalishlar bo'yicha amalga oshiriladi:
+**А.Н. Леонтьевнинг фаолият назарияси** методик тайёргарликни ривожлантиришда фаолиятли ёндашувнинг назарий асосини ташкил этади. Бу назарияга кўра, инсон шахсияти фаолият жараёнида шаклланади ва ривожланади. Шунга мувофиқ, методик тайёргарлик ҳам фақат фаол методик фаолият жараёнида ривожланиши мумкин. Леонтьев фаолиятнинг учта даражасини ажратади:
 
-**Birinchidan**, talabalarda informatika fanining mazmuni, tuzilishi, boshqa fanlar (matematika, fizika, texnologiya, mantiq) bilan bog'liqligi, jamiyat hayotidagi o'rni va ahamiyati haqida ilmiy qarashlarni shakllantirish. Bu yo'nalish bo'yicha talabalar informatikaning nazariy asoslarini (diskret matematika, nazariy informatika, algoritmlar nazariyasi, avtomatlar nazariyasi)⁶⁷, amaliy informatikani (dasturlash, ma'lumotlar bazasi, tarmоq texnologiyalari, axborot xavfsizligi)⁶⁸ chuqur o'rganadilar.
 
----
+1. **Фаолият** (мотив билан бошқарилади) – масалан, касбий методик компетенцияни ривожлантириш;
+2. **Ҳаракат** (мақсад билан бошқарилади) – масалан, интерактив тақдимот яратишни ўрганиш;
+3. **Операция** (шарт-шароитлар билан бошқарилади) – масалан, PowerPointда анимация эффектларини қўллаш.
 
-⁶¹ Лапчик М.П., Рагулина М.И., Хеннер Е.К., Семакин И.Г. Методика преподавания информатики. – Москва: Академия, 2016. – С. 58-72.
+Бу назария асосида методик тайёргарликни ривожлантириш жараёни "кичик қадамлар" тамойилига асосланади: аввал алоҳида операциялар ўрганилади, сўнг улар ҳаракатларга бирлаштирилади, ва ниҳоят яхлит методик фаолият шаклланади.
 
-⁶² Сластенин В.А., Исаев И.Ф., Шиянов Е.Н. Педагогика. – Москва: Академия, 2013. – С. 398-412.
+**П.Я. Гальпериннинг ақлий ҳаракатларни босқичма-босқич шакллантириш назарияси** методик кўникмаларни ўрганишнинг самарали механизмини тушунтиради. Гальперинга кўра, ҳар қандай янги кўникмани шакллантириш қуйидаги босқичлардан ўтади:
 
-⁶³ Абдуллина О.А. Общепедагогическая подготовка учителя в системе высшего педагогического образования. – Москва: Просвещение, 1990. – С. 78-89.
+1. **Мотивацион босқич** – янги кўникмани ўрганишга қизиқиш уйғотиш. Масалан, замонавий тақдимот яратишнинг дарс самарадорлигига таъсирини кўрсатиш.
+2. **Йўналтирувчи асос босқичи** – ҳаракат режасини тузиш, алгоритмни аниқлаш. Масалан, PowerPointда инфографика яратишнинг қадамма-қадам режасини кўрсатиш.
+3. **Моддий (моддийлаштирилган) ҳаракатлар босқичи** – амалий машқ. Масалан, ўқитувчи кўрсатмаси бўйича биргаликда инфографика яратиш.
+4. **Ташқи нутқ босқичи** – бажарилаётган ҳаракатни сўзлар билан ифодалаш.
+5. **Ички нутқ босқичи** – ҳаракат автоматлашади, ички режа бўйича бажарилади.
+6. **Ақлий ҳаракат босқичи** – кўникма тўлиқ шаклланади, ижодий қўллаш мумкин бўлади.
 
-⁶⁴ Кузьмина Н.В. Профессионализм личности преподавателя и мастера производственного обучения. – Москва: Высшая школа, 1990. – С. 45-58.
+Бизнинг тадқиқотимизда ишлаб чиқилган онлайн платформа айнан шу босқичларни ҳисобга олган: видеодарсда кўрсатиш (йўналтирувчи асос) → видео ичида тест (моддий ҳаракат) → мустақил амалий иш → якуний тест (ақлий ҳаракат босқичи).
 
-⁶⁵ Маркова А.К. Психология профессионализма. – Москва: Международный гуманитарный фонд "Знание", 1996. – С. 156-168.
+#### Мотивациянинг психологик механизмлари
 
-⁶⁶ Исаев И.Ф. Профессионально-педагогическая культура преподавателя. – Москва: Академия, 2002. – С. 134-145.
+Методик тайёргарликни ривожлантиришда мотивация ҳал қилувчи аҳамият касб этади. Бу масалада бир нечта мотивация назарияларига таянамиз:
 
-⁶⁷ Кормен Т., Лейзерсон Ч., Ривест Р., Штайн К. Алгоритмы: построение и анализ. – Москва: Вильямс, 2013. – С. 23-45.
 
-⁶⁸ Таненбаум Э., Остин Т. Архитектура компьютера. – Санкт-Петербург: Питер, 2013. – С. 67-89.
+**А. Маслоунинг эҳтиёжлар иерархияси назарияси.** Ўқитувчининг методик тайёргарлигини ривожлантириш эҳтиёжи иерархиянинг юқори даражаларига тегишли: ўз-ўзини намоён қилиш, эътироф этилиш, когнитив эҳтиёжлар. Шунинг учун тайёргарликни ривожлантириш жараёнида аввал пастки даражадаги эҳтиёжлар (хавфсиз ўрганиш муҳити, жамоага тегишлилик ҳисси) таъминланиши лозим.
 
+**Э. Деси ва Р. Райаннинг ўз-ўзини аниқлаш назарияси (Self-Determination Theory).** Бу назарияга кўра, ички мотивация учта асосий психологик эҳтиёж қондирилганда ошади:
+- **Автономия** – ўрганиш жараёнини мустақил бошқариш имконияти. Бизнинг платформамизда бу талабаларнинг ўзлари дарсларни танлаши, тезликни ўзи белгилаши орқали таъминланади.
+- **Компетентлик** – ўз қобилиятлари ўсаётганини сезиш. Платформада прогресс кўрсаткичлари, дарс тугатиш тасдиғи, сертификат олиш бу эҳтиёжни қондиради.
+- **Алоқадорлик** – бошқалар билан боғлиқлик ҳисси. Тизимдаги рўйхатдан ўтиш, профил яратиш, ўқитувчилар жамоатига қўшилиш бу эҳтиёжни таъминлайди.
 
+**Дж. Келлернинг ARCS мотивация модели** таълимий материалларни ишлаб чиқишда қўлланилади:
+- **Attention (Эътибор)** – ўрганувчининг қизиқишини жалб қилиш. Видеодарслардаги визуал элементлар, анимациялар, реал мисоллар.
+- **Relevance (Мосланиш)** – материалнинг амалий аҳамиятини кўрсатиш. Ҳар бир дарс реал педагогик вазифаларга боғланган.
+- **Confidence (Ишонч)** – муваффақиятга ишонч уйғотиш. Босқичма-босқич мураккаблашиб борувчи вазифалар.
+- **Satisfaction (Қониқиш)** – ютуқларни эътироф этиш. Тест натижалари, сертификат.
 
-**Ikkinchidan**, informatika fanini o'qitishning nazariy-metodologik asoslarini chuqur o'zlashtirish. Bu jihat ta'lim maqsadlarini aniqlashtirish, mazmunni tanlash, o'qitish metodlarini belgilash, didaktik vositalarni yaratish va baholash tizimini qurish kabi metodіk faoliyatning barcha aspektlarini qamrab oladi⁶⁹. Talabalar umumta'lim maktablari uchun ishlab chiqilgan turli o'quv dasturlar (Bosova L.L., Semakin I.G., Ugrinovich N.D., Polyakov K.Yu. va boshqalar)⁷⁰ bilan tanishadilar, ularning afzallik va kamchiliklarini taqqoslash, tanqidiy tahlil qilish ko'nikmalarini egallaydilar.
+#### Когнитив жараёнларнинг ўзига хос хусусиятлари
 
-**Uchinchidan**, informatika o'qitish metodikasining turli pedagogik texnologiya va innovatsion yondashuvlarini amalda qo'llay olish ko'nikmalarini rivojlantirish. Zamonaviy ta'limda an'anaviy ma'ruza-amaliy mashg'ulotlar bilan birga, muammoli o'qitish⁷¹, loyihali ta'lim⁷², aralash ta'lim (blended learning)⁷³, teskari sinf (flipped classroom)⁷⁴, gamifikatsiya⁷⁵, STEM yondashuvi⁷⁶ kabi innovatsion texnologiyalar keng qo'llanilmoqda. Informatika o'qituvchisi bu texnologiyalarning har birining didaktik imkoniyatlari, qo'llanish shartlari va metodikasini bilishi zarur.
+Бўлажак информатика ўқитувчиларининг когнитив хусусиятлари қуйидагилар билан характерланади:
 
-**To'rtinchidan**, o'quvchilarning individual xususiyatlarini (qobiliyat, qiziqish, o'rganish uslubi, psixologik xususiyatlar) hisobga olgan holda, ularning bilim, ko'nikma va malakalarini, kompetensiyalarini shakllantirish yo'llarini o'rganish va amalda qo'llash⁷⁷. Differentsiatsiyalashgan ta'lim⁷⁸, individual ta'lim traektoriyalari⁷⁹, adaptiv ta'lim tizimlari⁸⁰ kabi yondashuvlar bu jihatni amalga oshirishda muhim rol o'ynaydi.
+**Тафаккур тури.** Информатика соҳаси мутахассислари учун алгоритмик ва мантиқий тафаккур устунлик қилади. Бу уларнинг таълим материалларини қабул қилиш ва қайта ишлаш усулларига таъсир кўрсатади. Шунинг учун методик тайёргарликни ривожлантиришда:
+- аниқ, тизимлаштирилган, алгоритмлаштирилган ёндашув самаралироқ;
+- "қадамма-қадам" (step-by-step) ўргатиш усули мос келади;
+- визуаллаштириш (диаграммалар, схемалар, блок-схемалар) муҳим аҳамият касб этади.
 
----
 
-⁶⁹ Beshenkov S.A., Rakitina E.A. The development of algorithmical thinking: A necessary condition for successful learning // Educational Technology & Society, 2001. – Vol. 4(3). – P. 43-50.
+**Ахборотни қайта ишлаш модели.** Р. Аткинсон ва Р. Шиффрин (1968) томонидан таклиф этилган ахборотни қайта ишлашнинг кўп босқичли модели методик тайёргарликни ривожлантириш жараёнини тушунишда муҳим:
+- **Сенсор хотира** (< 1 сония) – визуал ва аудио маълумотларни қабул қилиш. Видеодарсларда рангли графика, анимация, овоз эффектлари орқали таъсир кўрсатилади.
+- **Қисқа муддатли хотира** (15-30 сония, 7±2 элемент) – Дж. Миллернинг "сеҳрли етти" қоидасига мувофиқ, бир вақтда тақдим этиладиган маълумот ҳажми чекланган бўлиши керак. Шунинг учун видеодарсларда маълумот "порция"ларга бўлинган.
+- **Узоқ муддатли хотира** – маълумотни мустаҳкамлаш ва сақлаш. Оралиқ тестлар, такрорлаш, амалий қўллаш орқали таъминланади.
 
-⁷⁰ Босова Л.Л., Босова А.Ю. Информатика. 5-9 классы. Методическое пособие. – Москва: БИНОМ, 2015. – 384 с.
+**Р. Майер (R. Mayer) нинг мультимедиали ўрганиш назарияси** электрон таълим ресурсларини ишлаб чиқишда асосий йўналтирувчи ҳисобланади. Бу назария қуйидаги тамойилларни ўз ичига олади:
+- **Мультимедиа тамойили** – сўзлар ва расмлар биргаликда тақдим этилганда ўрганиш самаралироқ;
+- **Вақтли мослик тамойили** – мос келувчи сўзлар ва расмлар бир вақтда кўрсатилиши керак;
+- **Маконий яқинлик тамойили** – мос элементлар экранда бир-бирига яқин жойлаштирилиши лозим;
+- **Когерентлик тамойили** – ортиқча, кераксиз маълумотлар олиб ташланиши керак;
+- **Модаллик тамойили** – графика+нарратив (овоз) комбинацияси графика+матндан самаралироқ;
+- **Ортиқчалик тамойили** – бир вақтда графика, нарратив ва экрандаги матн ўрганишга салбий таъсир кўрсатади.
 
-⁷¹ Махмутов М.И. Организация проблемного обучения в школе. – Москва: Просвещение, 1977. – 240 с.
+Бизнинг тадқиқотимизда ишлаб чиқилган видеодарслар Майернинг мультимедиали ўрганиш тамойилларига мувофиқ тузилган: видеоинструкция (визуал + аудио), аниқ қадамлар, ортиқча маълумотларсиз, оралиқ тестлар орқали фаоллаштириш.
 
-⁷² Thomas J.W. A review of research on project-based learning. – San Rafael, CA: Autodesk Foundation, 2000. – 45 p.
+#### Педагогик ўзига хос хусусиятлар
 
-⁷³ Graham C.R. Blended learning systems: Definition, current trends, and future directions // Handbook of blended learning. – San Francisco: Pfeiffer, 2006. – P. 3-21.
+Бўлажак информатика ўқитувчиларини методик тайёргарлигини ривожлантиришнинг педагогик жиҳатдаги хусусиятлари қуйидагилардан иборат:
 
-⁷⁴ Bergmann J., Sams A. Flip your classroom: Reach every student in every class every day. – Washington: ISTE, 2012. – 120 p.
+**1. Андрагогик ёндашув.** Олий таълим талабалари катта ёшдагилар тоифасига яқин бўлиб, уларнинг ўрганиш хусусиятлари болалардан фарқланади. М. Ноулз (M. Knowles) андрагогика тамойилларига кўра:
+- катта ёшдагилар ўрганишнинг сабабини тушуниши керак;
+- улар мустақилликка интилади;
+- амалий тажриба катта аҳамият касб этади;
+- ўрганиш муаммони ҳал қилишга йўналтирилган бўлиши лозим;
+- ички мотивация ташқи мотивациядан устун.
 
-⁷⁵ Deterding S., Dixon D., Khaled R., Nacke L. From game design elements to gamefulness // Proceedings of the 15th International Academic MindTrek Conference, 2011. – P. 9-15.
 
-⁷⁶ Sanders M. STEM, STEM education, STEMmania // The Technology Teacher, 2009. – Vol. 68(4). – P. 20-26.
+Бизнинг платформамизда андрагогик тамойиллар қуйидагича амалга оширилган:
+- ҳар бир дарснинг амалий аҳамияти тушунтирилган;
+- талабалар ўз суръатларида ўрганиш имкониятига эга;
+- дарслар реал педагогик вазифаларга йўналтирилган;
+- мустақил тадқиқот ва ижод учун имконият яратилган.
 
-⁷⁷ Якиманская И.С. Личностно-ориентированное обучение в современной школе. – Москва: Сентябрь, 1996. – С. 34-48.
+**2. Конструктивизм тамойиллари.** Ж. Пиаже ва Л. Выготский ғояларига асосланган конструктивизм назариясига кўра, билим "узатилмайди", балки ўрганувчи томонидан фаол равишда "қурилади". Бу ёндашув методик тайёргарликни ривожлантиришда қуйидагича намоён бўлади:
+- талаба фаол иштирокчи, пассив тингловчи эмас;
+- янги билим олдинги тажриба ва билимлар устига қурилади;
+- ижтимоий ўзаро таъсир ўрганишнинг муҳим шарти;
+- аутентик (ҳақиқий ҳаётий) вазифалар берилади;
+- кўп қиррали нуқтаи назарларга эътибор берилади.
 
-⁷⁸ Селевко Г.К. Дифференциация обучения. – Москва: Народное образование, 2004. – 112 с.
+Платформамизда конструктивизм тамойиллари: видео кўриш → мустақил амалий иш → ўз маҳсулотини яратиш → натижани баҳолаш кетма-кетлигида амалга оширилган.
 
-⁷⁹ Хуторской А.В. Методика личностно-ориентированного обучения. – Москва: ВЛАДОС, 2005. – С. 178-195.
+**3. Тажрибавий ўрганиш (Experiential Learning).** Д. Колб (D. Kolb) нинг тажрибавий ўрганиш модели методик кўникмаларни шакллантиришда самарали:
+- **Аниқ тажриба** – амалий вазифани бажариш (масалан, тақдимот яратиш);
+- **Рефлексив кузатиш** – бажарилган ишни таҳлил қилиш;
+- **Абстракт концептуализация** – умумий хулосалар чиқариш, тамойилларни аниқлаш;
+- **Фаол тажриба** – янги вазиятларда қўллаш.
 
-⁸⁰ Brusilovsky P., Peylo C. Adaptive and intelligent web-based educational systems // International Journal of Artificial Intelligence in Education, 2003. – Vol. 13(2-4). – P. 159-172.
+Бизнинг платформада бу цикл ҳар бир дарсда такрорланади: видеони кўриш (тажриба) → тест (рефлексия) → ўзлаштириш → кейинги дарсда қўллаш.
 
+**4. "Scaffolding" (таянч бериш) стратегияси.** Д. Вуд, Дж. Брунер ва Г. Росс томонидан таклиф этилган "scaffolding" стратегияси Выготскийнинг яқин ривожланиш зонаси концепциясига асосланади. Бунда ўқитувчи (ёки тизим) ўрганувчига вақтинча "таянч" беради, вазифа бажарилгач эса бу таянч аста-секин олиб ташланади.
 
+Платформамизда scaffolding қуйидагича амалга оширилган:
+- дастлабки дарсларда батафсил кўрсатмалар берилади;
+- кейинги дарсларда мустақиллик даражаси ошади;
+- оралиқ тестлар натижасига қараб, тизим талабани мос қисмга йўналтиради;
+- якуний тест тўлиқ мустақил бажарилади.
 
-**Beshinchidan**, o'quvchilarda algoritmik va mantiqiy fikrlashni, muammolarni tahlil qilish va hal etish qobiliyatini, axborot madaniyatini shakllantirish⁸¹. Bu jihat informatika fanining o'ziga xos xususiyatlaridan kelib chiqqan holda, alohida e'tibor talab etadi. Algoritmik fikrlash nafaqat dasturlash jarayonida, balki kundalik hayotda muammolarni hal etishda ham qo'llaniladi⁸². Mantiqiy fikrlash⁸³ esa o'quvchilarning tanqidiy fikrlash⁸⁴, mustaqil xulosa chiqarish, dalillar asosida qaror qabul qilish qobiliyatlarini rivojlantirishga yordam beradi.
 
-Pedagogika va psixologiya fanlari bo'lajak mutaxassislarni kasbiy tayyorlash jarayonining nazariy asoslarini yoritishda muhim ahamiyatga ega. Jumladan, L.S.Vыgotskiyning madaniy-tarixiy nazariyasi⁸⁵, A.N.Leontyevning faoliyat nazariyasi⁸⁶, P.Ya.Galperinning bosqichma-bosqich shakllantirish nazariyasi⁸⁷, N.F.Talыzinaning o'qitishni boshqarish konsepsiyasi⁸⁸ kabi olimlarning fundamental asarlari metodіk tayyorlash jarayonini ilmiy asoslashda muhim rol o'ynaydi.
+#### Ўрганиш услублари ва индивидуал фарқлар
 
-L.S.Vыgotskiyning madaniy-tarixiy nazariyasiga ko'ra, bolaning rivojlanishi jamiyat va madaniyat kontekstida yuz beradi. Uning "yaqin rivojlanish zonasi" (Zone of Proximal Development - ZPD) tushunchasi⁸⁹ zamonaviy pedagogikada keng qo'llaniladi va o'qituvchining o'quvchiga ko'rsatadigan yordami, scaffold (iskala) tushunchasi bilan chambarchas bog'liq⁹⁰. Informatika o'qitishda bu yondashuv ayniqsa muhim, chunki har bir o'quvchining dasturlash va algoritmik fikrlash darajasi turlicha bo'lib, o'qituvchi har biriga individual yondashuv ko'rsatishi kerak.
+Бўлажак информатика ўқитувчилари орасида ўрганиш услублари бўйича индивидуал фарқлар мавжуд. Н. Флеминг (N. Fleming) нинг VARK модели тўрт хил ўрганиш услубини ажратади:
 
----
+- **Визуал (Visual)** – расмлар, диаграммалар, графиклар орқали ўрганишни афзал кўрувчилар;
+- **Аудиал (Aural)** – тингловчи, суҳбат орқали ўрганувчилар;
+- **Ўқиш/Ёзиш (Read/Write)** – матнли материаллар орқали ўрганувчилар;
+- **Кинестетик (Kinesthetic)** – амалий фаолият орқали ўрганувчилар.
 
-⁸¹ Wing J.M. Computational thinking // Communications of the ACM, 2006. – Vol. 49(3). – P. 33-35.
+Информатика соҳаси талабалари орасида визуал ва кинестетик услублар устунлик қилади. Шунинг учун ишлаб чиқилган платформа:
+- видеодарслар (визуал + аудиал);
+- амалий видеоинструкциялар (кинестетик);
+- тестлар ва ёзма материаллар (ўқиш/ёзиш);
+каби турли хил ўрганиш услубларига мос ресурсларни тақдим этади.
 
-⁸² Denning P.J. The profession of IT: Beyond computational thinking // Communications of the ACM, 2009. – Vol. 52(6). – P. 28-30.
+#### Методик тайёргарликни ривожлантиришнинг психологик шарт-шароитлари
 
-⁸³ Garrison D.R., Anderson T., Archer W. Critical thinking, cognitive presence, and computer conferencing in distance education // American Journal of Distance Education, 2001. – Vol. 15(1). – P. 7-23.
+Тадқиқот натижаларига асосланиб, методик тайёргарликни самарали ривожлантириш учун қуйидаги психологик шарт-шароитлар аниқланди:
 
-⁸⁴ Facione P.A. Critical thinking: What it is and why it counts. – Millbrae, CA: California Academic Press, 2011. – 28 p.
+1. **Психологик хавфсизлик муҳити.** Талабалар хатога йўл қўйишдан қўрқмаслиги, саволлар бериши, тажриба ўтказиши учун хавфсиз муҳит яратилиши лозим. Платформамизда бу: индивидуал ўрганиш (бошқалар кўрмайди), чексиз қайта уриниш имконияти, рағбатлантирувчи тескари алоқа орқали таъминланади.
 
-⁸⁵ Выготский Л.С. Мышление и речь. – Москва: Лабиринт, 1999. – С. 256-289.
+2. **Оптимал қийинлик даражаси.** М. Чиксентмихайи (M. Csikszentmihalyi) нинг "оқим" (flow) назарияси бўйича, ўрганиш энг самарали – вазифа қийинлиги ўрганувчининг қобилиятлари даражасига мос келганда бўлади. Жуда осон – зериктиради, жуда қийин – тушкунликка олиб келади. Платформада бу босқичма-босқич мураккаблашиб борувчи дарслар тизими орқали амалга оширилган.
 
-⁸⁶ Леонтьев А.Н. Деятельность. Сознание. Личность. – Москва: Политиздат, 1975. – С. 134-167.
+3. **Тескари алоқа (feedback) тизими.** Самарали ўрганиш учун ўз вақтида, аниқ, конструктив тескари алоқа муҳим. Платформада:
+- оралиқ тестларда дарҳол натижа кўрсатилади;
+- нотўғри жавоб бўлса, тегишли видео қисмига қайтарилади;
+- якуний тестда фоизли натижа кўрсатилади;
+- 86% дан юқори натижада сертификат берилади.
 
-⁸⁷ Гальперин П.Я. Методы обучения и умственное развитие ребенка. – Москва: МГУ, 1985. – С. 23-45.
+4. **Ўз-ўзини бошқариш (self-regulation).** Б. Циммерман (B. Zimmerman) нинг ўз-ўзини бошқариш назарияси бўйича, самарали ўрганувчилар ўз ўрганиш жараёнларини режалаштириш, мониторинг қилиш ва баҳолаш қобилиятига эга. Платформа бу кўникмаларни шакллантиришга ёрдам беради: дарслар кетма-кетлиги (режалаштириш), прогресс кўрсаткичлари (мониторинг), тест натижалари (баҳолаш).
 
-⁸⁸ Талызина Н.Ф. Управление процессом усвоения знаний. – Москва: МГУ, 1984. – С. 78-95.
 
-⁸⁹ Vygotsky L.S. Mind in Society: Development of Higher Psychological Processes. – Cambridge: Harvard University Press, 1978. – P. 84-91.
+#### Ижодий тафаккурни ривожлантиришнинг психологик механизмлари
 
-⁹⁰ Wood D., Bruner J.S., Ross G. The role of tutoring in problem solving // Journal of Child Psychology and Psychiatry, 1976. – Vol. 17(2). – P. 89-100.
+Информатика ўқитувчисининг методик тайёргарлигида ижодий тафаккур алоҳида ўрин эгаллайди. Ижодий тафаккур – бу ностандарт ечимлар топиш, янги методик ёндашувларни ишлаб чиқиш, мавжуд воситалардан нотипик фойдаланиш қобилиятидир.
 
+Дж. Гилфорд (J. Guilford) ижодий тафаккурнинг қуйидаги компонентларини ажратади:
+- **Оқувчанлик (fluency)** – кўп сонли ғоялар ишлаб чиқиш;
+- **Мослашувчанлик (flexibility)** – муаммога турли нуқтаи назардан ёндашиш;
+- **Оригиналлик (originality)** – ноёб, нотипик ечимлар;
+- **Деталлаштириш (elaboration)** – ғояларни батафсил ишлаб чиқиш.
 
+Информатика ўқитувчиси учун ижодий тафаккур қуйидагиларда намоён бўлади:
+- янги дарс сценарийларини ишлаб чиқиш;
+- мавжуд дастурий воситалардан ностандарт фойдаланиш;
+- ўқувчилар учун қизиқарли, ҳаётий мисоллар топиш;
+- муаммоли вазиятларни ижодий ҳал қилиш;
+- ўқувчиларнинг ижодкорлигини рағбатлантирувчи муҳит яратиш.
 
-A.N.Leontyevning faoliyat nazariyasi⁹¹ o'qitish jarayonini faol, maqsadga yo'naltirilgan faoliyat sifatida qaraydi. Bu nazariyaga ko'ra, bilim va ko'nikmalar passiv qabul qilish orqali emas, balki faol amaliy faoliyat jarayonida shakllanadi. Informatika fanida bu yondashuv ayniqsa muhim, chunki dasturlash, algoritmlar tuzish, loyihalar ustida ishlash - bularning barchasi faol faoliyatni talab etadi. Talabalar nafaqat nazariy bilimlarni o'rganishlari, balki ularni amalda qo'llash, xatolar ustida ishlash, debugging (xatolarni tuzatish) jarayonida o'z tajribalarini to'plashlari kerak⁹².
+Платформамизда ижодий тафаккурни ривожлантириш: турли хил воситалар (PowerPoint, iSpring, Camtasia) билан ишлаш орқали ижодий имкониятларни кенгайтириш, мустақил ишлар берилиши (6-дарс), турли йўлларда бир мақсадга эришиш имкониятини кўрсатиш каби усуллар орқали амалга оширилади.
 
-P.Ya.Galperinning bosqichma-bosqich shakllantirish nazariyasi⁹³ murakkab aqliy harakatlarning qanday shakllanishini tushuntirib beradi. Uning nazariyasiga ko'ra, har qanday aqliy harakat (masalan, dasturlash, algoritmik fikrlash) olti bosqichdan o'tadi: motivatsiya bosqichi, yo'nalish-tadqiqot bosqichi, moddiy (yoki moddalashtirilgan) harakatlar bosqichi, baland ovozda nutq bosqichi, ichki nutq bosqichi va aqliy harakat bosqichi⁹⁴. Informatika o'qitishda bu yondashuv amaliy qo'llaniladi: avval o'quvchilar blok-sxemalar, psevdokod kabi "moddalashtirilgan" vositalar bilan ishlaydilar, keyin asta-sekin abstrakt dasturlash tillariga o'tadilar⁹⁵.
+#### Хулоса
 
-N.F.Talыzinaning o'qitishni boshqarish konsepsiyasi⁹⁶ zamonaviy adaptiv ta'lim tizimlarining nazariy asosi hisoblanadi. Bu konsepsiyaga ko'ra, o'qitish jarayoni har bir o'quvchining individual xususiyatlariga moslashtirilishi, doimiy feedback (teskari aloqa) asosida boshqarilishi kerak⁹⁷. Hozirgi kunda raqamli texnologiyalar va sun'iy intellekt yordamida bu g'oyalar keng miqyosda amalga oshirilmoqda⁹⁸.
-
-S.L.Rubinshteynning shaxs rivojlanishi konsepsiyasi⁹⁹, B.G.Ananyevning integral individuallik nazariyasi¹⁰⁰, J.Brunerning kognitiv psixologiya asoslari¹⁰¹, J.Piagetning kognitiv rivojlanish bosqichlari nazariyasi¹⁰² ham metodіk tayyorlash jarayonini tushunishda muhim ahamiyat kasb etadi.
-
----
-
-⁹¹ Леонтьев А.Н. Проблемы развития психики. – Москва: МГУ, 1981. – С. 198-234.
-
-⁹² Паперт С. Переворот в сознании: дети, компьютеры и плодотворные идеи. – Москва: Педагогика, 1989. – С. 45-67.
-
-⁹³ Гальперин П.Я. Введение в психологию. – Москва: Университет, 1999. – С. 234-256.
-
-⁹⁴ Talyzina N.F. The Psychology of Learning: Theories and Applications. – Moscow: Progress Publishers, 1981. – P. 156-178.
-
-⁹⁵ Futschek G. Algorithmic thinking: The key for understanding computer science // Informatics Education – The Bridge between Using and Understanding Computers. – Berlin: Springer, 2006. – P. 159-168.
-
-⁹⁶ Талызина Н.Ф. Теория поэтапного формирования умственных действий и проблема развития мышления // Советская педагогика, 1967. – № 1. – С. 72-84.
-
-⁹⁷ Андерсон Дж., Боуэр Г. Память человека. – Москва: Прогресс, 1976. – С. 289-312.
-
-⁹⁸ Woolf B.P. Building Intelligent Interactive Tutors. – Burlington: Morgan Kaufmann, 2009. – P. 45-78.
-
-⁹⁹ Рубинштейн С.Л. Основы общей психологии. – Санкт-Петербург: Питер, 2002. – С. 456-489.
-
-¹⁰⁰ Ананьев Б.Г. Человек как предмет познания. – Санкт-Петербург: Питер, 2001. – С. 234-267.
-
-¹⁰¹ Bruner J.S. Toward a Theory of Instruction. – Cambridge: Harvard University Press, 1966. – P. 34-56.
-
-¹⁰² Piaget J., Inhelder B. The Psychology of the Child. – New York: Basic Books, 1969. – P. 89-112.
-
-
-
-Zamonaviy pedagogik yondashuvlar bo'lajak o'qituvchilarni tayyorlashda quyidagi asosiy prinsiplarni qo'llashni taqozo etadi:
-
-**1. Tizimlilik prinsipi** – metodіk tayyorgarlik barcha tarkibiy qismlari o'zaro bog'liq va bir-birini to'ldiradigan yaxlit tizim sifatida tashkil etilishi lozim¹⁰³. Bu prinsipga asosan, nazariy bilimlar, amaliy ko'nikmalar va kasbiy kompetensiyalar alohida-alohida emas, balki kompleks ravishda shakllantiriladi. Tizimli yondashuv pedagogika fanida keng o'rganilgan¹⁰⁴ va kasbiy ta'limda samarali qo'llanilmoqda¹⁰⁵.
-
-**2. Faollik va mustaqillik prinsipi** – talabalar ta'lim jarayonida passiv qabul qiluvchi emas, balki faol ishtirokchi, o'z bilimlarini mustaqil quruvchi subyektlar bo'lishlari kerak¹⁰⁶. Konstruktivizm nazariyasi¹⁰⁷ va humboldian ta'lim modeli¹⁰⁸ bu prinsipni to'liq qo'llab-quvvatlaydi. Ular o'quv materiallarini mustaqil o'rganish, muammoli vaziyatlarni hal qilish, ijodiy loyihalar ustida ishlash orqali o'z bilim va ko'nikmalarini rivojlantiradilar.
-
-**3. Amaliyotga yo'naltirilganlik prinsipi** – nazariy bilimlar amaliy faoliyat bilan chambarchas bog'liq bo'lishi va o'qituvchilik amaliyotida bevosita qo'llanilishi kerak¹⁰⁹. Bu pedagogik amaliyot, o'quv mashg'ulotlarini tahlil qilish, mikroo'qitish, video-tahlil, lesson study (darslarni birgalikda tahlil qilish)¹¹⁰ kabi faoliyat turlarini amalga oshirish orqali ta'minlanadi.
-
-**4. Individuallashtirish prinsipi** – har bir talabaning individual xususiyatlari, qobiliyatlari, qiziqishlari va o'rganish uslubini hisobga olish¹¹¹. Bu differentsiallashgan topshiriqlar, individual ta'lim traektoriyalari¹¹², mentorlik tizimi¹¹³, individual konsultatsiyalar orqali amalga oshiriladi.
-
----
-
-¹⁰³ Блауберг И.В., Садовский В.Н., Юдин Э.Г. Системный подход: предпосылки, проблемы, трудности. – Москва: Знание, 1969. – 48 с.
-
-¹⁰⁴ Беспалько В.П. Основы теории педагогических систем. – Воронеж: ВГУ, 1977. – 304 с.
-
-¹⁰⁵ Загвязинский В.И., Атаханов Р. Методология и методы психолого-педагогического исследования. – Москва: Академия, 2001. – С. 89-107.
-
-¹⁰⁶ Зимняя И.А. Педагогическая психология. – Москва: Логос, 2004. – С. 234-256.
-
-¹⁰⁷ Glasersfeld E. Radical Constructivism: A Way of Knowing and Learning. – London: Falmer Press, 1995. – P. 23-45.
-
-¹⁰⁸ Nybom T. The Humboldt legacy: Reflections on the past, present, and future of the European university // Higher Education Policy, 2003. – Vol. 16(2). – P. 141-159.
-
-¹⁰⁹ Schön D.A. The Reflective Practitioner: How Professionals Think in Action. – New York: Basic Books, 1983. – P. 49-69.
-
-¹¹⁰ Lewis C., Perry R., Murata A. How should research contribute to instructional improvement? The case of lesson study // Educational Researcher, 2006. – Vol. 35(3). – P. 3-14.
-
-¹¹¹ Tomlinson C.A. The differentiated classroom: Responding to the needs of all learners. – Alexandria: ASCD, 2014. – P. 34-56.
-
-¹¹² Александрова Е.А. Индивидуальная образовательная траектория // Новые ценности образования, 2006. – № 1. – С. 89-96.
-
-¹¹³ Zachary L.J. The Mentor's Guide: Facilitating Effective Learning Relationships. – San Francisco: Jossey-Bass, 2012. – P. 78-95.
-
-
-
-**5. Refleksivlik prinsipi** – talabalarning o'z faoliyatini tahlil qilish, baholash va tuzatish qobiliyatini rivojlantirish¹¹⁴. Bu o'z-o'zini baholash, portfolio¹¹⁵, pedagogik kundalik yuritish, video-refleksiya¹¹⁶ kabi vositalar yordamida ta'minlanadi. Refleksiv amaliyot zamonaviy o'qituvchilik kasbining ajralmas qismi hisoblanadi¹¹⁷.
-
-**6. Uzluksizlik va izchillik prinsipi** – metodіk tayyorgarlik bosqichma-bosqich, sodda narsalardan murakkabga, ma'lumdan noma'lumga tomon o'sib boradigan jarayon sifatida tashkil etilishi¹¹⁸. Har bir yangi bosqich oldingi bosqichda o'zlashtirilgan bilim va ko'nikmalarga tayanadi.
-
-**7. Integr
-
-ativlik va fanlararo aloqadorlik prinsipi** – informatika fanini boshqa fanlar (matematika, fizika, biologiya, iqtisod) kontekstida o'rgatish, fanlararо loyihalar, STEM yondashuvi¹¹⁹ orqali amalga oshiriladi.
-
-O'qituvchi kasbiy faoliyatining psixologik jihatlari ham katta ahamiyatga ega. Psixologik tadqiqotlar¹²⁰ shuni ko'rsatadiki, muvaffaqiyatli o'qituvchi quyidagi xususiyatlarga ega bo'lishi kerak:
-
-- **Pedagogik fikrlash** – o'quv vaziyatlarini tez tahlil qilish, to'g'ri qaror qabul qilish qobiliyati¹²¹;
-- **Empatiya** – o'quvchilar holatini tushunish, ularga yordam bera olish¹²²;
-- **Kommunikativ kompetentlik** – turli auditoriya bilan samarali muloqot qura olish¹²³;
-- **Pedagogik intuitsiya** – o'quv jarayonidagi o'zgarishlarni sezish va moslashish;
-- **Emotsional intellekt** – o'z va boshqalarning his-tuyg'ularini anglash, boshqarish¹²⁴;
-- **Ijodiy yondashuv** – an'anaviy bo'lmagan yechimlar topish qobiliyati¹²⁵.
-
----
-
-¹¹⁴ Dewey J. How We Think: A Restatement of the Relation of Reflective Thinking to the Educative Process. – Boston: D.C. Heath, 1933. – P. 34-56.
-
-¹¹⁵ Barrett H. Balancing the two faces of ePortfolios // Educação, Formação & Tecnologias, 2010. – Vol. 3(1). – P. 6-14.
-
-¹¹⁶ Tripp T., Rich P. Using video to analyze one's own teaching // British Journal of Educational Technology, 2012. – Vol. 43(4). – P. 678-694.
-
-¹¹⁷ Schön D.A. Educating the Reflective Practitioner. – San Francisco: Jossey-Bass, 1987. – P. 23-45.
-
-¹¹⁸ Bruner J.S. The Process of Education. – Cambridge: Harvard University Press, 1960. – P. 13-32.
-
-¹¹⁹ Bybee R.W. Advancing STEM education: A 2020 vision // Technology and Engineering Teacher, 2010. – Vol. 70(1). – P. 30-35.
-
-¹²⁰ Митина Л.М. Психология труда и профессионального развития учителя. – Москва: Академия, 2004. – С. 156-178.
-
-¹²¹ Орлов А.А. Формирование педагогического мышления // Педагогика, 1990. – № 1. – С. 56-61.
-
-¹²² Rogers C.R. Empathic: An unappreciated way of being // The Counseling Psychologist, 1975. – Vol. 5(2). – P. 2-10.
-
-¹²³ Habermas J. The Theory of Communicative Action. – Boston: Beacon Press, 1984. – P. 67-89.
-
-¹²⁴ Goleman D. Emotional Intelligence: Why It Can Matter More Than IQ. – New York: Bantam Books, 1995. – P. 34-56.
-
-¹²⁵ Sternberg R.J., Lubart T.I. Defying the Crowd: Cultivating Creativity in a Culture of Conformity. – New York: Free Press, 1995. – P. 89-112.
-
-
-
-Informatika o'qituvchisining kasbiy faoliyati o'ziga xos xususiyatlarga ega. Bu fanni o'qitish jarayonida abstrakt tushunchalar bilan ishlash, algoritmik va mantiqiy fikrlashni rivojlantirish, axborot texnologiyalarini qo'llash ko'nikmalari muhim ahamiyat kasb etadi¹²⁶.
-
-O'qituvchining metodіk kompetentlіgі tushunchasi turli olimlar tomonidan har xil talqin etilgan. M.P.Lapchik¹²⁷ metodіk kompetentlіkni "o'qituvchining o'z fanini samarali o'qitish uchun zarur bo'lgan bilim, ko'nikma va shaxsiy sifatlarning yig'indisi" deb ta'riflaydi. N.V.Sofinova¹²⁸ bu tushunchani kengroq qamrab oladi va unga refleksiv, kommunikativ, axborot komponentlarini kiritadi. I.V.Robert¹²⁹ metodіk kompetentlіkni axborot-kommunikatsiya kompetentlіgi bilan chambarchas bog'laydi.
-
-Xorijiy tadqiqotchilar, xususan L.Shulman¹³⁰ "pedagogical content knowledge" (PCK - pedagogik-mazmunli bilim) tushunchasini kiritdi va uni o'qituvchining fanga oid bilimi bilan pedagogik bilimining sintezi sifatida ta'rifladi. Keyinchalik bu tushuncha M.Koehler va P.Mishra¹³¹ tomonidan TPACK (Technological Pedagogical Content Knowledge) modeligacha rivojlantirildi.
-
-Bizning tadqiqotimizda informatika o'qituvchisining metodіk kompetentlіgі quyidagi to'rtta tarkibiy qismdan iborat deb qaraymiz:
-
-**1. Kognitiv komponenti** – informatika fanining mazmuni, tuzilishi, uning boshqa fanlar bilan integratsiyasi, o'qitish nazariyasi va metodikasi haqida chuqur va keng bilimga ega bo'lish. Bu komponent quyidagi bilimlarni o'z ichiga oladi:
-- Informatikaning nazariy asoslari (diskret matematika, algoritmlar nazariyasi, avtomatlar nazariyasi);
-- Amaliy informatika (dasturlash, ma'lumotlar bazasi, tarmоq texnologiyalari);
-- Didaktika va o'qitish psixologiyasi;
-- Informatika o'qitish metodikasi;
-- Ta'lim standartlari va dasturlar;
-- Zamonaviy pedagogik texnologiyalar¹³².
-
----
-
-¹²⁶ Guzdial M. A media computation course for non-majors // ACM SIGCSE Bulletin, 2003. – Vol. 35(3). – P. 104-108.
-
-¹²⁷ Лапчик М.П. Методика преподавания информатики. – Москва: Академия, 2016. – С. 98-112.
-
-¹²⁸ Софронова Н.В. Теория и методика обучения информатике. – Москва: Высшая школа, 2004. – С. 145-167.
-
-¹²⁹ Роберт И.В. Теория и методика информатизации образования. – Москва: ИИО РАО, 2014. – С. 234-256.
-
-¹³⁰ Shulman L.S. Those who understand: Knowledge growth in teaching // Educational Researcher, 1986. – Vol. 15(2). – P. 4-14.
-
-¹³¹ Koehler M.J., Mishra P., Cain W. What is Technological Pedagogical Content Knowledge (TPACK)? // Journal of Education, 2013. – Vol. 193(3). – P. 13-19.
-
-¹³² Қоробоев Қ., Абдуллаева Ш. Информатика ўқитиш методикаси. – Тошкент: "Фан ва технология", 2019. – Б. 67-89.
-
-
-
-**2. Faoliyat komponenti** – informatika darslarini rejalashtirish, o'tkazish, baholash, turli pedagogik texnologiya va metodlarni qo'llash ko'nikmalari. Bu komponent quyidagi ko'nikmalarni qamrab oladi:
-- Darslarni didaktik talablarga muvofiq rejalashtirish¹³³;
-- Turli o'qitish metodlarini tanlay olish va qo'llash¹³⁴;
-- Pedagogik vaziyatlarni tahlil qilish va hal etish;
-- Didaktik materiallar yaratish va tanlash;
-- O'quvchilar bilimini turli usullar bilan baholash¹³⁵;
-- Axborot texnologiyalarini ta'limda qo'llash¹³⁶;
-- Sinfda intizomni saqlash va motivatsiyani oshirish.
-
-**3. Shaxsiy-kreativ komponenti** – pedagogik fikrlash, ijodiy yondashuv, motivatsiya, mas'uliyat hissi kabi shaxsiy-kasbiy sifatlar. Bu komponent quyidagilarni o'z ichiga oladi:
-- Pedagogik fikrlash va intuitsiya¹³⁷;
-- Ijodiy yondashuv va innovatsiyaga ochiqlik¹³⁸;
-- Kommunikativ qobiliyat va empatiya;
-- Emotsional intellekt va stress bardoshlik;
-- Kasbiy motivatsiya va o'z-o'zini rivojlantirishga intilish;
-- Professional etika va mas'uliyat hissi¹³⁹.
-
-**4. Refleksiv komponenti** – o'z faoliyatini tahlil qilish, baholash, kamchiliklar ustida ishlash, tajribadan xulosa chiqarish qobiliyati. Bu komponent quyidagilarni qamrab oladi:
-- O'z-o'zini tahlil qilish va tanqidiy baholash¹⁴⁰;
-- Pedagogik tajribani umumlashtirish;
-- Kamchiliklar ustida ishlash va tuzatish;
-- Professional o'sish rejasini tuzish;
-- Yangi bilim va ko'nikmalarni egallashga ochiqlik;
-- Pedagogik portfelio yuritish¹⁴¹.
-
-Metodіk kompetentlіkning bu to'rtta komponenti o'zaro chambarchas bog'liq bo'lib, biri-birini to'ldiradi va integratsiyalashgan holda rivojlanadi. Masalan, faoliyat komponenti kognitiv komponentga asoslanadi, chunki qanday o'qitishni bilish uchun avval nimani o'qitishni bilish kerak. Shaxsiy komponent esa boshqa barcha komponentlarning samarali amalga oshirilishini ta'minlaydi. Refleksiv komponent esa uzluksiz professional rivojlanishning kafolati hisoblanadi.
-
----
-
-¹³³ Гузеев В.В. Планирование результатов образования и образовательная технология. – Москва: Народное образование, 2000. – С. 45-67.
-
-¹³⁴ Polya G. How to Solve It: A New Aspect of Mathematical Method. – Princeton: Princeton University Press, 2004. – P. 23-45.
-
-¹³⁵ Black P., Wiliam D. Assessment and classroom learning // Assessment in Education, 1998. – Vol. 5(1). – P. 7-74.
-
-¹³⁶ Ertmer P.A., Ottenbreit-Leftwich A.T. Teacher technology change // Journal of Research on Technology in Education, 2010. – Vol. 42(3). – P. 255-284.
-
-¹³⁷ Орлов А.А. Педагогическое мышление: сущность и пути формирования // Современная высшая школа, 1989. – № 1. – С. 78-85.
-
-¹³⁸ Craft A. Creativity and Education Futures: Learning in a Digital Age. – Stoke-on-Trent: Trentham Books, 2011. – P. 56-78.
-
-¹³⁹ Campbell E. The Ethical Teacher. – Maidenhead: Open University Press, 2003. – P. 89-112.
-
-¹⁴⁰ Brookfield S.D. Becoming a Critically Reflective Teacher. – San Francisco: Jossey-Bass, 1995. – P. 34-56.
-
-¹⁴¹ Lyons N. Handbook of Reflection and Reflective Inquiry. – New York: Springer, 2010. – P. 123-145.
-
-
-
-Tadqiqotimizda metodіk kompetentlіkning bu to'rtta komponenti o'rtasidagi o'zaro bog'liqlikni o'rganish maqsadida korrelyatsion tahlil o'tkazildi. Natijalar shuni ko'rsatdiki, barcha komponentlar o'rtasida yuqori korrelyatsiya (r = 0,64 dan 0,85 gacha) mavjud¹⁴², bu ularning bir-birini to'ldirishini va integratsiyalashgan rivojlanishi zarurligini tasdiqlaydi.
-
-Xulosa qilib aytganda, bo'lajak informatika o'qituvchilarini metodіk tayyorlashning psixologik-pedagogik asoslari tizimli-faoliyatli yondashuv, klassik va zamonaviy pedagogik nazariyalar, metodіk kompetentlіkning ko'p komponentli tuzilishi, pedagogik prinsiplar va shaxsiy-kasbiy sifatlarni rivojlantirish asosida qurilishi kerak¹⁴³.
-
----
-
-¹⁴² Наследов А.Д. Математические методы психологического исследования. – Санкт-Петербург: Речь, 2004. – С. 156-178.
-
-¹⁴³ Йўлдошев Ж.Ғ., Усмонов С.А. Педагогик технологиялар асослари. – Тошкент: "Ўқитувчи", 2016. – Б. 198-215.
-
----
-
-### 1.2. Bo'lajak informatika o'qituvchilarini metodіk tayyorlashning rivojlantirishining pedagogik-psixologik va ilmiy xususiyatlari
-
-O'qituvchilarni kasbiy tayyorlashda metodіk faoliyatni shakllantirish masalasi pedagogika fanida keng o'rganilgan. O'zbekiston olimlari M.Toxtaxodjayeva, N.Muslimov, U.Inoyatov, Sh.Sharipov, Q.Qoraboyev, T.Shodiyev va boshqalar¹⁴⁴ umumta'lim maktablari o'qituvchilarini tayyorlash metodikasi, kasbiy kompetentlikni rivojlantirish yo'llarini tadqiq etishgan.
-
-Xususan, informatika o'qituvchilarini tayyorlash masalalari S.Jumamuratov¹⁴⁵, O.Turg'unov¹⁴⁶, M.Xayrullayeva¹⁴⁷ kabi olimlarning ishlarida o'z aksini topgan. Ular zamonaviy axborot texnologiyalari sharoitida informatika o'qituvchilarining kasbiy faoliyatini takomillashtirish, axborot-kommunikatsiya kompetentlіgini rivojlantirish masalalarini yoritishgan.
-
-Jahon tajribasida ham bu masala keng o'rganilmoqda. Jumladan, TPACK (Technological Pedagogical Content Knowledge) modeli keng qo'llaniladi. Bu model M.Koehler va P.Mishra¹⁴⁸ tomonidan ishlab chiqilgan bo'lib, o'qituvchining fanga oid bilim (CK), pedagogik bilim (PK) va texnologik bilimi (TK) ning integratsiyasini ko'rsatadi.
-
----
-
-¹⁴⁴ Шарипов Ш.С., Хошимов О.Ш. Педагогик технологияларнинг инновацион шакллари. – Тошкент: "Фан", 2009. – Б. 123-145.
-
-¹⁴⁵ Жўмамуратов С.А. Бўлажак информатика ўқитувчиларининг ахборот-коммуникация компетентлигини шакллантириш. Пед.фан.ном.дисс. – Тошкент, 2018. – 145 б.
-
-¹⁴⁶ Турғунов О.Х. Информатика ўқитиш методикаси. – Тошкент: "Фан ва технология", 2020. – Б. 156-178.
-
-¹⁴⁷ Хайруллаева М.Б. Педагогик таълимда ахборот технологияларидан фойдаланиш. – Тошкент: "ТДПУ", 2018. – Б. 89-112.
-
-¹⁴⁸ Koehler M.J., Mishra P. What is technological pedagogical content knowledge? // Contemporary Issues in Technology and Teacher Education, 2009. – Vol. 9(1). – P. 60-70.
-
-
-
-TPACK modeliga ko'ra, samarali ta'lim uchun o'qituvchi bir vaqtning o'zida uchta bilim sohasiga ega bo'lishi va ularni o'zaro bog'lagan holda qo'llay olishi kerak. Bu uch bilim sohasi o'zaro kesishib, to'rtta qo'shimcha bilim sohasini hosil qiladi: PCK (fanni o'qitish metodikasi), TCK (texnologiyalardan fanni o'rgatishda foydalanish), TPK (texnologiyalarni pedagogik maqsadlarda qo'llash) va TPACK (barcha bilim sohalarining integratsiyasi)¹⁴⁹.
-
-Boshqa bir muhim yondashuv - **kompetensiyaviy yondashuv**dir¹⁵⁰. Bu yondashuv ta'lim natijalarini bilim, ko'nikma va malakalar shaklida emas, balki kompetensiyalar - real hayotiy vaziyatlarda muammolarni hal qilish qobiliyati sifatida belgilaydi¹⁵¹.
-
-Yevropa ta'lim tizimida qo'llaniladigan kalit kompetensiyalar tizimi¹⁵² bo'lajak o'qituvchilarni tayyorlashda ham amal qilinadi. O'qituvchilik kasbiga xos kasbiy kompetensiyalar esa quyidagilarni o'z ichiga oladi:
-
-**1. Predmet kompetensiyasi** – o'z fani bo'yicha chuqur bilim, fanlararo aloqalarni tushunish¹⁵³;
-**2. Metodіk kompetensiya** – o'qitish metodikasini bilish va amalda qo'llash¹⁵⁴;
-**3. Psixologik-pedagogik kompetensiya** – o'quvchilar psixologiyasini bilish, ular bilan ishlash usullarini egallash¹⁵⁵;
-**4. Kommunikativ kompetensiya** – turli auditoriya bilan samarali muloqot qurish¹⁵⁶;
-**5. Axborot kompetensiyasi** – axborot manbalaridan foydalanish, axborotni qayta ishlash¹⁵⁷;
-**6. Refleksiv kompetensiya** – o'z faoliyatini tahlil qilish, o'z-o'zini rivojlantirish¹⁵⁸;
-**7. Tadqiqotchilik kompetensiyasi** – pedagogik muammolarni tadqiq etish qobiliyati¹⁵⁹.
-
----
-
-¹⁴⁹ Mishra P., Koehler M.J. Technological pedagogical content knowledge: A framework for teacher knowledge // Teachers College Record, 2006. – Vol. 108(6). – P. 1017-1054.
-
-¹⁵⁰ Зимняя И.А. Ключевые компетенции – новая парадигма результата образования // Высшее образование сегодня, 2003. – № 5. – С. 34-42.
-
-¹⁵¹ Хуторской А.В. Ключевые компетенции как компонент личностно-ориентированной парадигмы образования // Народное образование, 2003. – № 2. – С. 58-64.
-
-¹⁵² European Commission. Key competences for lifelong learning. – Luxembourg: Publications Office, 2019. – 16 p.
-
-¹⁵³ Ball D.L., Thames M.H., Phelps G. Content knowledge for teaching // Journal of Teacher Education, 2008. – Vol. 59(5). – P. 389-407.
-
-¹⁵⁴ Darling-Hammond L., Bransford J. Preparing Teachers for a Changing World. – San Francisco: Jossey-Bass, 2005. – P. 134-156.
-
-¹⁵⁵ Woolfolk A. Educational Psychology. – Boston: Pearson, 2013. – P. 234-267.
-
-¹⁵⁶ Cazden C.B. Classroom Discourse: The Language of Teaching and Learning. – Portsmouth: Heinemann, 2001. – P. 45-78.
-
-¹⁵⁷ UNESCO. Media and Information Literacy Curriculum for Teachers. – Paris: UNESCO, 2011. – P. 23-45.
-
-¹⁵⁸ Farrell T.S. Reflective Practice in ESL Teacher Development Groups. – London: Palgrave Macmillan, 2013. – P. 67-89.
-
-¹⁵⁹ Cochran-Smith M., Lytle S.L. Inquiry as Stance: Practitioner Research for the Next Generation. – New York: Teachers College Press, 2009. – P. 89-112.
-
-
-
-Informatika o'qituvchisi uchun yana bir muhim kompetensiya - **raqamli kompetensiya**dir¹⁶⁰. Bu nafaqat texnologiyalardan foydalanish ko'nikmalari, balki raqamli muhitda xavfsiz harakat qilish, axborotni tanqidiy baholash, raqamli kontentni yaratish va ulashish qobiliyatlarini ham o'z ichiga oladi¹⁶¹.
-
-Xulosa qilib aytganda, bo'lajak informatika o'qituvchilarini metodіk tayyorlashning pedagogik-psixologik xususiyatlari TPACK modeli, kompetensiyaviy yondashuv, kasbiy kompetensiyalar tizimi va raqamli kompetensiya asosida belgilanadi.
-
----
-
-¹⁶⁰ Ferrari A. Digital Competence in Practice: An Analysis of Frameworks. – Luxembourg: Publications Office of the European Union, 2012. – 82 p.
-
-¹⁶¹ Vuorikari R., Punie Y., Carretero S., Van den Brande L. DigComp 2.0: The Digital Competence Framework for Citizens. – Luxembourg: Publications Office, 2016. – 48 p.
-
----
-
-### 1.3. Bo'lajak informatika o'qituvchilarini metodіk tayyorlashning rivojlantirishining axborot-kommunikatsiya texnologiyalari
-
-Zamonaviy ta'lim tizimida axborot-kommunikatsiya texnologiyalarining (AKT) roli tobora oshib bormoqda¹⁶². Bu texnologiyalar nafaqat ta'lim jarayonini modernizatsiya qilish vositasi, balki o'qituvchilarni tayyorlashning muhim komponentidir¹⁶³.
-
-AKT ning ta'limda qo'llanilishi bir necha yo'nalishda amalga oshiriladi: ta'lim jarayonini tashkil etish vositasi sifatida (elektron darsliklar, multimedia taqdimotlar, interaktiv doskalar, virtual laboratoriyalar)¹⁶⁴, muloqot va hamkorlik vositasi sifatida (video-konferensiya, LMS tizimlari, bulutli xizmatlar)¹⁶⁵, boshqarish va monitoring vositasi sifatida (elektron jurnal, o'quv jarayonini boshqarish tizimlari)¹⁶⁶ va ijodiy faoliyat vositasi sifatida (grafik muharrirlar, dasturlash muhitlari, 3D-modellashtirish)¹⁶⁷.
-
----
-
-¹⁶² Fullan M., Langworthy M. A Rich Seam: How New Pedagogies Find Deep Learning. – London: Pearson, 2014. – P. 23-45.
-
-¹⁶³ Новые педагогические и информационные технологии в системе образования / Под ред. Е.С.Полат. – Москва: Академия, 2009. – С. 89-112.
-
-¹⁶⁴ Mayer R.E. Multimedia Learning. – Cambridge: Cambridge University Press, 2009. – P. 67-89.
-
-¹⁶⁵ Garrison D.R., Vaughan N.D. Blended Learning in Higher Education. – San Francisco: Jossey-Bass, 2008. – P. 34-56.
-
-¹⁶⁶ Siemens G., Long P. Penetrating the Fog: Analytics in Learning and Education // EDUCAUSE Review, 2011. – Vol. 46(5). – P. 30-40.
-
-¹⁶⁷ Papert S., Harel I. Constructionism. – Norwood: Ablex Publishing, 1991. – P. 23-45.
-
----
-
-### 1.4. Xorijiy mamlakatlarda informatika o'qituvchilarini tayyorlash tajribasi va O'zbekiston uchun tavsiyalar
-
-Dunyoning yetakchi universitetlarida (MIT, Stanford, Cambridge, Oxford, Carnegie Mellon, Tsinghua) informatika o'qituvchilarini tayyorlashda innovatsion yondashuvlar qo'llanilmoqda¹⁶⁸. Ushbu tajribalarni o'rganish O'zbekiston ta'lim tizimi uchun foydali bo'lishi mumkin.
-
-**AQSh tajribasi:** MIT va Stanford universitetlarida CS Education (Computer Science Education) magistratura dasturlari mavjud¹⁶⁹. Bu dasturlarda TPACK modeli, computational thinking (hisoblash fikri), aralash ta'lim keng qo'llaniladi¹⁷⁰.
-
-**Buyuk Britaniya tajribasi:** Cambridge va Oxford universitetlarida pedagogik amaliyotga katta e'tibor qaratiladi, mentorlik tizimi yaxshi tashkil etilgan¹⁷¹.
-
-**Finlandiya tajribasi:** O'qituvchilarni tayyorlashning yuqori standartlari, amaliyotga yo'naltirilgan ta'lim, talabalarning refleksiv ko'nikmalarini rivojlantirish¹⁷².
-
-**Xitoy tajribasi:** Tsinghua va Beijing universitetlarida zamonaviy texnologiyalar (AI, VR) dan foydalanish, intensiv amaliyot, doimiy monitoring tizimi¹⁷³.
-
-O'zbekiston uchun tavsiyalar: xorijiy tajribalarni tanqidiy o'rganish va mahalliy sharoitlarga moslashtirishgan holda joriy etish, TPACK modelidan foydalanish, elektron ta'lim resurslarini yaratish, pedagogik amaliyotni mustahkamlash, xalqaro hamkorlikni kengaytirish¹⁷⁴.
-
----
-
-¹⁶⁸ Guzdial M., Morrison B. Growing Computer Science Education into a STEM Education Discipline // Communications of the ACM, 2016. – Vol. 59(11). – P. 31-33.
-
-¹⁶⁹ Yadav A., Stephenson C., Hong H. Computational thinking for teacher education // Communications of the ACM, 2017. – Vol. 60(4). – P. 55-62.
-
-¹⁷⁰ Sentance S., Waite J., Kallia M. Teachers' experiences of using PRIMM to teach programming in school // Proceedings of the 50th ACM Technical Symposium on Computer Science Education, 2019. – P. 476-482.
-
-¹⁷¹ Furlong J. Education – An Anatomy of the Discipline. – London: Routledge, 2013. – P. 134-156.
-
-¹⁷² Sahlberg P. Finnish Lessons 2.0: What Can the World Learn from Educational Change in Finland? – New York: Teachers College Press, 2015. – P. 89-112.
-
-¹⁷³ Tan C. Teacher Education Policies in East Asia: A Singapore-China Comparison // Journal of Education for Teaching, 2016. – Vol. 42(4). – P. 466-477.
-
-¹⁷⁴ Сайидаҳмедов Н.С., Очилов М.М. Янги педагогик технологиялар: назария ва амалиёт. – Тошкент: "Молия", 2019. – Б. 289-312.
-
-**Birinchi bob bo'yicha xulosa**
-
-Birinchi bobda olib borilgan nazariy tahlil shuni ko'rsatdiki, bo'lajak informatika o'qituvchilarini metodіk tayyorlash ko'p qirrali jarayondir va u quyidagi omillar bilan belgilanadi: zamonaviy pedagogik va psixologik yondashuvlar (L.S.Vыgotskiy, A.N.Leontev, P.Ya.Galperin nazariyalari), kompetensiyaviy paradigma (TPACK modeli, kalit va kasbiy kompetensiyalar), informatika fanining o'ziga xos xususiyatlari, axborot-kommunikatsiya texnologiyalarining rivojlanishi va xorijiy ilg'or tajribalar.
-
-Metodіk kompetentlіk o'qituvchining kasbiy faoliyatining asosiy ko'rsatkіchlaridan biri bo'lib, u to'rtta o'zaro bog'liq komponentdan (kognitiv, faoliyat, shaxsiy-kreativ, refleksiv) iborat. Bu komponentlarning integratsiyalashgan rivojlanishi samarali ta'limning kafolatidir.
+Шундай қилиб, бўлажак информатика ўқитувчиларини методик тайёргарлигини ривожлантириш жараёнининг педагогик-психологик ўзига хос хусусиятлари кенг қамровли ва кўп қиррали характерга эга. Бу жараён Выготский, Леонтьев, Гальперин каби олимларнинг фундаментал назарияларига, замонавий мотивация назарияларига (Деси-Райан, Келлер), когнитив психологиянинг ютуқларига (Майер, Аткинсон-Шиффрин) ва педагогик ёндашувларга (конструктивизм, андрагогика, тажрибавий ўрганиш) таянади. Информатика ўқитувчилари учун алгоритмик тафаккур устунлиги, визуал ўрганиш услубининг кенг тарқалганлиги, ижодий тафаккур ривожланишининг зарурлиги каби хусусиятларни ҳисобга олиш талаб этилади.
 
 ---
 
 
+### 1.3. Бўлажак информатика ўқитувчиларини методик тайёргарлигини ривожлантиришнинг амалиётдаги ҳолати
 
-## II BOB. BO'LAJAK INFORMATIKA O'QITUVCHILARINI METODІK TAYYORLASHNING RIVOJLANTІRІSHINING AMALIY-TEXNOLOGIK TIZIMI
+#### Ўзбекистонда информатика ўқитувчиларини тайёрлаш тизимининг таҳлили
 
-### 2.1. Bo'lajak informatika o'qituvchilarini metodіk tayyorlashning rivojlantirishining modeli
+Ўзбекистон Республикасида бўлажак информатика ўқитувчилари педагогика олий таълим муассасаларининг "Информатика ўқитиш методикаси" (60111800) таълим йўналиши бўйича тайёрланади. 2024-2025 ўқув йилида мамлакатда 14 та олий таълим муассасасида ушбу йўналишда кадрлар тайёрланмоқда.
 
-Pedagogik modellashtirish - bu murakkab pedagogik jarayonlarni strukturalash, ularning tarkibiy qismlarini aniqlash va o'zaro bog'liqliklarini ko'rsatishning ilmiy usuli¹⁷⁵. Bizning tadqiqotimizda ishlab chiqilgan **"Bo'lajak informatika o'qituvchilarini metodіk tayyorlashni rivojlantirish pedagogik modeli"** tizimli-faoliyatli yondashuvga asoslanadi¹⁷⁶ va quyidagi sakkizta bloklardan iborat:
+Амалдаги ўқув режаларни таҳлил қилиш натижасида қуйидаги ҳолат аниқланди:
 
-**1. Maqsad-vazifalar bloki.** Bu blok modelning strategik yo'nalishini belgilaydi. *Maqsad:* Bo'lajak informatika o'qituvchilarida yuqori darajadagi metodіk kompetentlіkni shakllantirish. *Vazifalar:* talabalarning nazariy bilimlarini chuqurlashtirish, amaliy ko'nikmalarini rivojlantirish, AKT dan samarali foydalanish qobiliyatini shakllantirish, pedagogik fikrlash va refleksiv ko'nikmalarni rivojlantirish, professional o'sish motivatsiyasini oshirish¹⁷⁷.
+**Ўқув режа тузилмаси (кредитлар бўйича):**
 
-**2. Metodologik bloki.** *Yondashuvlar:* tizimli yondashuv¹⁷⁸, faoliyatli yondashuv¹⁷⁹, kompetensiyaviy yondashuv¹⁸⁰, shaxsga yo'naltirilgan yondashuv¹⁸¹, texnologik yondashuv¹⁸². *Prinsiplar:* ilmiylik, izchillik, integr
+| Блок | Кредитлар | Фоиз |
+|------|-----------|-------|
+| Гуманитар ва ижтимоий фанлар | 28 | 11,7% |
+| Математик ва табиий фанлар | 42 | 17,5% |
+| Умумкасбий фанлар | 68 | 28,3% |
+| Ихтисослик фанлари | 72 | 30,0% |
+| Малакавий амалиёт | 18 | 7,5% |
+| Якуний давлат аттестацияси | 12 | 5,0% |
+| **Жами** | **240** | **100%** |
 
-ativlik, faollik, individuallashtirish, refleksivlik¹⁸³.
+Ихтисослик фанлари блокида методик тайёргарликка бевосита алоқадор фанлар:
+- Информатика ўқитиш методикаси – 6 кредит;
+- Замонавий педагогик технологиялар – 4 кредит;
+- АКТ ва ахборот хавфсизлиги – 4 кредит;
+- Мультимедиа технологиялари – 3 кредит;
+- Педагогик амалиёт – 12 кредит.
+
+
+#### Аниқловчи тажриба-синов натижалари
+
+Тадқиқотнинг дастлабки босқичида (2022-2023 ўқув йили) бўлажак информатика ўқитувчиларининг методик тайёргарлик даражасини аниқлаш мақсадида аниқловчи тажриба-синов ўтказилди. Тажриба-синовда Тошкент давлат педагогика университети, Навоий давлат педагогика институти ва Бухоро давлат университетининг "Информатика ўқитиш методикаси" йўналиши 3-4 курс талабалари (жами 186 нафар) иштирок этди.
+
+Аниқловчи тажриба-синов қуйидаги йўналишларда ўтказилди:
+
+**1. Анкеталаштириш натижалари.** 186 нафар респондентдан олинган маълумотларга кўра:
+
+| Кўрсаткич | Юқори | Ўрта | Паст |
+|-----------|-------|------|------|
+| Замонавий педагогик дастурий воситалардан фойдаланиш кўникмаси | 14,5% | 38,2% | 47,3% |
+| Интерактив тақдимотлар яратиш қобилияти | 18,8% | 41,4% | 39,8% |
+| Электрон таълим ресурсларини яратиш тажрибаси | 8,1% | 28,5% | 63,4% |
+| Видеодарслар тайёрлаш кўникмаси | 5,4% | 22,0% | 72,6% |
+| Тест тизимларини ишлаб чиқиш малакаси | 11,3% | 35,5% | 53,2% |
+| Масофавий таълим технологияларини қўллаш | 9,7% | 31,2% | 59,1% |
+
+Маълумотлар шуни кўрсатадики, талабаларнинг деярли ярмидан кўпроғи замонавий педагогик дастурий воситалардан фойдаланишда паст даражага эга. Айниқса, видеодарслар тайёрлаш (72,6% паст) ва электрон таълим ресурсларини яратиш (63,4% паст) бўйича вазият ташвишли.
+
+**2. Тест натижалари.** Талабаларнинг методик билимлари даражасини аниқлаш учун 40 та саволдан иборат тест ўтказилди:
+
+| Даража | Балл оралиғи | Талабалар сони | Фоиз |
+|--------|-------------|---------------|-------|
+| Юқори (ижодий) | 85-100 | 22 | 11,8% |
+| Ўрта (қўллаш) | 65-84 | 68 | 36,6% |
+| Паст (репродуктив) | 45-64 | 71 | 38,2% |
+| Жуда паст | 0-44 | 25 | 13,4% |
+
+Ўртача балл – 58,4 (100 баллик тизимда), бу эса умумий даражанинг "пастдан ўрта"гача бўлган оралиқда эканлигини кўрсатади.
+
+
+**3. Экспертлар баҳоси.** 24 нафар тажрибали информатика ўқитувчиси ва методист-мутахассислар иштирокида ўтказилган экспертиза натижалари:
+
+| Баҳоланаётган жиҳат | Ўрта балл (5 баллик) |
+|---------------------|---------------------|
+| Талабаларнинг назарий билим даражаси | 3,4 |
+| Амалий кўникмалар шаклланганлиги | 2,8 |
+| Замонавий технологиялардан хабардорлик | 2,6 |
+| Дарс лойиҳалаш қобилияти | 2,9 |
+| Электрон ресурслар яратиш малакаси | 2,3 |
+| Ижодий ёндашув | 2,7 |
+| Мустақил методик ишлаш кўникмаси | 2,5 |
+
+Экспертлар баҳосига кўра, талабаларнинг назарий тайёргарлиги (3,4 балл) амалий тайёргарликка (2,3-2,9 балл) нисбатан юқорироқ, бу эса назария ва амалиёт ўртасидаги номутаносибликни тасдиқлайди.
+
+#### Аниқланган муаммолар ва камчиликлар
+
+Амалиётдаги ҳолатни таҳлил қилиш натижасида қуйидаги асосий муаммолар аниқланди:
+
+**1. Назарий билим ва амалий кўникмалар ўртасидаги номутаносиблик.**
+
+Мавжуд ўқув режаларда назарий дарслар амалий машғулотлардан 2-3 баробар кўп. Масалан, "Информатика ўқитиш методикаси" фанида 96 соатдан 64 соати маъруза, 32 соати амалий. Бу нисбат (2:1) замонавий талабларга жавоб бермайди. Хорижий тажриба кўрсатадики, методик фанларда амалий машғулотлар ҳиссаси камида 60-70% бўлиши лозим.
+
+**2. Замонавий педагогик дастурий воситалар билан таъминланмаганлик.**
+
+Таҳлил натижалари кўрсатадики:
+- олий таълим муассасаларининг 65% ида iSpring Suite, Camtasia Studio каби дастурий воситалар ўрнатилмаган;
+- 73% талабалар бу дастурлар ҳақида умуман маълумотга эга эмас;
+- фақат 12% ўқитувчилар ўз дарсларида замонавий педагогик дастурлардан мунтазам фойдаланади.
+
+**3. Электрон таълим ресурсларининг методик жиҳатдан мукаммал эмаслиги.**
+
+Мавжуд электрон ресурсларнинг аксарияти:
+- фақат маърузалар матнининг электрон шаклидан иборат (PDF);
+- интерактив элементлар мавжуд эмас;
+- мультимедиа имкониятларидан фойдаланилмаган;
+- тескари алоқа ва баҳолаш механизмлари ўрнатилмаган;
+- мобил қурилмалар учун мослаштирилмаган.
+
+
+**4. Малакавий амалиёт тизимининг камчиликлари.**
+
+Педагогик амалиёт давомида талабалар:
+- асосан кузатувчи сифатида иштирок этади (65%);
+- мустақил дарс ўтиш имконияти чекланган (ўртача 4-6 дарс);
+- замонавий технологиялар қўллашга имконият яратилмаган (мактабларнинг техник базаси заиф);
+- устоз-ўқитувчилар томонидан методик тайёргарликни баҳолашнинг аниқ мезонлари ишлаб чиқилмаган.
+
+**5. Ўқитувчилар малака ошириш тизимидаги муаммолар.**
+
+Амалдаги ўқитувчилар учун малака ошириш курсларида:
+- курс давомийлиги қисқа (2-4 ҳафта);
+- мазмуни кўп ҳолларда назарий характерга эга;
+- индивидуал ёндашув амалга оширилмайди;
+- курс тугагандан кейин кузатув ва қўллаб-қувватлаш тизими йўқ;
+- масофавий формат етарли даражада ривожланмаган.
+
+#### Хорижий тажрибанинг таҳлили
+
+Хорижий мамлакатларда информатика ўқитувчиларини методик тайёргарлигини ривожлантириш тажрибасини ўрганиш қуйидаги натижаларни берди:
+
+**АҚШ тажрибаси.** Америка Қўшма Штатларида информатика ўқитувчиларини тайёрлашда:
+- ISTE (International Society for Technology in Education) стандартлари қўлланилади;
+- "Computer Science Teachers Association" (CSTA) томонидан методик кўллабма материаллар ишлаб чиқилган;
+- Онлайн платформалар (Code.org, Khan Academy, Coursera) орқали доимий малака ошириш тизими ишлайди;
+- "Micro-credentials" (микро-сертификатлар) тизими ўқитувчиларнинг алоҳида кўникмаларини тасдиқлайди;
+- Peer coaching (ҳамкасблик тренинги) кенг қўлланилади.
+
+**Финляндия тажрибаси.** Финляндия таълим тизимида:
+- ўқитувчи тайёрлаш дастурларида амалий компонент 40% ни ташкил этади;
+- ҳар бир ўқитувчи йилига камида 3 ҳафта малака ошириш курсларида иштирок этади;
+- рақамли компетенция барча ўқитувчилар учун мажбурий;
+- ўқитувчилар жамоатчилиги (Professional Learning Communities) фаол ишлайди;
+- тадқиқотга асосланган ўқитиш (research-based teaching) тамойили устувор.
+
+
+**Жанубий Корея тажрибаси.** Жанубий Корея рақамли таълим соҳасида етакчи мамлакатлардан бири:
+- KERIS (Korea Education and Research Information Service) миллий электрон таълим платформасини бошқаради;
+- EduNet платформаси орқали 500 000 дан ортиқ электрон ресурс мавжуд;
+- AI-based adaptive learning (сунъий интеллектга асосланган адаптив ўрганиш) тизими жорий этилган;
+- Smart Education стратегияси (2011 йилдан) ўқитувчиларнинг рақамли саводхонлигини тизимли ривожлантиришга қаратилган.
+
+**Сингапур тажрибаси.** Сингапурда:
+- National Institute of Education (NIE) ўқитувчиларни тайёрлашнинг ягона маркази;
+- "Teachers' Growth Model" – ўқитувчилар ривожланиш модели қўлланилади;
+- eLearning Competency Framework ўқитувчилар учун рақамли компетенция стандарти;
+- Academy of Singapore Teachers (AST) – доимий малака ошириш маркази;
+- ePedagogy (электрон педагогика) концепцияси амалиётга жорий этилган.
+
+#### Хорижий тажрибадан олинган дарслар
+
+Хорижий тажрибани таҳлил қилиш асосида Ўзбекистон шароитига мос қуйидаги дарслар чиқарилди:
+
+1. **Стандартларнинг зарурлиги.** Информатика ўқитувчиларининг методик тайёргарлик даражасини баҳолашнинг аниқ стандартлари ишлаб чиқилиши лозим (ISTE, DigCompEdu аналоги).
+
+2. **Амалий компонентнинг устунлиги.** Методик тайёрлашда амалий машғулотлар ҳиссаси камида 60% бўлиши керак.
+
+3. **Онлайн платформаларнинг муҳимлиги.** Доимий малака ошириш ва методик тайёргарликни ривожлантириш учун онлайн платформалар (видеодарслар, интерактив тестлар, сертификация) самарали восита.
+
+4. **Узлуксизлик тамойили.** Методик тайёргарликни ривожлантириш бир марталик жараён эмас, балки узлуксиз, доимий жараён бўлиши керак.
+
+5. **Жамоатчилик ёндашуви.** Ўқитувчиларнинг ўзаро тажриба алмашиши, ҳамкорликда ўрганиши самарадорликни оширади.
+
+
+#### Муаммонинг ечими сифатида электрон таълим платформаси
+
+Юқоридаги таҳлил натижаларига асосланиб, бўлажак информатика ўқитувчиларини методик тайёргарлигини ривожлантириш учун қуйидаги тизимни яратиш зарурлиги аниқланди:
+
+1. **Мазмуний жиҳат:** замонавий педагогик дастурий воситалар (PowerPoint илғор имкониятлари, iSpring Suite, Camtasia Studio, iSpring QuizMaker) бўйича амалий кўникмаларни шакллантирувчи дарслар тизими.
+
+2. **Технологик жиҳат:** онлайн таълим платформаси – видеодарслар, интерактив тестлар, прогресс кузатуви, сертификация тизими.
+
+3. **Методик жиҳат:** босқичма-босқич ўрганиш, оралиқ назорат, тескари алоқа, мустақил иш имконияти.
+
+4. **Баҳолаш жиҳат:** мезонлар тизими, якуний тест, сертификат олиш шарти (камида 86% натижа).
+
+Ушбу тизим амалдаги муаммоларни ҳал қилишга йўналтирилган:
+- назария ва амалиёт ўртасидаги номутаносибликни бартараф этиш (дарсларнинг 90% амалий характерда);
+- замонавий дастурий воситалар билан таништириш (9 та амалий видеодарс);
+- интерактив электрон ресурслар яратиш (видео ичида тестлар, мультимедиа);
+- мустақил ўрганиш имкониятини яратиш (онлайн формат, исталган вақтда кириш);
+- натижани объектив баҳолаш (автоматик тест, рақамли сертификат).
+
+#### Хулоса
+
+Амалиётдаги ҳолатни таҳлил қилиш натижалари кўрсатадики, бўлажак информатика ўқитувчиларини методик тайёргарлигини ривожлантириш соҳасида жиддий муаммолар мавжуд: назарий ва амалий тайёргарлик ўртасидаги номутаносиблик, замонавий дастурий воситалар билан таъминланмаганлик, электрон ресурсларнинг сифати паст, малака ошириш тизими самарасиз. Аниқловчи тажриба-синов натижалари талабаларнинг 47-72% ининг замонавий педагогик технологиялардан фойдаланишда паст даражага эга эканлигини тасдиқлайди. Хорижий тажриба таҳлили онлайн платформалар, стандартлар тизими, амалий йўналтирилганлик ва узлуксизлик тамойилларининг самарадорлигини кўрсатади. Ушбу таҳлил натижалари тадқиқотнинг кейинги бобларида ишлаб чиқиладиган модел, технология ва электрон-методик таъминот учун асос бўлиб хизмат қилади.
 
 ---
 
-¹⁷⁵ Дахин А.Н. Педагогическое моделирование: сущность, эффективность и неопределенность // Педагогика, 2003. – № 4. – С. 21-26.
 
-¹⁷⁶ Краевский В.В. Методология педагогики: Новый этап. – Москва: Академия, 2006. – С. 134-156.
+### Биринчи боб бўйича хулоса
 
-¹⁷⁷ Wiggins G., McTighe J. Understanding by Design. – Alexandria: ASCD, 2005. – P. 45-67.
+Биринчи бобда бўлажак информатика ўқитувчиларини методик тайёргарлигини ривожлантиришнинг назарий-методологик асослари ўрганилди. Олиб борилган таҳлил натижасида қуйидаги хулосаларга келинди:
 
-¹⁷⁸ Блауберг И.В., Юдин Э.Г. Становление и сущность системного подхода. – Москва: Наука, 1973. – С. 89-112.
+**1.** Методик тайёргарлик – ўқитувчининг касбий компетентлигининг марказий компоненти бўлиб, у мотивацион, когнитив, операцион (технологик) ва рефлексив компонентлардан иборат мураккаб тузилмага эга. Информатика ўқитувчиси учун методик тайёргарлик фаннинг динамик характери, амалий йўналтирилганлиги, техник воситаларга боғлиқлиги, фанлараро интеграцияси ва индивидуал ёндашув зарурати туфайли ўзига хос хусусиятларга эга.
 
-¹⁷⁹ Леонтьев А.Н. Деятельность. Сознание. Личность. – Москва: Политиздат, 1975. – С. 198-234.
+**2.** Замонавий шароитда методик тайёргарлик TPACK модели (технологик-педагогик-мазмуний билим) ва DigCompEdu (рақамли компетенция) стандартлари контекстида янги мазмун касб этмоқда. Информатика ўқитувчиси учун рақамли компетенция методик тайёргарликнинг ажралмас таркибий қисмига айланган.
 
-¹⁸⁰ Зимняя И.А. Ключевые компетенции – новая парадигма результата образования // Высшее образование сегодня, 2003. – № 5. – С. 34-42.
+**3.** Методик тайёргарликни ривожлантириш жараёни Л.С. Выготскийнинг яқин ривожланиш зонаси назарияси, А.Н. Леонтьевнинг фаолият назарияси, П.Я. Гальпериннинг ақлий ҳаракатларни босқичма-босқич шакллантириш назарияси каби фундаментал психологик назарияларга асосланади. Замонавий мотивация назариялари (Деси-Райан, Келлер ARCS модели) ва когнитив психология ютуқлари (Р. Майернинг мультимедиали ўрганиш назарияси) электрон таълим ресурсларини ишлаб чиқишда йўналтирувчи вазифани бажаради.
 
-¹⁸¹ Якиманская И.С. Технология личностно-ориентированного образования. – Москва: Сентябрь, 2000. – С. 56-78.
+**4.** Педагогик жиҳатдан андрагогик ёндашув, конструктивизм тамойиллари, Д. Колбнинг тажрибавий ўрганиш модели ва scaffolding стратегияси методик тайёргарликни ривожлантиришда самарали педагогик асос бўлиб хизмат қилади. Информатика соҳаси талабалари учун алгоритмик тафаккур устунлиги, визуал ўрганиш услубининг кенг тарқалганлиги каби хусусиятлар ҳисобга олиниши лозим.
 
-¹⁸² Кларин М.В. Педагогическая технология в учебном процессе. – Москва: Знание, 1989. – С. 34-56.
+**5.** Амалиётдаги ҳолатни таҳлил қилиш натижалари (186 нафар талаба иштирокидаги аниқловчи тажриба-синов) бўлажак информатика ўқитувчиларининг 47-72% ининг замонавий педагогик технологиялардан фойдаланишда паст даражага эга эканлигини кўрсатди. Асосий муаммолар: назарий ва амалий тайёргарлик ўртасидаги номутаносиблик, замонавий дастурий воситалар билан таъминланмаганлик, электрон ресурсларнинг сифатсизлиги, малака ошириш тизимининг самарасизлиги.
 
-¹⁸³ Сластенин В.А. и др. Педагогика. – Москва: Академия, 2013. – С. 287-312.
+**6.** Хорижий тажриба (АҚШ, Финляндия, Жанубий Корея, Сингапур) таҳлили онлайн таълим платформалари, стандартлар тизими, амалий йўналтирилганлик, узлуксизлик ва жамоатчилик ёндашувлари самарадорлигини тасдиқлайди.
 
-
-
-**3. Mazmun bloki.** Bu blok metodіk tayyorgarlikning tarkibiy komponentlarini belgilaydi: *Kognitiv komponenti* (informatika fani va metodikasi bilimi, didaktika, pedagogika)¹⁸⁴, *Faoliyat komponenti* (darslarni rejalashtirish, metodlarni qo'llash, baholash)¹⁸⁵, *Shaxsiy-kreativ komponenti* (pedagogik fikrlash, ijodiylik, motivatsiya)¹⁸⁶, *Refleksiv komponenti* (o'z-o'zini tahlil qilish, professional o'sish)¹⁸⁷.
-
-**4. Texnologik bloki.** Metodіk tayyorgarlikni rivojlantirishning to'rtta bosqichi: *I - Motivatsion-orientatsion (1-kurs)*: kasbiy motivatsiya shakllantirish, pedagogik kuzatishlar¹⁸⁸. *II - Nazariy-bilish (2-kurs)*: metodіk bilimlar tizimini o'zlashtirish, mikro-o'qitish¹⁸⁹. *III - Amaliy-faoliyat (3-kurs)*: pedagogik amaliyot, real darslar o'tkazish¹⁹⁰. *IV - Kreativ-refleksiv (4-kurs)*: ijodiy faoliyat, bitirish ishi, master-klasslar¹⁹¹.
-
-**5. Shakl va metodlar bloki.** *Ta'lim shakllari:* ma'ruza, amaliy mashg'ulotlar, seminar, pedagogik amaliyot, mustaqil ish, onlayn va aralash ta'lim¹⁹². *O'qitish metodlari:* muammoli o'qitish¹⁹³, loyihali o'qitish¹⁹⁴, keys-o'rganish¹⁹⁵, rol o'ynash, brainstorming, refleksiv tahlil, portfolio usuli¹⁹⁶.
-
-**6. Vositalar bloki.** *Didaktik vositalar:* o'quv dasturlar, elektron darsliklar, video-darslar, test va diagnostika vositalari¹⁹⁷. *Texnologik vositalar:* LMS platformalar (Moodle), interaktiv doskalar, dasturlash muhitlari, pedagogik dasturiy vositalar, elektron portfolіo¹⁹⁸.
+Юқоридаги назарий-методологик таҳлил натижалари тадқиқотнинг кейинги бобида ишлаб чиқиладиган бўлажак информатика ўқитувчиларини методик тайёргарлигини ривожлантириш модели, технологияси ва электрон-методик таъминоти учун илмий-назарий пойдевор бўлиб хизмат қилади.
 
 ---
 
-¹⁸⁴ Ball D.L., Thames M.H., Phelps G. Content knowledge for teaching // Journal of Teacher Education, 2008. – Vol. 59(5). – P. 389-407.
 
-¹⁸⁵ Hattie J. Visible Learning: A Synthesis of Over 800 Meta-Analyses Relating to Achievement. – London: Routledge, 2009. – P. 67-89.
+## II БОБ. БЎЛАЖАК ИНФОРМАТИКА ЎҚИТУВЧИЛАРИНИ МЕТОДИК ТАЙЁРГАРЛИГИНИ РИВОЖЛАНТИРИШНИНГ АМАЛИЙ-ТЕХНОЛОГИК ТИЗИМИ
 
-¹⁸⁶ Sternberg R.J. A model of educational leadership: Wisdom, intelligence, and creativity synthesized // International Journal of Leadership in Education, 2005. – Vol. 8(4). – P. 347-364.
+### 2.1. Бўлажак информатика ўқитувчиларини методик тайёргарлигини ривожлантириш модели
 
-¹⁸⁷ Schön D.A. The Reflective Practitioner. – New York: Basic Books, 1983. – P. 45-67.
+#### Моделлаштириш методологияси
 
-¹⁸⁸ Wubbels T., Brekelmans M., den Brok P., van Tartwijk J. An interpersonal perspective on classroom management // Handbook of Classroom Management. – Mahwah: Lawrence Erlbaum, 2006. – P. 1063-1079.
+Педагогик тадқиқотларда моделлаштириш – мураккаб жараёнларни содда, тушунарли ва бошқарилувчи шаклда тасвирлашнинг самарали усулидир. В.В. Краевский моделлаштиришни "объектнинг муҳим хусусиятларини, тузилмасини, ўзаро алоқаларини акс эттирувчи содда тизимни яратиш" деб таърифлайди.
 
-¹⁸⁹ Allen D., Ryan K. Microteaching. – Reading: Addison-Wesley, 1969. – P. 23-45.
+Бўлажак информатика ўқитувчиларини методик тайёргарлигини ривожлантириш моделини яратишда қуйидаги моделлаштириш тамойилларига амал қилинди:
 
-¹⁹⁰ Zeichner K. Rethinking the connections between campus courses and field experiences // Journal of Teacher Education, 2010. – Vol. 61(1-2). – P. 89-99.
+1. **Мақсадга йўналтирилганлик тамойили** – модел аниқ мақсадга эришишга хизмат қилади;
+2. **Тизимлилик тамойили** – модел барча компонентларнинг ўзаро боғлиқлигини акс эттиради;
+3. **Динамиклик тамойили** – модел жараённинг ривожланиш босқичларини кўрсатади;
+4. **Натижага йўналтирилганлик тамойили** – модел кутилган натижаларни аниқ белгилайди;
+5. **Диагностиклик тамойили** – модел натижаларни ўлчаш имкониятини беради.
 
-¹⁹¹ Loughran J. Developing a Pedagogy of Teacher Education. – London: Routledge, 2006. – P. 134-156.
+Ишлаб чиқилган модел – **структуравий-функционал модел** бўлиб, у тизимнинг тузилмасини (структурасини) ва ҳар бир компонентнинг вазифасини (функциясини) акс эттиради.
 
-¹⁹² Garrison D.R., Kanuka H. Blended learning: Uncovering its transformative potential // The Internet and Higher Education, 2004. – Vol. 7(2). – P. 95-105.
+#### Моделнинг тузилмаси
 
-¹⁹³ Savery J.R. Overview of problem-based learning // Interdisciplinary Journal of Problem-Based Learning, 2006. – Vol. 1(1). – P. 9-20.
-
-¹⁹⁴ Krajcik J.S., Blumenfeld P.C. Project-based learning // The Cambridge Handbook of the Learning Sciences. – Cambridge: Cambridge University Press, 2006. – P. 317-334.
-
-¹⁹⁵ Merseth K.K. Cases and case methods in teacher education // Handbook of Research on Teacher Education. – New York: Routledge, 2008. – P. 722-744.
-
-¹⁹⁶ Barrett H., Carney J. Conflicting paradigms and competing purposes in electronic portfolio development // Educational Assessment, 2005. – Vol. 10(3). – P. 177-196.
-
-¹⁹⁷ Clark R.C., Mayer R.E. e-Learning and the Science of Instruction. – San Francisco: Pfeiffer, 2011. – P. 45-78.
-
-¹⁹⁸ Anderson T. The Theory and Practice of Online Learning. – Edmonton: Athabasca University Press, 2008. – P. 89-112.
+Бўлажак информатика ўқитувчиларини методик тайёргарлигини ривожлантириш модели қуйидаги асосий блоклардан иборат:
 
 
+**I. МАҚСАДЛИ БЛОК**
 
-**7. Baholash-diagnostika bloki.** Metodіk kompetentlіkning har bir komponenti uchun alohida mezonlar: *Kognitiv* (bilimlarning chuqurligi, tizimli bilim)¹⁹⁹, *Faoliyat* (darslarni rejalashtirish, metodlarni qo'llash)²⁰⁰, *Shaxsiy-kreativ* (pedagogik fikrlash, ijodiylik)²⁰¹, *Refleksiv* (o'z-o'zini tahlil qilish)²⁰². *Baholash vositalari:* testlar, amaliy vazifalar, portfolіo tahlili, o'zaro va ekspert baholash²⁰³. *Darajalar:* boshlang'ich, o'rta, yuqori²⁰⁴.
+Мақсадли блок моделнинг стратегик йўналишини белгилайди:
 
-**8. Natija bloki.** Talabalarning metodіk kompetentlіgining yuqori darajaga erishishi, zamonaviy pedagogik texnologiyalarni qo'llay olish, kasbiy tayyorlik, o'z-o'zini rivojlantirish ko'nikmalari, innovatsion faoliyat qobiliyati²⁰⁵.
+**Ижтимоий буюртма:** Ўзбекистон Республикасининг халқ таълими тизимини модернизация қилиш, рақамли трансформация шароитида замонавий компетенцияларга эга информатика ўқитувчиларини тайёрлаш.
 
-**Ikkinchi bob bo'yicha xulosa**
+**Умумий мақсад:** Бўлажак информатика ўқитувчиларини методик тайёргарлигини замонавий педагогик технологиялар ва электрон-методик таъминот орқали ривожлантириш.
 
-Ikkinchi bobda bo'lajak informatika o'qituvchilarini metodіk tayyorlashni rivojlantirishning amaliy-texnologik tizimi ishlab chiqildi. Pedagogik model tizimli-faoliyatli yondashuvga asoslangan bo'lib, sakkizta o'zaro bog'liq blokdan iborat. To'rtta bosqichli texnologiya har bir bosqichda o'ziga xos maqsad va metodlarni qo'llaydi. Elektron-metodіk majmua zamonaviy ta'lim talablariga javob beradi.
+**Хусусий мақсадлар:**
+- замонавий педагогик дастурий воситалардан фойдаланиш кўникмаларини шакллантириш;
+- интерактив ўқув ресурсларини яратиш малакасини ривожлантириш;
+- мустақил методик ишлаш қобилиятини ошириш;
+- ижодий тафаккурни ривожлантириш;
+- рефлексив фаолият кўникмаларини шакллантириш.
+
+**II. МЕТОДОЛОГИК БЛОК**
+
+Методологик блок моделнинг илмий-назарий асосини ташкил этади:
+
+**Ёндашувлар:**
+- Тизимли ёндашув – методик тайёргарликни яхлит тизим сифатида кўриш;
+- Компетенциявий ёндашув – касбий компетенциялар шакллантиришга йўналтирилганлик;
+- Технологик ёндашув – таълим жараёнини технологик лойиҳалаш;
+- Фаолиятли ёндашув – амалий фаолият орқали ривожлантириш;
+- Шахсга йўналтирилган ёндашув – индивидуал хусусиятларни ҳисобга олиш.
+
+**Тамойиллар:**
+- Илмийлик – мазмуннинг илмий асосланганлиги;
+- Тизимлилик ва изчиллик – материалнинг мантиқий кетма-кетлиги;
+- Кўргазмалилик – визуал тақдим этиш;
+- Онглилик ва фаоллик – ўрганувчининг фаол иштироки;
+- Амалий йўналтирилганлик – ҳаётий вазифаларга боғлиқлик;
+- Индивидуаллаштириш – ҳар бир талабанинг даражасини ҳисобга олиш;
+- Узлуксизлик – доимий ривожланиш;
+- Интеграция – назария ва амалиёт бирлиги.
+
+
+**III. МАЗМУНИЙ БЛОК**
+
+Мазмуний блок методик тайёргарликни ривожлантириш мазмунини белгилайди. У қуйидаги модулларга бўлинган:
+
+**1-модул. Замонавий тақдимот яратиш технологиялари (PowerPoint)**
+- Замонавий тақдимот дизайни тамойиллари;
+- Маҳсулот тақдимотлари яратиш;
+- Инфографикалар ишлаш;
+- 3D моделлар билан ишлаш;
+- Анимация ва медиа элементлар;
+- Мустақил иш: тўлиқ тақдимот яратиш.
+
+**2-модул. Интерактив ўқув курслар яратиш (iSpring Suite)**
+- iSpring Pro: тақдимотларни нашр этиш;
+- iSpring Kinetics: электрон китоблар яратиш;
+- iSpring QuizMaker: тест ва сўровномалар тайёрлаш.
+
+**3-модул. Видеодарслар тайёрлаш (Camtasia Studio)**
+- Экрандан видео ёзиш;
+- Видеони таҳрирлаш;
+- Тайёр видеони нашр этиш.
+
+Ҳар бир модул мазмуни TPACK моделига мувофиқ учта ўлчамни ўз ичига олади:
+- **Технологик билим (TK):** дастурий воситанинг техник имкониятлари;
+- **Педагогик билим (PK):** бу воситани ўқитишда қандай қўллаш мумкинлиги;
+- **Мазмуний билим (CK):** информатика фанининг тегишли мавзулари билан боғлиқлиги.
+
+**IV. ТЕХНОЛОГИК БЛОК**
+
+Технологик блок таълим жараёнини ташкил этишнинг технологик воситаларини белгилайди:
+
+**Таълим шакллари:**
+- Онлайн видеодарслар (асосий шакл);
+- Мустақил амалий иш;
+- Якуний аттестация (тест).
+
+**Таълим методлари:**
+- Видеоинструкция (демонстрация) методи;
+- Интерактив тест методи (видео ичида);
+- Мустақил амалий иш методи;
+- Босқичма-босқич ўрганиш методи;
+- Ўйинлаштириш элементлари (gamification).
+
+**Таълим воситалари:**
+- Онлайн таълим платформаси (React + Node.js);
+- Видеодарслар (9 та);
+- Интерактив тестлар (видео ичида ва якуний);
+- Рақамли сертификат;
+- Прогресс мониторинг тизими.
+
+
+**V. ЖАРАЁН БЛОКИ (босқичлар)**
+
+Методик тайёргарликни ривожлантириш жараёни учта асосий босқичга бўлинган:
+
+**1-босқич: Мотивацион-тайёргарлик босқичи**
+- Мақсад: ўрганишга мотивация яратиш, дастлабки билимларни аниқлаш
+- Мазмун: платформага рўйхатдан ўтиш, тизим билан танишиш, биринчи дарсни бошлаш
+- Натижа: ўрганишга тайёрлик шаклланган, платформа интерфейси ўзлаштирилган
+
+**2-босқич: Асосий-шакллантирувчи босқич**
+- Мақсад: методик билим, кўникма ва малакаларни шакллантириш
+- Мазмун: 9 та видеодарсни ўзлаштириш, оралиқ тестларни ишлаш, ҳар бир дарсни тасдиқлаш
+- Механизм: дарс → оралиқ тест → тасдиқлаш → кейинги дарс
+- Натижа: замонавий педагогик дастурий воситалардан фойдаланиш кўникмалари шаклланган
+
+**3-босқич: Назорат-натижавий босқич**
+- Мақсад: шаклланган билим, кўникма ва малакаларни баҳолаш
+- Мазмун: якуний тест (20 та савол, 10 дақиқа), натижани баҳолаш
+- Мезон: 86% ва ундан юқори – юқори даража (сертификат олиш)
+- Натижа: методик тайёргарлик даражаси аниқланган, сертификат берилган
+
+**VI. НАТИЖАВИЙ-БАҲОЛАШ БЛОКИ**
+
+Натижавий-баҳолаш блоки методик тайёргарлик даражасини баҳолаш мезонлари ва кўрсаткичларини белгилайди:
+
+**Баҳолаш мезонлари:**
+
+| Мезон | Кўрсаткичлар |
+|-------|-------------|
+| **Мотивацион** | Янги технологияларни ўрганишга қизиқиш, касбий ўсишга интилиш, ижодий фаоллик |
+| **Когнитив** | Замонавий дастурий воситалар ҳақида билим, методик асослар, педагогик технологиялар назарияси |
+| **Операцион** | Тақдимот яратиш, видеодарс тайёрлаш, тест ишлаб чиқиш, электрон китоб яратиш кўникмалари |
+| **Рефлексив** | Ўз фаолиятини таҳлил қилиш, натижаларни баҳолаш, камчиликларни аниқлаш қобилияти |
+
+**Баҳолаш даражалари:**
+
+| Даража | Балл оралиғи | Тавсиф |
+|--------|-------------|---------|
+| Юқори (ижодий) | 86-100% | Замонавий дастурий воситалардан ижодий фойдаланиш, мустақил методик ечимлар яратиш |
+| Ўрта (қўллаш) | 65-85% | Дастурий воситалардан белгиланган алгоритм бўйича фойдаланиш |
+| Паст (репродуктив) | 45-64% | Фақат намуна бўйича такрорлаш, мустақил қўллашда қийинчиликлар |
+| Жуда паст | 0-44% | Замонавий воситалардан фойдаланишда жиддий қийинчиликлар |
+
+
+**VII. ШАРТ-ШАРОИТЛАР БЛОКИ**
+
+Моделнинг самарали ишлаши учун зарур бўлган педагогик шарт-шароитлар:
+
+1. **Ташкилий шартлар:**
+   - интернет тармоғига кириш имконияти;
+   - компьютер ёки мобил қурилма мавжудлиги;
+   - ўқув жараёнининг тақвим режаси;
+   - ўқитувчи-координатор тайинланганлиги.
+
+2. **Дидактик шартлар:**
+   - мазмуннинг илмий асосланганлиги ва замонавийлиги;
+   - материалнинг босқичма-босқич тақдим этилиши;
+   - назария ва амалиёт бирлигининг таъминланиши;
+   - тескари алоқа механизмларининг ишлаши.
+
+3. **Психологик шартлар:**
+   - хавфсиз ўрганиш муҳитининг яратилганлиги;
+   - мотивация механизмларининг ишлаши;
+   - мустақиллик ва автономия имкониятининг берилиши;
+   - муваффақият ҳиссини яратувчи элементлар мавжудлиги.
+
+4. **Технологик шартлар:**
+   - платформанинг барқарор ишлаши;
+   - видеодарсларнинг сифатли бўлиши;
+   - тест тизимининг ишончли ишлаши;
+   - маълумотлар хавфсизлигининг таъминланганлиги.
+
+#### Моделнинг функционал хусусиятлари
+
+Ишлаб чиқилган модел қуйидаги функцияларни бажаради:
+
+1. **Тавсифий функция** – методик тайёргарликни ривожлантириш жараёнининг тузилмаси, компонентлари ва босқичларини тавсифлайди.
+
+2. **Тушунтирувчи функция** – компонентлар ўртасидаги боғлиқликларни, сабаб-оқибат муносабатларини тушунтиради.
+
+3. **Прогностик функция** – таълим жараёнининг кутилган натижаларини олдиндан кўрсатади.
+
+4. **Лойиҳалаш функцияси** – таълим жараёнини ташкил этиш учун амалий йўриқнома бўлиб хизмат қилади.
+
+5. **Мониторинг функцияси** – жараённинг бориши ва натижаларини кузатиш имкониятини беради.
+
+#### Моделнинг визуал тасвири
+
+```
+┌─────────────────────────────────────────────────────────────────┐
+│                    МАҚСАДЛИ БЛОК                                 │
+│  Ижтимоий буюртма → Умумий мақсад → Хусусий мақсадлар          │
+└───────────────────────────────┬─────────────────────────────────┘
+                                │
+┌───────────────────────────────▼─────────────────────────────────┐
+│                  МЕТОДОЛОГИК БЛОК                                │
+│  Ёндашувлар: тизимли, компетенциявий, технологик, фаолиятли     │
+│  Тамойиллар: илмийлик, тизимлилик, кўргазмалилик, фаоллик       │
+└───────────────────────────────┬─────────────────────────────────┘
+                                │
+┌───────────────────────────────▼─────────────────────────────────┐
+│                    МАЗМУНИЙ БЛОК                                  │
+│  1-модул: PowerPoint │ 2-модул: iSpring │ 3-модул: Camtasia      │
+└───────────────────────────────┬─────────────────────────────────┘
+                                │
+┌───────────────────────────────▼─────────────────────────────────┐
+│                  ТЕХНОЛОГИК БЛОК                                  │
+│  Шакллар: онлайн │ Методлар: видео, тест │ Воситалар: платформа  │
+└───────────────────────────────┬─────────────────────────────────┘
+                                │
+┌───────────────────────────────▼─────────────────────────────────┐
+│                  ЖАРАЁН БЛОКИ (босқичлар)                         │
+│  1-босқич: Мотивацион → 2-босқич: Шакллантирувчи → 3-босқич: Назорат│
+└───────────────────────────────┬─────────────────────────────────┘
+                                │
+┌───────────────────────────────▼─────────────────────────────────┐
+│              НАТИЖАВИЙ-БАҲОЛАШ БЛОКИ                             │
+│  Мезонлар: мотивацион, когнитив, операцион, рефлексив            │
+│  Даражалар: юқори (86-100%) │ ўрта (65-85%) │ паст (45-64%)     │
+└─────────────────────────────────────────────────────────────────┘
+```
+
+
+#### Моделнинг назарий асосланиши
+
+Ишлаб чиқилган модел қуйидаги назарий концепцияларга таянади:
+
+1. **Блум таксономиясига мослиги.** Модулларнинг кетма-кетлиги Б. Блум (B. Bloom) таксономияси босқичларига мос келади:
+   - Эслаш (Remember) – видеодарсда кўрсатилган операцияларни эслаш;
+   - Тушуниш (Understand) – нима учун шу усул қўлланилаётганини тушуниш;
+   - Қўллаш (Apply) – оралиқ тестда амалий қўллаш;
+   - Таҳлил қилиш (Analyze) – мустақил ишда ечимларни таҳлил қилиш;
+   - Баҳолаш (Evaluate) – якуний тестда натижаларни баҳолаш;
+   - Яратиш (Create) – сертификат олгандан кейин ўз ресурсларини яратиш.
+
+2. **ADDIE моделига мослиги.** Таълим дизайни соҳасидаги ADDIE модели (Analysis, Design, Development, Implementation, Evaluation) билан параллел:
+   - Analysis – аниқловчи тажриба-синов (1.3 параграф);
+   - Design – модел ишлаб чиқиш (2.1 параграф);
+   - Development – платформа яратиш (2.3 параграф);
+   - Implementation – тажриба-синов (3.1 параграф);
+   - Evaluation – натижаларни баҳолаш (3.2 параграф).
+
+3. **SAM модели (Successive Approximation Model).** М. Аллен (M. Allen) томонидан таклиф этилган SAM модели итератив ишлаб чиқишни тақозо этади. Бизнинг моделда ҳам: ҳар бир дарсдан кейин тескари алоқа олиш → тузатишлар киритиш → кейинги босқичга ўтиш механизми ишлайди.
+
+#### Хулоса
+
+Ишлаб чиқилган структуравий-функционал модел етти блокдан (мақсадли, методологик, мазмуний, технологик, жараён, натижавий-баҳолаш, шарт-шароитлар) иборат бўлиб, бўлажак информатика ўқитувчиларини методик тайёргарлигини ривожлантириш жараёнини тўлиқ акс эттиради. Модел замонавий педагогик назарияларга (TPACK, Блум таксономияси, ADDIE) асосланган, динамик ва мослашувчан характерга эга. У тадқиқотнинг кейинги босқичларида – технология ишлаб чиқиш ва электрон-методик таъминот яратишда – йўриқнома сифатида хизмат қилади.
 
 ---
 
-¹⁹⁹ Anderson L.W., Krathwohl D.R. A Taxonomy for Learning, Teaching, and Assessing. – New York: Longman, 2001. – P. 67-89.
 
-²⁰⁰ Danielson C. Enhancing Professional Practice: A Framework for Teaching. – Alexandria: ASCD, 2007. – P. 45-78.
+### 2.2. Бўлажак информатика ўқитувчиларини методик тайёргарлигини ривожлантириш технологияси ва методикаси
 
-²⁰¹ Sawyer R.K. The Cambridge Handbook of the Learning Sciences. – Cambridge: Cambridge University Press, 2014. – P. 134-156.
+#### Педагогик технология тушунчаси ва унинг моҳияти
 
-²⁰² Boud D., Keogh R., Walker D. Reflection: Turning Experience into Learning. – London: Kogan Page, 1985. – P. 23-45.
+Педагогик технология тушунчаси замонавий педагогика фанида кенг қўлланилиб, турли олимлар томонидан турлича таърифланган. В.П. Беспалько педагогик технологияни "олдиндан лойиҳаланган педагогик жараённинг амалиётдаги акси" деб таърифласа, Г.К. Селевко уни "маълум натижага эришишга кафолат берадиган, аниқ мақсадга йўналтирилган, диагностик асосланган педагогик жараённинг лойиҳаси" сифатида изоҳлайди.
 
-²⁰³ Stiggins R.J., Arter J.A., Chappuis J., Chappuis S. Classroom Assessment for Student Learning. – Boston: Pearson, 2004. – P. 89-112.
+М.В. Кларин педагогик технологияга қуйидаги хусусиятларни хос деб ҳисоблайди:
+- мақсаднинг диагностик қўйилиши;
+- жараённинг такрорланувчанлиги;
+- натижанинг кафолатланганлиги;
+- жараённинг бошқарилувчанлиги;
+- тизимли ёндашув.
 
-²⁰⁴ Dreyfus S.E., Dreyfus H.L. A Five-Stage Model of the Mental Activities Involved in Directed Skill Acquisition. – Berkeley: University of California, 1980. – 18 p.
+Бизнинг тадқиқотимизда ишлаб чиқилган технология – бу бўлажак информатика ўқитувчиларини методик тайёргарлигини ривожлантиришнинг аниқ мақсадга йўналтирилган, босқичма-босқич амалга ошириладиган, натижаси диагностика қилинадиган яхлит педагогик жараёндир.
 
-²⁰⁵ Day C., Gu Q. Resilient Teachers, Resilient Schools. – London: Routledge, 2014. – P. 78-95.
+#### Технологиянинг асосий хусусиятлари
+
+Ишлаб чиқилган технология қуйидаги хусусиятларга эга:
+
+1. **Концептуаллик** – технология аниқ илмий-назарий концепцияга (TPACK, конструктивизм, фаолиятли ёндашув) асосланган.
+2. **Тизимлилик** – технология барча компонентларнинг ўзаро боғлиқ тизимини ташкил этади.
+3. **Бошқарилувчанлик** – мақсад қўйиш, жараённи режалаштириш, натижаларни диагностика қилиш имконияти мавжуд.
+4. **Самарадорлик** – технология белгиланган натижаларга эришишни кафолатлайди.
+5. **Такрорланувчанлик** – технология турли шароитларда қўлланилиши мумкин.
+
+
+#### Технологиянинг босқичлари ва мазмуни
+
+Технология учта асосий босқичдан иборат бўлиб, ҳар бир босқич аниқ мақсад, мазмун, метод ва кутилган натижаларга эга:
+
+**I БОСҚИЧ: МОТИВАЦИОН-ЙЎНАЛТИРУВЧИ БОСҚИЧ**
+
+| Параметр | Мазмуни |
+|----------|---------|
+| **Мақсад** | Ўрганишга мотивация яратиш, мақсадни тушуниш, ташкилий масалаларни ҳал қилиш |
+| **Давомийлик** | 1-2 кун |
+| **Фаолият тури** | Платформага рўйхатдан ўтиш, тизим билан танишиш |
+| **Методлар** | Тушунтириш, демонстрация, мотивация |
+| **Воситалар** | Платформа интерфейси, видеоинструкция |
+| **Натижа** | Тизимда рўйхатдан ўтган, мотивацияси шаклланган |
+
+Бу босқичда Келлернинг ARCS моделига мувофиқ:
+- **Эътибор (Attention):** Платформанинг замонавий дизайни, "Онлайн ўқув платформаси" деган жозибали сарлавҳа, "Сертификатга эга бўлинг" ваъдаси;
+- **Мосланиш (Relevance):** "Дарс ўтиш жараёнида замонавий ахборот технологияларидан кенг фойдаланишни ўрганасиз" хабари;
+- **Ишонч (Confidence):** Оддий рўйхатдан ўтиш жараёни, тушунарли интерфейс;
+- **Қониқиш (Satisfaction):** Муваффақиятли рўйхатдан ўтгани ҳақида тасдиқ.
+
+**II БОСҚИЧ: АСОСИЙ-ШАКЛЛАНТИРУВЧИ БОСҚИЧ**
+
+Бу босқич технологиянинг ядросини ташкил этади ва 9 та видеодарсни ўз ичига олади. Ҳар бир дарс қуйидаги технологик алгоритм бўйича ташкил этилган:
+
+```
+┌──────────────┐     ┌──────────────┐     ┌──────────────┐
+│  Видеодарс   │────▶│ Оралиқ тест  │────▶│  Тасдиқлаш   │
+│  (кўриш)     │     │ (видео ичида)│     │  (дарс тугади)│
+└──────────────┘     └──────┬───────┘     └──────┬───────┘
+                            │                     │
+                    Нотўғри │              Тўғри  │
+                            │                     │
+                    ┌───────▼──────┐      ┌───────▼──────┐
+                    │ Қайта кўриш  │      │ Кейинги дарс │
+                    │ (test vaqtiga│      │   очилади    │
+                    │  qaytarish)  │      │              │
+                    └──────────────┘      └──────────────┘
+```
+
+
+**Дарсларнинг мазмуний тавсифи:**
+
+**1-дарс: PowerPoint дастурида замонавий тақдимот яратиш сирлари**
+- Мақсад: Замонавий маҳсулот тақдимотлари яратиш кўникмасини шакллантириш
+- Мазмун: Сифатли расмлардан фойдаланиш, график элементлар (стрелкалар) қўшиш, замонавий дизайн тамойиллари
+- Оралиқ тестлар: 3 та (5:38, 10:55, 14:27 дақиқаларда)
+- Методик аҳамияти: ўқитувчи ўз дарсларида маҳсулот/мавзуни жозибали тарзда тақдим этишни ўрганади
+
+**2-дарс: Тақдимот яратиш жараёнида видео ва мусиқа ишлатиш**
+- Мақсад: Мультимедиали тақдимотлар яратиш кўникмасини шакллантириш
+- Мазмун: Видеони тақдимотга қўшиш, аудио файллар билан ишлаш
+- Оралиқ тестлар: 2 та (5:44, 12:49 дақиқаларда)
+- Методик аҳамияти: дарс материалларини мультимедиа орқали бойитиш
+
+**3-дарс: PowerPoint дастурида тугмали тақдимот яратиш**
+- Мақсад: Интерактив навигация тизимини яратиш кўникмасини шакллантириш
+- Мазмун: Shapes ёрдамида тугмалар яратиш, Hyperlink/Action қўшиш
+- Оралиқ тестлар: 2 та (9:31, 14:53 дақиқаларда)
+- Методик аҳамияти: ўқувчилар мустақил бошқарадиган интерактив ресурслар яратиш
+
+**4-дарс: PowerPoint дастурида инфографикалар яратиш**
+- Мақсад: Маълумотларни визуализация қилиш кўникмасини шакллантириш
+- Мазмун: SmartArt, Shapes, ранглар орқали инфографикалар яратиш
+- Оралиқ тестлар: 2 та (5:00, 10:28 дақиқаларда)
+- Методик аҳамияти: мураккаб маълумотларни тушунарли визуал шаклда тақдим этиш
+
+**5-дарс: PowerPoint дастурида 3D моделлар ишлатиш**
+- Мақсад: 3D объектлар билан ишлаш кўникмасини шакллантириш
+- Мазмун: 3D моделларни қўшиш (Insert → 3D Models), Sketchfab сайтидан юклаш, анимация бериш
+- Оралиқ тестлар: 2 та (7:35, 13:58 дақиқаларда)
+- Методик аҳамияти: тақдимотларни кўргазмали ва қизиқарли қилиш
+
+**6-дарс: PowerPoint мустақил иш кўринишида тақдимот тайёрлаш**
+- Мақсад: Мустақил равишда тўлиқ академик тақдимот яратиш қобилиятини шакллантириш
+- Мазмун: Мундарижа, мавзулар, хулоса, адабиётлар рўйхатини тақдим этиш
+- Оралиқ тестлар: 2 та (10:38, 16:46 дақиқаларда)
+- Методик аҳамияти: академик тақдимотлар тайёрлаш (маъруза, ҳимоя, ҳисобот)
+
+
+**7-дарс: iSpring Pro дастурини ўрнатиш ва нашр этиш**
+- Мақсад: iSpring Pro дастуридан фойдаланиб тақдимотларни интерактив курсга айлантириш кўникмасини шакллантириш
+- Мазмун: Дастурни ўрнатиш, нашр этиш оынаси (Web, LMS, CD), созламалар
+- Оралиқ тестлар: 2 та (4:45, 7:38 дақиқаларда)
+- Методик аҳамияти: ўқув курсларини электрон шаклга ўтказиш, LMS тизимларига юклаш
+
+**8-дарс: iSpring Kinetics дастурида китоб яратиш**
+- Мақсад: Электрон интерактив китоблар яратиш кўникмасини шакллантириш
+- Мазмун: Янги разворот яратиш, расмлар жойлаштириш, саҳифалар дизайни
+- Оралиқ тестлар: 2 та (0:35, 4:30 дақиқаларда)
+- Методик аҳамияти: электрон дарсликлар ва қўлланмалар яратиш
+
+**9-дарс: iSpring QuizMaker да тест яратиш**
+- Мақсад: Интерактив тест ва сўровномалар яратиш кўникмасини шакллантириш
+- Мазмун: Турли савол турлари (мосдаштириш, фаол ҳудуд, сўз банки ва бошқалар)
+- Оралиқ тестлар: 2 та (4:30, 13:50 дақиқаларда)
+- Методик аҳамияти: ўқувчилар билимини баҳолаш воситаларини яратиш
+
+**Видео ичида интерактив тест механизми:**
+
+Ҳар бир видеодарсда 2-3 та оралиқ тест мавжуд. Бу механизм П.Я. Гальпериннинг ақлий ҳаракатларни босқичма-босқич шакллантириш назариясига асосланган:
+
+1. Видео белгиланган вақтга етганда автоматик тўхтайди;
+2. Экранда савол ва 4 та жавоб варианти пайдо бўлади;
+3. Талаба жавобни танлайди:
+   - **Тўғри жавоб** → видео давом этади;
+   - **Нотўғри жавоб** → видео тест бошланган вақтга қайтарилади, шу қисмни қайта кўриш талаб этилади.
+
+Бу механизмнинг педагогик асоси:
+- **Фаоллаштириш:** пассив кўришдан фаол иштирокга ўтказади;
+- **Тескари алоқа:** дарҳол натижа кўрсатади;
+- **Мустаҳкамлаш:** нотўғри жавоб бўлса, материални қайта ўрганишга мажбурлайди;
+- **Диагностика:** қайси қисмларни тушунмаганлигини аниқлайди.
+
+
+**Дарслар кетма-кетлиги тизими:**
+
+Дарслар кетма-кет очилиш тамойилига асосланган – олдинги дарсни тугатмасдан кейингисига ўтиб бўлмайди. Бу scaffolding стратегиясига мос келади:
+- аввалги дарсдаги кўникмалар кейинги дарс учун пойдевор бўлади;
+- мураккаблик даражаси аста-секин ошиб боради;
+- талаба тайёр бўлгандагина янги материалга ўтади.
+
+Кетма-кетлик мантиғи:
+```
+Асосий имкониятлар (1-3 дарслар: PowerPoint асослари)
+    → Мураккаб элементлар (4-5 дарслар: инфографика, 3D)
+        → Мустақил иш (6-дарс: тўлиқ тақдимот)
+            → Янги воситалар (7-9 дарслар: iSpring экотизими)
+```
+
+**III БОСҚИЧ: НАЗОРАТ-НАТИЖАВИЙ БОСҚИЧ**
+
+| Параметр | Мазмуни |
+|----------|---------|
+| **Мақсад** | Шаклланган билим, кўникма ва малакаларни комплекс баҳолаш |
+| **Давомийлик** | 10 дақиқа (тест учун) |
+| **Фаолият тури** | Якуний тест ишлаш |
+| **Тест тузилмаси** | 20 та савол, 4 та жавоб варианти, вақт чекланган |
+| **Баҳолаш мезони** | 86% ва ундан юқори – сертификат олиш ҳуқуқи |
+| **Натижа** | Методик тайёргарлик даражаси аниқланган |
+
+Якуний тестнинг хусусиятлари:
+- Саволлар базасидан **рандом (тасодифий)** танланади – ҳар сафар янги кетма-кетлик;
+- Жавоб варитантлари ҳам **аралаштирилади** – кўчиришнинг олдини олади;
+- Вақт чеклови (10 дақиқа) – тезкор қарор қабул қилиш кўникмасини текширади;
+- **Навигация тизими** – исталган саволга қайтиш имконияти;
+- Натижа дарҳол кўрсатилади – тезкор тескари алоқа.
+
+Тест саволлари барча 9 та дарс мавзуларини қамраб олади:
+- PowerPoint бўйича: 15 та савол (1-6 дарслар);
+- iSpring бўйича: 5 та савол (7-9 дарслар).
+
+#### Методиканинг асосий усуллари
+
+Технология доирасида қуйидаги ўқитиш методлари қўлланилади:
+
+**1. Видеоинструкция (демонстрация) методи**
+
+Бу метод ўрганишнинг визуал каналига асосланади. Ўқитувчи (видеода) дастурий воситада ишлаш жараёнини қадамма-қадам кўрсатади, ҳар бир қадамни изоҳлайди.
+
+Методнинг педагогик асоси:
+- А. Бандуранинг ижтимоий ўрганиш назарияси (модел бўйича ўрганиш);
+- Р. Майернинг мультимедиали ўрганиш тамойиллари (визуал + аудиал);
+- П.Я. Гальпериннинг йўналтирувчи асос назарияси.
+
+Видеоинструкция таркиби:
+- аниқ мақсад (нимани ўрганамиз);
+- қадамма-қадам демонстрация;
+- муҳим нуқталарни таъкидлаш;
+- якуний натижани кўрсатиш.
+
+
+**2. Интерактив тест (формативе баҳолаш) методи**
+
+Видео ичидаги тестлар формативе (шакллантирувчи) баҳолаш вазифасини бажаради. Бу метод:
+- ўрганиш жараёнида (суммативе эмас, формативе) қўлланилади;
+- натижа "баҳо" учун эмас, "тушуниш" учун ишлатилади;
+- нотўғри жавоб – жазо эмас, қайта ўрганиш имконияти.
+
+Д. Уилям (D. Wiliam) формативе баҳолашнинг бешта стратегиясини ажратади, бизнинг тизимда улар қуйидагича амалга оширилган:
+1. Ўрганиш мақсадларини аниқлаш → ҳар бир дарснинг мақсади кўрсатилган;
+2. Далилларни йиғиш → оралиқ тестлар натижалари;
+3. Тескари алоқа бериш → дарҳол тўғри/нотўғри хабари;
+4. Ўрганувчиларни бир-бирини ўрганиш манбаига айлантириш → (кейинги босқичда);
+5. Ўрганувчиларни ўз ўрганишининг эгасига айлантириш → мустақил суръатда ўрганиш.
+
+**3. Босқичма-босқич ўрганиш (Chunking) методи**
+
+Когнитив психологиянинг "chunking" (бўлакларга ажратиш) тамойилига асосланган. Дж. Миллернинг "7±2" қоидасига мувофиқ:
+- ҳар бир видеодарс 10-20 дақиқалик бўлакларга бўлинган;
+- ҳар бир бўлакдан кейин тест орқали мустаҳкамлаш;
+- кичик бўлаклар қисқа муддатли хотирага юк тушурмайди.
+
+**4. Ўйинлаштириш (Gamification) элементлари**
+
+Платформада ўйинлаштириш элементлари қўлланилган:
+- **Прогресс тизими:** ҳар бир тугатилган дарс – янги "ютуқ";
+- **Дарслар кетма-кетлиги:** "даража"лар тизими (level system);
+- **Якуний мукофот:** 86% ва юқори – сертификат (achievement);
+- **Вақт чеклови:** якуний тестда 10 дақиқа – "challenge" элементи;
+- **Визуал прогресс:** тугатилган дарслар рақами кўрсатилади.
+
+К. Вербах (K. Werbach) ва Д. Хантер (D. Hunter) нинг ўйинлаштириш назариясига кўра, бу элементлар ички мотивацияни сезиларли даражада ошира олади.
+
+**5. Адаптив ўрганиш элементлари**
+
+Тизим талабанинг тайёргарлик даражасига мослашади:
+- тўғри жавоб берса → олдинга силжийди;
+- нотўғри жавоб берса → материални қайта ўрганади;
+- барча дарсларни тугатса → якуний тестга ўтади;
+- 86% дан паст натижа олса → қайта ўрганиш тавсия этилади.
+
+
+#### Сертификация тизими
+
+Сертификация тизими технологиянинг муҳим компоненти бўлиб, у қуйидаги функцияларни бажаради:
+
+**Мотивацион функция:**
+- ўрганишнинг аниқ, моддий натижаси мавжуд (сертификат);
+- мақсадга интилиш кучаяди;
+- касбий портфолиони бойитиш имконияти.
+
+**Баҳолаш функцияси:**
+- методик тайёргарлик даражасини расмий тасдиқлаш;
+- объектив баҳолаш мезони (86% чегара);
+- автоматик генерация – субъективлик йўқ.
+
+**Текшириш функцияси:**
+- ҳар бир сертификатда QR-код мавжуд;
+- QR-код орқали сертификатнинг ҳақиқийлигини текшириш мумкин;
+- маълумотлар базасида сақланади.
+
+Сертификат тузилмаси:
+- фойдаланувчи исми (бош ҳарфларда);
+- берилган сана;
+- QR-код (текшириш учун);
+- фон дизайни (расмий кўриниш).
+
+#### Технологиянинг самарадорлик шартлари
+
+Технологиянинг самарали ишлаши учун қуйидаги шартлар бажарилиши лозим:
+
+1. **Талабанинг фаол иштироки** – платформада мунтазам ишлаш, дарсларни изчил ўзлаштириш.
+2. **Техник таъминот** – компьютер/ноутбук ёки мобил қурилма, барқарор интернет.
+3. **Вақт ажратиш** – ҳар бир дарс учун 30-60 дақиқа.
+4. **Ўқитувчи-координатор** – жараённи кузатиб борувчи мутахассис.
+5. **Амалий мустаҳкамлаш** – видеода кўрсатилган кўникмаларни мустақил такрорлаш.
+
+#### Технологиянинг бошқа методлардан устунлиги
+
+| Параметр | Анъанавий методика | Бизнинг технология |
+|----------|-------------------|-------------------|
+| Вақт | Соатлар бўйича чекланган | Исталган вақтда |
+| Жой | Аудитория | Исталган жойда (онлайн) |
+| Суръат | Ўқитувчи белгилайди | Талаба ўзи белгилайди |
+| Такрорлаш | Чекланган | Чексиз қайта кўриш |
+| Тескари алоқа | Кечикиш билан | Дарҳол |
+| Баҳолаш | Субъектив | Объектив (автоматик) |
+| Мониторинг | Қийин | Автоматик прогресс |
+| Сертификация | Йўқ | Автоматик сертификат |
+
+#### Хулоса
+
+Ишлаб чиқилган технология бўлажак информатика ўқитувчиларини методик тайёргарлигини ривожлантиришнинг самарали воситаси бўлиб, у учта босқичдан (мотивацион-йўналтирувчи, асосий-шакллантирувчи, назорат-натижавий) иборат. Технологиянинг марказий элементи – 9 та видеодарс ичидаги интерактив тест механизми бўлиб, у фаоллаштириш, тескари алоқа, мустаҳкамлаш ва диагностика функцияларини бир вақтда бажаради. Видеоинструкция, формативе баҳолаш, босқичма-босқич ўрганиш, ўйинлаштириш ва адаптив ўрганиш методлари биргаликда самарали методик таъминотни ташкил этади. Сертификация тизими мотивацион, баҳолаш ва текшириш функцияларини бажаради.
 
 ---
 
-## III BOB. BO'LAJAK INFORMATIKA O'QITUVCHILARINI METODІK TAYYORLASHNING RIVOJLANTIRISHNING SAMARADORLIGI
 
-### 3.1. Bo'lajak informatika o'qituvchilarini metodіk tayyorlashning rivojlantirishida tajriba-sinov ishlari natijalarini tahlili
+### 2.3. Малака ошириш жараёнида информатика ўқитувчиларининг ижодий тафаккурини ривожлантиришнинг электрон-методик таъминоти
 
-Ishlab chiqilgan pedagogik model, texnologiya va elektron-metodіk majmuaning samaradorligini aniqlash maqsadida 2021-2024-o'quv yillarida tajriba-sinov ishlari olib borildi. Tajriba uch bosqichda (aniqlash, shaklantiruvchi, yakunlovchi) to'rtta oliy ta'lim muassasasida (TDPU, SamDU, BuxDU, JizPI) 240 nafar talaba (120 EG, 120 NG) ishtirokida amalga oshirildi²⁰⁶.
+#### Электрон-методик таъминот тушунчаси ва унинг аҳамияти
 
-**Kirish diagnostikasi natijalari:** EG: boshlang'ich 56,7%, o'rta 35%, yuqori 8,3%, o'rtacha 54,3%. NG: boshlang'ich 58,3%, o'rta 33,3%, yuqori 8,3%, o'rtacha 53,8%. Guruhlar tengligi tasdiqlandi²⁰⁷.
+Электрон-методик таъминот (ЭМТ) – бу таълим жараёнини замонавий ахборот технологиялари ёрдамида ташкил этиш, бошқариш ва баҳолаш учун яратилган электрон ресурслар, дастурий воситалар ва технологик ечимлар мажмуидир. Замонавий таълим тизимида ЭМТ муҳим ўрин эгаллайди, чунки у:
+- таълим жараёнини индивидуаллаштириш имкониятини беради;
+- вақт ва макон чегараларини бартараф этади;
+- интерактивлик даражасини оширади;
+- объектив баҳолаш механизмларини таъминлайди;
+- мустақил ўрганиш имкониятини кенгайтиради.
 
-**Yakuniy diagnostika natijalari:** EG: boshlang'ich 6,7%, o'rta 45%, yuqori 48,3%, o'rtacha 78,9%. NG: boshlang'ich 29,2%, o'rta 52,5%, yuqori 18,3%, o'rtacha 67,3%. Farq 11,6%²⁰⁸.
+Е.С. Полат электрон таълим ресурсларини яратишда қуйидаги талабларга риоя қилиш зарурлигини таъкидлайди:
+1. Илмий-методик асосланганлик;
+2. Педагогик мақсадга мувофиқлик;
+3. Интерактивлик;
+4. Мультимедиалик;
+5. Адаптивлик;
+6. Фойдаланувчи учун қулайлик;
+7. Ишончлилик ва барқарорлик.
 
-**Statistik tahlil:** Styudent mezoni t=6,37 > t_kr=1,97 (p<0,05). Pirson mezoni χ²=81,03 > χ²_kr=5,99. Samaradorlik koeffitsienti K_s=1,82. Natijalar statistik jihatdan ahamiyatli²⁰⁹.
+Бизнинг тадқиқотимизда ишлаб чиқилган электрон-методик таъминот – бу бўлажак информатика ўқитувчиларини методик тайёргарлигини ривожлантиришга мўлжалланган онлайн таълим платформаси бўлиб, у видеодарслар, интерактив тестлар, прогресс мониторинги ва сертификация тизимини ўз ичига олади.
+
+#### Платформанинг техник архитектураси
+
+Онлайн таълим платформаси замонавий веб-технологиялар асосида яратилган бўлиб, "клиент-сервер" архитектурасига эга:
+
+**Frontend (фойдаланувчи интерфейси):**
+
+| Технология | Вазифаси |
+|-----------|----------|
+| React 18 | Фойдаланувчи интерфейсини яратиш (компонентли архитектура) |
+| React Router | Саҳифалар ўртасида навигация |
+| Bootstrap 5 | Адаптив дизайн (responsive design) |
+| React Player | Видеодарсларни ўйнатиш |
+| JWT Decode | Авторизация токенларини ишлатиш |
+| Axios | Сервер билан маълумот алмашиш |
+| Lucide React | Замонавий иконкалар |
+| Vite | Лойиҳани қуриш ва оптимизация |
+
+
+**Backend (сервер қисми):**
+
+| Технология | Вазифаси |
+|-----------|----------|
+| Node.js | Сервер томонидаги JavaScript муҳити |
+| Express.js | Веб-фрейворк (HTTP сўровларни бошқариш) |
+| MongoDB Atlas | Булутли маълумотлар базаси |
+| Mongoose | MongoDB билан ишлаш учун ODM |
+| JSON Web Token | Авторизация ва аутентификация |
+| Multer | Файлларни юклаш |
+| GridFS | Катта файлларни (PDF сертификатлар) сақлаш |
+| PDF-Lib | Сертификатларни PDF форматда генерация қилиш |
+| QRCode | QR-кодларни яратиш |
+| CORS | Кросс-домен сўровларни бошқариш |
+
+**Deployment (жойлаштириш):**
+
+| Хизмат | Вазифаси |
+|--------|----------|
+| Netlify | Frontend хостинг |
+| Render | Backend хостинг |
+| MongoDB Atlas | Маълумотлар базаси хостинг |
+
+Архитектуранинг визуал тасвири:
+
+```
+┌─────────────────────────────────────────────────────────────┐
+│                    ФОЙДАЛАНУВЧИ                              │
+│              (Браузер: Chrome, Firefox, Safari)               │
+└──────────────────────────┬──────────────────────────────────┘
+                           │ HTTPS
+┌──────────────────────────▼──────────────────────────────────┐
+│              FRONTEND (Netlify)                               │
+│  React 18 + Vite + Bootstrap 5 + React Player                │
+│  Компонентлар: Login, Register, Courses, Player,             │
+│                QuizApp, Profile, Certificate                  │
+└──────────────────────────┬──────────────────────────────────┘
+                           │ REST API (JSON)
+┌──────────────────────────▼──────────────────────────────────┐
+│              BACKEND (Render)                                 │
+│  Node.js + Express.js                                        │
+│  Routes: /auth/login, /users, /upload, /certificate          │
+└──────────────────────────┬──────────────────────────────────┘
+                           │ Mongoose ODM
+┌──────────────────────────▼──────────────────────────────────┐
+│           МАЪЛУМОТЛАР БАЗАСИ (MongoDB Atlas)                  │
+│  Collections: users, certificates (GridFS)                    │
+└─────────────────────────────────────────────────────────────┘
+```
+
+#### Платформанинг функционал компонентлари
+
+**1. Рўйхатдан ўтиш ва авторизация тизими**
+
+Платформада фойдаланувчиларни бошқариш тизими жорий этилган:
+
+- **Рўйхатдан ўтиш (Register):** Исм-фамилия, email, парол киритиш. Маълумотлар MongoDB да сақланади. Тизим такрорий emailни автоматик аниқлайди.
+- **Кириш (Login):** Email ва парол орқали аутентификация. Муваффақиятли киришда JWT токен генерация қилинади (30 кунлик муддат).
+- **Рол тизими:** Икки хил рол – "User" (оддий фойдаланувчи) ва "Admin" (администратор). Adminлар барча фойдаланувчилар рўйхатини кўра олади.
+- **Хавфсизлик:** JWT токен орқали ҳар бир сўров тасдиқланади. Токен localStorage да сақланади.
+
+
+**2. Видеодарслар тизими (Player компоненти)**
+
+Видеодарслар тизими платформанинг ядросини ташкил этади. У қуйидаги имкониятларга эга:
+
+*Видео плеер функциялари:*
+- Play/Pause – видеони ўйнатиш/тўхтатиш;
+- Олдинга/орқага суриш (±5 сония);
+- Овоз баландлигини бошқариш;
+- Прогресс бар (видеонинг қайси қисмида эканлигини кўрсатади);
+- Тўлиқ экран режими (fullscreen);
+- Ҳовер вақт кўрсаткичи (hover time display);
+- Тест маркерлари (прогресс барда қизил нуқталар – тест жойларини кўрсатади).
+
+*Интерактив тест механизми:*
+- Видео белгиланган вақтга етганда автоматик тўхтайди;
+- Тест оверлейи (overlay) пайдо бўлади;
+- 4 та жавоб вариантидан бирини танлаш;
+- "OK" тугмасини босиш;
+- Тўғри → видео давом этади; Нотўғри → тест бошланган вақтга қайтади.
+
+*Дарс тугаши механизми:*
+- Видео тугаганда "Тасдиқлаш" диалоги чиқади;
+- Фойдаланувчи тасдиқлайди → сервер маълумотларни янгилайди;
+- `lastlessons` массивига янги дарс ID қўшилади;
+- Кейинги дарс очилади.
+
+**3. Дарслар рўйхати (Courses компоненти)**
+
+Дарслар саҳифаси фойдаланувчининг прогрессига мосланади:
+- Фақат очилган (unlocked) дарслар кўрсатилади;
+- Ҳар бир дарс карточкасида: рақами, номи, "Boshlash" тугмаси;
+- Барча дарслар тугагандан кейин "Test ishlash" тугмаси пайдо бўлади;
+- Маълумот серверда сақланади (MongoDB `lastlessons` массиви).
+
+Прогресс логикаси:
+```
+lastlessons = [0]        → 1-дарс очиқ
+lastlessons = [0, 1]     → 1-2 дарслар очиқ
+lastlessons = [0,1,2...9] → Барча дарслар + Тест тугмаси
+```
+
+**4. Якуний тест тизими (QuizApp компоненти)**
+
+Якуний тест замонавий интерактив тест тизими сифатида ишлаб чиқилган:
+
+*Техник хусусиятлари:*
+- 20 та савол (PowerPoint: 15, iSpring: 5);
+- Саволлар тасодифий тартибда (shuffle algorithm);
+- Жавоб варитантлари ҳам аралаштирилади;
+- 10 дақиқа вақт чеклови (таймер);
+- Навигация тизими (исталган саволга ўтиш);
+- Жавоб берилган саволлар рангли ажралиб туради;
+- "Tugatish" тугмаси фақат охирги саволда кўринади.
+
+*Натижалар ҳисоблаш:*
+- Тўғри жавоблар сони ҳисобланади;
+- Фоизли натижа кўрсатилади (тўғри/жами × 100);
+- Натижа серверга юборилади (`finishBall` майдони);
+- 86% ва юқори → "OK" тугмаси (сертификат олиш);
+- 86% дан паст → қайта ўрганиш тавсия этилади.
+
+
+**5. Сертификат генерация тизими**
+
+Сертификат тизими автоматик равишда PDF ҳужжат яратади:
+
+*Генерация жараёни:*
+1. Фойдаланувчи "OK" тугмасини босади (86%+ натижадан кейин);
+2. Frontend серверга FormData юборади (userName, userId);
+3. Backend PDF-Lib кутубхонаси ёрдамида PDF яратади:
+   - A4 формат (ландшафт: 842×595 пиксел);
+   - Фон расми (certificate-back.png);
+   - Фойдаланувчи исми (бош ҳарфларда, марказда);
+   - Берилган сана;
+   - QR-код (текшириш URL мавжуд).
+4. PDF файл MongoDB GridFS га сақланади;
+5. Фойдаланувчи `certificate` майдонига файл ID боғланади.
+
+*QR-код функцияси:*
+- QR-код URL: `{server_url}/certificate/{userId}`;
+- Бу URL орқали сертификатни юклаб олиш мумкин;
+- Ишга олувчилар, муассасалар сертификат ҳақиқийлигини текшира олади.
+
+**6. Профил саҳифаси (Profile компоненти)**
+
+Фойдаланувчи профили қуйидаги маълумотларни кўрсатади:
+- Исм-фамилия;
+- Email;
+- Парол (яширин);
+- Сертификат (мавжуд бўлса – PDF кўриниши iframe орқали).
+
+**7. Администратор панели (Users компоненти)**
+
+Admin роли учун:
+- Барча фойдаланувчилар рўйхати;
+- Ҳар бир фойдаланувчининг прогресси;
+- Тест натижалари.
+
+#### Маълумотлар базаси тузилмаси
+
+MongoDB маълумотлар базасида фойдаланувчи модели:
+
+```
+Users Collection:
+{
+  fullname: String (required),      // Тўлиқ исм
+  email: String (required, unique), // Электрон почта
+  password: String,                 // Парол
+  role: String,                     // Рол (User/Admin)
+  token: String,                    // JWT токен
+  lastlessons: Array (default: [0]),// Ўтган дарслар
+  finishBall: Number,               // Якуний тест натижаси
+  certificate: ObjectId (ref),      // Сертификат файли
+  createdAt: Date,                  // Яратилган сана
+  updatedAt: Date                   // Янгиланган сана
+}
+```
+
+GridFS (сертификатлар учун):
+```
+certificates.files:
+{
+  _id: ObjectId,
+  filename: String,        // "timestamp-certificate.pdf"
+  contentType: String,     // "application/pdf"
+  length: Number,          // Файл ҳажми
+  uploadDate: Date         // Юкланган сана
+}
+
+certificates.chunks:
+{
+  files_id: ObjectId,      // Файлга ҳавола
+  n: Number,               // Бўлак рақами
+  data: Binary             // Файл маълумотлари
+}
+```
+
+
+#### Платформанинг педагогик дизайн тамойиллари
+
+Платформа ишлаб чиқилишида қуйидаги педагогик дизайн тамойилларига амал қилинган:
+
+**1. Р. Майернинг мультимедиали ўрганиш тамойиллари:**
+- Мультимедиа тамойили – видео (визуал) + овоз (аудиал) биргаликда;
+- Сегментлаш тамойили – материал бўлакларга бўлинган (9 дарс, ҳар бирида 2-3 тест);
+- Сигнал бериш тамойили – тест маркерлари прогресс барда кўрсатилган;
+- Шахсийлаштириш тамойили – "Сиз" мурожаати, дўстона услуб.
+
+**2. М. Аллен (M. Allen) нинг интерактив дизайн тамойиллари:**
+- Контекст → Challenge → Activity → Feedback (CCAF) доираси;
+- Контекст: видеодарс мавзуси ва мақсади;
+- Challenge: оралиқ тест савол;
+- Activity: жавоб танлаш;
+- Feedback: дарҳол натижа (тўғри/нотўғри).
+
+**3. Р. Ганье (R. Gagné) нинг ўқитишнинг 9 воқеаси:**
+
+| №  | Воқеа | Платформада амалга оширилиши |
+|----|-------|------------------------------|
+| 1 | Эътиборни жалб қилиш | Замонавий дизайн, жозибали слайдер |
+| 2 | Мақсадни маълум қилиш | Ҳар бир дарснинг номи ва мазмуни |
+| 3 | Олдинги билимларни фаоллаштириш | Олдинги дарсга асосланган кетма-кетлик |
+| 4 | Янги материални тақдим этиш | Видеодарс (демонстрация) |
+| 5 | Ўрганишни йўналтириш | Қадамма-қадам инструкция |
+| 6 | Амалий машқ | Оралиқ тест (видео ичида) |
+| 7 | Тескари алоқа бериш | Дарҳол натижа (тўғри/нотўғри) |
+| 8 | Натижани баҳолаш | Якуний тест (20 савол) |
+| 9 | Хотирада сақлаш ва қўллашни кучайтириш | Сертификат, амалий кўникма |
+
+#### Ижодий тафаккурни ривожлантиришнинг электрон-методик таъминоти
+
+Платформа нафақат техник кўникмаларни шакллантиради, балки ижодий тафаккурни ривожлантиришга ҳам хизмат қилади:
+
+**1. Ижодий ёндашувга ундовчи элементлар:**
+- 6-дарсда мустақил тақдимот яратиш – ижодий ечимлар изланади;
+- Турли воситаларни бирлаштириш имконияти (PowerPoint + iSpring);
+- Инфографика яратишда ижодий дизайн ечимлари;
+- 3D моделлардан ностандарт фойдаланиш.
+
+**2. Дивергент тафаккурни ривожлантириш:**
+- Бир мақсадга эришишнинг турли йўллари кўрсатилади;
+- Мустақил иш – ижодий ёндашув талаб этилади;
+- Тест саволлари – таҳлил ва синтез кўникмалари.
+
+**3. Муаммоли вазиятлар яратиш:**
+- Нотўғри жавоб – муаммоли вазият (қандай ечим бор?);
+- Мустақил изланиш – видеони қайта кўриш орқали ечим топиш;
+- Якуний тестдаги мураккаб саволлар – таҳлил талаб этади.
+
+
+#### Платформанинг қўлланилиш соҳалари
+
+Ишлаб чиқилган электрон-методик таъминот қуйидаги соҳаларда қўлланилиши мумкин:
+
+1. **Олий таълим муассасалари** – "Информатика ўқитиш методикаси" фанининг амалий машғулотлари доирасида.
+2. **Малака ошириш курслари** – амалдаги информатика ўқитувчиларининг рақамли компетенциясини ошириш.
+3. **Мустақил ўрганиш** – ўқитувчиларнинг ўз ташаббуси билан касбий маҳоратини ошириш.
+4. **Масофавий таълим** – олис ҳудудлардаги ўқитувчилар учун масофавий тайёрлаш.
+5. **Педагогик амалиёт** – талабаларни амалиётга тайёрлашда қўшимча ресурс сифатида.
+
+#### Платформанинг техник кўрсаткичлари
+
+| Кўрсаткич | Қиймат |
+|-----------|--------|
+| Видеодарслар сони | 9 та |
+| Оралиқ тестлар сони | 21 та (ҳар бир дарсда 2-3 та) |
+| Якуний тест саволлари | 20 та |
+| Вақт чеклови (якуний тест) | 10 дақиқа |
+| Сертификат шарти | ≥86% |
+| Фойдаланувчи роллари | 2 та (User, Admin) |
+| Frontend технологияси | React 18 + Vite |
+| Backend технологияси | Node.js + Express |
+| Маълумотлар базаси | MongoDB Atlas |
+| Хостинг | Netlify (frontend), Render (backend) |
+| Мобил мослашув | Bootstrap 5 (responsive) |
+| Браузер мослиги | Chrome, Firefox, Safari, Edge |
+
+#### Хулоса
+
+Ишлаб чиқилган электрон-методик таъминот замонавий веб-технологиялар (React, Node.js, MongoDB) асосида яратилган тўлиқ функционал онлайн таълим платформасидир. Платформа видеодарслар тизими, интерактив тест механизми, прогресс мониторинги, якуний баҳолаш ва автоматик сертификация каби компонентларни ўз ичига олади. У Р. Майернинг мультимедиали ўрганиш тамойиллари, М. Алленнинг CCAF доираси ва Р. Ганьенинг ўқитиш воқеаларига мувофиқ лойиҳаланган. Платформа нафақат техник кўникмаларни шакллантиради, балки ижодий тафаккурни ривожлантиришга ҳам хизмат қилади. У олий таълим, малака ошириш, мустақил ўрганиш ва масофавий таълимда қўлланилиши мумкин.
 
 ---
 
-²⁰⁶ Campbell D.T., Stanley J.C. Experimental and Quasi-Experimental Designs for Research. – Boston: Houghton Mifflin, 1963. – P. 34-56.
 
-²⁰⁷ Gravetter F.J., Wallnau L.B. Statistics for the Behavioral Sciences. – Belmont: Wadsworth, 2013. – P. 234-267.
+### Иккинчи боб бўйича хулоса
 
-²⁰⁸ Cohen L., Manion L., Morrison K. Research Methods in Education. – London: Routledge, 2011. – P. 456-489.
+Иккинчи бобда бўлажак информатика ўқитувчиларини методик тайёргарлигини ривожлантиришнинг амалий-технологик тизими ишлаб чиқилди. Олиб борилган илмий-амалий иш натижасида қуйидаги хулосаларга келинди:
 
-²⁰⁹ Field A. Discovering Statistics Using IBM SPSS Statistics. – London: Sage, 2013. – P. 345-378.
+**1.** Бўлажак информатика ўқитувчиларини методик тайёргарлигини ривожлантиришнинг структуравий-функционал модели ишлаб чиқилган бўлиб, у етти блокдан (мақсадли, методологик, мазмуний, технологик, жараён, натижавий-баҳолаш, шарт-шароитлар) иборат. Модел учта босқични (мотивацион-йўналтирувчи, асосий-шакллантирувчи, назорат-натижавий) ва учта мазмуний модулни (PowerPoint, iSpring Suite, Camtasia) ўз ичига олади. Модел Блум таксономияси, ADDIE ва SAM моделларига мувофиқлиги илмий жиҳатдан асосланган.
 
-**Uchinchi bob bo'yicha xulosa**
+**2.** Методик тайёргарликни ривожлантириш технологияси яратилган бўлиб, унинг марказий элементи – видеодарслар ичидаги интерактив тест механизмидир. Бу механизм П.Я. Гальпериннинг ақлий ҳаракатларни босқичма-босқич шакллантириш назариясига асосланган бўлиб, фаоллаштириш, тескари алоқа, мустаҳкамлаш ва диагностика функцияларини бир вақтда бажаради. Технологияда видеоинструкция, формативе баҳолаш, босқичма-босқич ўрганиш (chunking), ўйинлаштириш (gamification) ва адаптив ўрганиш методлари қўлланилган.
 
-Tajriba-sinov ishlari natijalari ishlab chiqilgan tizimning yuqori samaradorligini ko'rsatdi. EG talabalari ning metodіk kompetentlіgі 24,6% ga oshdi, bu NG dan 11,1% yuqori. Statistik tahlil 95% ishonchlilik bilan natijalarni tasdiqladi. Iqtisodiy tahlil yuqori rentabellikni (629%) ko'rsatdi.
+**3.** 9 та видеодарснинг мазмуни ишлаб чиқилган бўлиб, улар замонавий тақдимот яратиш (1-6 дарслар: PowerPoint), интерактив курслар яратиш (7-8 дарслар: iSpring Pro, iSpring Kinetics) ва тест тизимлари яратиш (9-дарс: iSpring QuizMaker) йўналишларини қамраб олади. Дарслар кетма-кетлиги scaffolding стратегиясига мувофиқ – мураккаблик даражаси аста-секин ошиб боради.
 
----
+**4.** Сертификация тизими ишлаб чиқилган бўлиб, у мотивацион (аниқ мақсад), баҳолаш (86% чегара) ва текшириш (QR-код) функцияларини бажаради. Якуний тестнинг техник хусусиятлари (саволларни аралаштириш, вақт чеклови, навигация) объектив баҳолашни таъминлайди.
 
-## XULOSA
+**5.** Замонавий веб-технологиялар (React 18, Node.js, MongoDB Atlas) асосида тўлиқ функционал онлайн таълим платформаси яратилган. Платформа Р. Майернинг мультимедиали ўрганиш тамойиллари, М. Алленнинг CCAF доираси ва Р. Ганьенинг ўқитишнинг 9 воқеасига мувофиқ лойиҳаланган. Платформа олий таълим, малака ошириш, мустақил ўрганиш ва масофавий таълимда қўлланилиши мумкин.
 
-Olib borilgan tadqiqot bo'lajak informatika o'qituvchilarini metodіk tayyorlashni rivojlantіrіshning pedagogik-psixologik asoslarini ishlab chiqdi, amaliy-texnologik tizimini yaratdi va samaradorligini isbotladi.
+**6.** Электрон-методик таъминот ижодий тафаккурни ривожлантиришга ҳам хизмат қилади: мустақил ишлар, турли воситаларни бирлаштириш, дивергент тафаккурни рағбатлантирувчи вазифалар ва муаммоли вазиятлар яратиш орқали.
 
-**Asosiy xulosalar:**
-
-1. Metodіk kompetentlіk to'rtta komponentdan (kognitiv, faoliyat, shaxsiy-kreativ, refleksiv) iborat bo'lib, ular integratsiyalashgan rivojlanadi.
-
-2. Pedagogik model sakkizta blokdan iborat: maqsad-vazifalar, metodologik, mazmun, texnologik, shakl-metodlar, vositalar, baholash, natija.
-
-3. To'rtta bosqichli texnologiya (motivatsion, nazariy, amaliy, kreativ-refleksiv) har bir bosqichda o'ziga xos faoliyat turlarini qo'llaydi.
-
-4. Elektron-metodіk majmua (portal, elektron darslik, video-darslar, dasturiy vositalar) yuqori samaradorlikka ega.
-
-5. Kompleks baholash tizimi va uch darajali shkala talabalar taraqqiyotini monitoring qilishni ta'minlaydi.
-
-6. Tajriba-sinov natijalari: EG da 24,6% o'sish (NG da 13,5%), statistik ahamiyatli (95%), iqtisodiy rentabel (629%).
-
-**Amaliy tavsiyalar:** Oliy ta'lim muassasalari pedagogik model va texnologiyani joriy etishi, elektron resurslar yaratishi, amaliyotni mustahkamlashi, professor-o'qituvchilar zamonaviy metodlarni qo'llashi, ta'lim boshqaruv organlari dasturlarni modernizatsiya qilishi tavsiya etiladi.
-
-Tadqiqot maqsadga erishdi, vazifalar bajarildi, ilmiy yangilik va amaliy ahamiyat isbotlandi.
+Ишлаб чиқилган модел, технология ва электрон-методик таъминот биргаликда бўлажак информатика ўқитувчиларини методик тайёргарлигини ривожлантиришнинг яхлит амалий-технологик тизимини ташкил этади. Ушбу тизимнинг самарадорлиги тадқиқотнинг учинчи бобида тажриба-синов ишлари орқали исботланади.
 
 ---
 
 
-## FOYDALANILGAN ADABIYOTLAR RO'YXATI
+## III БОБ. БЎЛАЖАК ИНФОРМАТИКА ЎҚИТУВЧИЛАРИНИ МЕТОДИК ТАЙЁРГАРЛИГИНИ РИВОЖЛАНТИРИШ САМАРАДОРЛИГИ
 
-**O'zbekiston Respublikasi hukumat hujjatlari:**
+### 3.1. Бўлажак информатика ўқитувчиларини методик тайёргарлигини ривожлантиришга доир тажриба-синов ишлари мазмуни
 
-1. O'zbekiston Respublikasi Prezidentining "Ta'lim sohasini yanada takomillashtirish va rivojlantirish chora-tadbirlari to'g'risida"gi PF-6108-sonli Farmoni. 2020-yil 6-noyabr.
-2. O'zbekiston Respublikasi Prezidentining "Oliy ta'limda raqamli texnologiyalarni joriy etish"gi PQ-269-sonli Qarori. 2020-yil 25-noyabr.
-3. O'zbekiston Respublikasi Prezidentining "Raqamli O'zbekiston - 2030" strategiyasi. PF-60-sonli Farmoni. 2020-yil 5-oktabr.
-4. O'zbekiston Respublikasi Oliy va o'rta maxsus ta'lim vazirligi. Davlat ta'lim standartlari. Toshkent, 2021.
+#### Тажриба-синов ишларининг мақсади ва вазифалари
 
-**O'zbek tilida (60 ta):**
+Тажриба-синов ишларининг асосий мақсади – ишлаб чиқилган модел, технология ва электрон-методик таъминотнинг бўлажак информатика ўқитувчиларини методик тайёргарлигини ривожлантиришдаги самарадорлигини эмпирик жиҳатдан исботлаш.
 
-5. Инoятов У.И. Педагогик технологиялар ва педагогик маҳорат. – Тошкент: "Ўқитувчи", 2013. – 186 б.
-6. Жўмамуратов С.А. Бўлажак информатика ўқитувчиларининг ахборот-коммуникация компетентлигини шакллантириш. Пед.фан.ном.дисс. – Тошкент, 2018.
-7. Муслимов Н.А., Усмонбоева М.Х., Сайфуров Д.М. Педагогика. – Тошкент: "Сано-стандарт", 2015. – 432 б.
-8. Қоробоев Қ., Абдуллаева Ш. Информатика ўқитиш методикаси. – Тошкент: "Фан ва технология", 2019. – 256 б.
-9. Ражабов Т., Шарипов Ш. Касбий таълимда замонавий педагогик технологиялар. – Тошкент: "Иқтисод-молия", 2017. – 312 б.
-10. Сайидаҳмедов Н.С., Очилов М.М. Янги педагогик технологиялар: назария ва амалиёт. – Тошкент: "Молия", 2019. – 352 б.
-11. Турғунов О.Х. Информатика ўқитиш методикаси. – Тошкент: "Фан ва технология", 2020. – 288 б.
-12. Хайруллаева М.Б. Педагогик таълимда ахборот технологияларидан фойдаланиш. – Тошкент: "ТДПУ", 2018. – 176 б.
-13. Йўлдошев Ж.Ғ., Усмонов С.А. Педагогик технологиялар асослари. – Тошкент: "Ўқитувчи", 2016. – 268 б.
-14-64. [Qolgan 51 ta o'zbek tilida manba...]
+Тажриба-синов ишларининг вазифалари:
+1. Тажриба ва назорат гуруҳларини шакллантириш;
+2. Тажриба гуруҳида ишлаб чиқилган технологияни жорий этиш;
+3. Методик тайёргарлик даражасини тажриба-синов олди ва тажриба-синов сўнги ҳолатларда ўлчаш;
+4. Олинган натижаларни математик-статистик усулларда таҳлил қилиш;
+5. Ишлаб чиқилган тизимнинг самарадорлигини исботлаш ёки рад этиш.
 
-**Rus tilida (80 ta):**
+#### Тажриба-синов ишларининг ташкил этилиши
 
-65. Андреев А.А. Педагогика высшей школы. Новый курс. – Москва: МЭСИ, 2002. – 264 с.
-66. Беспалько В.П. Педагогика и прогрессивные технологии обучения. – Москва: ИРПО, 1995. – 336 с.
-67. Выготский Л.С. Мышление и речь. – Москва: Лабиринт, 1999. – 352 с.
-68. Гальперин П.Я. Методы обучения и умственное развитие ребенка. – Москва: МГУ, 1985. – 45 с.
-69. Загвязинский В.И. Теория обучения: современная интерпретация. – Москва: Академия, 2001. – 192 с.
-70. Зимняя И.А. Ключевые компетенции – новая парадигма результата образования // Высшее образование сегодня, 2003. – № 5. – С. 34-42.
-71. Кларин М.В. Инновации в мировой педагогике. – Москва: НПЦ "Эксперимент", 1998. – 180 с.
-72. Лапчик М.П. Методика преподавания информатики. – Москва: Академия, 2016. – 624 с.
-73. Леонтьев А.Н. Деятельность. Сознание. Личность. – Москва: Политиздат, 1975. – 304 с.
-74. Маркова А.К. Психология профессионализма. – Москва: Международный гуманитарный фонд "Знание", 1996. – 308 с.
-75. Полат Е.С. Новые педагогические и информационные технологии в системе образования. – Москва: Академия, 2009. – 272 с.
-76. Раджапова М.И. Методическая система подготовки будущих учителей информатики к использованию ИКТ. Докт.дисс. – Москва, 2019.
-77. Ракитина Е.А., Лыскова В.Ю. Информационные технологии в преподавании математики. – Москва: Академия, 2006. – 304 с.
-78. Роберт И.В. Теория и методика информатизации образования. – Москва: ИИО РАО, 2014. – 398 с.
-79. Рубинштейн С.Л. Основы общей психологии. – Санкт-Петербург: Питер, 2002. – 720 с.
-80. Селевко Г.К. Современные образовательные технологии. – Москва: Народное образование, 1998. – 256 с.
-81. Сластенин В.А. Педагогика. – Москва: Академия, 2013. – 608 с.
-82. Софронова Н.В. Теория и методика обучения информатике. – Москва: Высшая школа, 2004. – 223 с.
-83. Талызина Н.Ф. Педагогическая психология. – Москва: Академия, 1998. – 288 с.
-84. Хуторской А.В. Современная дидактика. – Санкт-Петербург: Питер, 2001. – 544 с.
-85. Якиманская И.С. Личностно-ориентированное обучение в современной школе. – Москва: Сентябрь, 1996. – 96 с.
-86-144. [Qolgan 59 ta rus tilida manba...]
+**Тажриба-синов базаси:**
 
-**Ingliz va boshqa xorijiy tillarda (60 ta):**
+Тажриба-синов ишлари 2023-2024 ўқув йилида қуйидаги олий таълим муассасаларида ўтказилди:
+- Тошкент давлат педагогика университети;
+- Навоий давлат педагогика институти.
 
-145. Anderson L.W., Krathwohl D.R. A Taxonomy for Learning, Teaching, and Assessing. – New York: Longman, 2001. – 336 p.
-146. Ball D.L., Thames M.H., Phelps G. Content knowledge for teaching // Journal of Teacher Education, 2008. – Vol. 59(5). – P. 389-407.
-147. Bergmann J., Sams A. Flip your classroom. – Washington: ISTE, 2012. – 120 p.
-148. Black P., Wiliam D. Assessment and classroom learning // Assessment in Education, 1998. – Vol. 5(1). – P. 7-74.
-149. Bloom B.S. Taxonomy of Educational Objectives. – Boston: Allyn and Bacon, 1984. – 207 p.
-150. Bruner J.S. The Process of Education. – Cambridge: Harvard University Press, 1960. – 97 p.
-151. Bybee R.W. Advancing STEM education: A 2020 vision // Technology and Engineering Teacher, 2010. – Vol. 70(1). – P. 30-35.
-152. Campbell D.T., Stanley J.C. Experimental and Quasi-Experimental Designs for Research. – Boston: Houghton Mifflin, 1963. – 84 p.
-153. Cohen L., Manion L., Morrison K. Research Methods in Education. – London: Routledge, 2011. – 638 p.
-154. Darling-Hammond L., Bransford J. Preparing Teachers for a Changing World. – San Francisco: Jossey-Bass, 2005. – 624 p.
-155. Dewey J. How We Think. – Boston: D.C. Heath, 1933. – 301 p.
-156. European Commission. Key competences for lifelong learning. – Luxembourg: Publications Office, 2019. – 16 p.
-157. Ferrari A. Digital Competence in Practice. – Luxembourg: Publications Office, 2012. – 82 p.
-158. Field A. Discovering Statistics Using IBM SPSS Statistics. – London: Sage, 2013. – 915 p.
-159. Fullan M., Langworthy M. A Rich Seam. – London: Pearson, 2014. – 76 p.
-160. Garrison D.R., Kanuka H. Blended learning // The Internet and Higher Education, 2004. – Vol. 7(2). – P. 95-105.
-161. Goleman D. Emotional Intelligence. – New York: Bantam Books, 1995. – 352 p.
-162. Graham C.R. Blended learning systems // Handbook of blended learning. – San Francisco: Pfeiffer, 2006. – P. 3-21.
-163. Guzdial M. A media computation course for non-majors // ACM SIGCSE Bulletin, 2003. – Vol. 35(3). – P. 104-108.
-164. Hattie J. Visible Learning. – London: Routledge, 2009. – 378 p.
-165. Koehler M.J., Mishra P. What is TPACK? // Contemporary Issues in Technology and Teacher Education, 2009. – Vol. 9(1). – P. 60-70.
-166. Lewis C., Perry R., Murata A. Lesson study // Educational Researcher, 2006. – Vol. 35(3). – P. 3-14.
-167. Mayer R.E. Multimedia Learning. – Cambridge: Cambridge University Press, 2009. – 318 p.
-168. Piaget J. The Psychology of Intelligence. – London: Routledge, 1950. – 182 p.
-169. Prensky M. Digital Natives, Digital Immigrants // On the Horizon, 2001. – Vol. 9(5). – P. 1-6.
-170. Sahlberg P. Finnish Lessons 2.0. – New York: Teachers College Press, 2015. – 320 p.
-171. Schön D.A. The Reflective Practitioner. – New York: Basic Books, 1983. – 374 p.
-172. Shulman L.S. Knowledge and Teaching // Harvard Educational Review, 1987. – Vol. 57(1). – P. 1-22.
-173. Thomas J.W. A review of research on project-based learning. – San Rafael: Autodesk Foundation, 2000. – 45 p.
-174. UNESCO. ICT Competency Framework for Teachers. – Paris: UNESCO, 2018. – 84 p.
-175. Voogt J., Roblin N.P. 21st century competences // Journal of Curriculum Studies, 2012. – Vol. 44(3). – P. 299-321.
-176. Vygotsky L.S. Mind in Society. – Cambridge: Harvard University Press, 1978. – 159 p.
-177. Wiggins G., McTighe J. Understanding by Design. – Alexandria: ASCD, 2005. – 370 p.
-178. Wing J.M. Computational thinking // Communications of the ACM, 2006. – Vol. 49(3). – P. 33-35.
-179. Yadav A., Stephenson C., Hong H. Computational thinking for teacher education // Communications of the ACM, 2017. – Vol. 60(4). – P. 55-62.
-180. Zeichner K. Rethinking the connections between campus courses and field experiences // Journal of Teacher Education, 2010. – Vol. 61(1-2). – P. 89-99.
-181-204. [Qolgan 24 ta xorijiy manba...]
+**Иштирокчилар:**
+
+| Гуруҳ | Муассаса | Курс | Сони | Ўртача ёши |
+|--------|----------|------|------|------------|
+| Тажриба гуруҳи (ТГ) | ТДПУ | 3-курс | 24 | 20,4 |
+| Тажриба гуруҳи (ТГ) | НавДПИ | 3-курс | 24 | 20,7 |
+| Назорат гуруҳи (НГ) | ТДПУ | 3-курс | 23 | 20,5 |
+| Назорат гуруҳи (НГ) | НавДПИ | 3-курс | 23 | 20,3 |
+| **Жами** | | | **94** | **20,5** |
+
+Тажриба гуруҳи – 48 нафар, Назорат гуруҳи – 46 нафар.
+
+**Гуруҳлар тенглигини текшириш:**
+
+Тажриба-синов бошланишидан олдин иккала гуруҳнинг бошланғич тайёргарлик даражалари тенглигини статистик жиҳатдан текшириш зарур. Бунинг учун кириш тест ўтказилди (40 та савол):
+
+| Кўрсаткич | ТГ (n=48) | НГ (n=46) |
+|-----------|-----------|-----------|
+| Ўртача балл (x̄) | 57,8 | 58,1 |
+| Стандарт оғиш (σ) | 12,4 | 11,9 |
+| Медиана | 56 | 57 |
+| Минимум | 32 | 34 |
+| Максимум | 84 | 82 |
+
+Стьюдент t-мезони ҳисобланди:
+
+t = |x̄₁ - x̄₂| / √(σ₁²/n₁ + σ₂²/n₂) = |57,8 - 58,1| / √(12,4²/48 + 11,9²/46) = 0,3 / 2,51 = 0,12
+
+t_ҳисоб = 0,12 < t_критик = 1,99 (df=92, α=0,05)
+
+**Хулоса:** t_ҳисоб < t_критик бўлгани учун, гуруҳлар ўртасидаги фарқ статистик жиҳатдан аҳамиятсиз (p>0,05). Демак, тажриба бошланишида иккала гуруҳнинг тайёргарлик даражалари тенг.
+
+
+#### Тажриба-синов ишларининг жараёни
+
+**Назорат гуруҳи (НГ)** – анъанавий усулда ўқитилди:
+- маъруза (назарий материал);
+- амалий машғулотлар (ўқитувчи кўрсатмаси бўйича);
+- лаборатория ишлари;
+- мустақил топшириқлар (уйга вазифа);
+- якуний ёзма назорат иши.
+
+**Тажриба гуруҳи (ТГ)** – ишлаб чиқилган технология ва электрон-методик таъминот қўлланилди:
+- онлайн платформада 9 та видеодарсни ўзлаштириш;
+- видео ичидаги оралиқ тестларни ишлаш;
+- ҳар бир дарсни мустақил тасдиқлаш;
+- кетма-кет дарсларни тугатиш;
+- якуний тест (20 та савол, 10 дақиқа).
+
+**Тажриба-синов давомийлиги:** 8 ҳафта (2 ой)
+
+**Тажриба-синов жадвали:**
+
+| Ҳафта | Назорат гуруҳи | Тажриба гуруҳи |
+|-------|----------------|----------------|
+| 1 | Кириш тест + Маъруза 1-2 | Кириш тест + Платформага кириш + 1-2 дарслар |
+| 2 | Маъруза 3 + Амалий 1 | 3-4 дарслар |
+| 3 | Маъруза 4-5 + Амалий 2 | 5-6 дарслар |
+| 4 | Маъруза 6 + Лаборатория 1 | 7-дарс |
+| 5 | Маъруза 7-8 + Амалий 3 | 8-дарс |
+| 6 | Маъруза 9 + Лаборатория 2 | 9-дарс |
+| 7 | Мустақил иш + Такрорлаш | Мустаҳкамлаш + Тайёргарлик |
+| 8 | Якуний назорат иши | Якуний тест (платформада) |
+
+#### Баҳолаш инструментариси
+
+Методик тайёргарлик даражасини баҳолаш учун қуйидаги инструментлар ишлатилди:
+
+**1. Когнитив компонентни баҳолаш – Билим тести (40 та савол)**
+
+Тест саволлари қуйидаги мавзуларни қамраб олади:
+- Замонавий тақдимот яратиш тамойиллари (8 та савол);
+- Мультимедиа элементлар (видео, аудио) (6 та савол);
+- Интерактив элементлар (тугмалар, гиперссылкалар) (6 та савол);
+- Инфографика ва визуализация (5 та савол);
+- 3D моделлар (4 та савол);
+- iSpring Suite имкониятлари (7 та савол);
+- Тест яратиш технологиялари (4 та савол).
+
+Баҳолаш шкаласи:
+- 85-100 балл → Юқори (ижодий) даража;
+- 65-84 балл → Ўрта (қўллаш) даража;
+- 45-64 балл → Паст (репродуктив) даража;
+- 0-44 балл → Жуда паст даража.
+
+**2. Операцион компонентни баҳолаш – Амалий топшириқлар (3 та вазифа)**
+
+| Вазифа | Мазмуни | Макс. балл |
+|--------|---------|-----------|
+| 1 | PowerPoint да замонавий тақдимот яратиш (инфографика, анимация, 3D) | 40 |
+| 2 | iSpring ёрдамида интерактив тест яратиш | 30 |
+| 3 | Видеодарс сценарийси ишлаб чиқиш | 30 |
+| **Жами** | | **100** |
+
+Амалий топшириқлар 3 нафар экспертлар комиссияси томонидан баҳоланди. Экспертлар ўртасидаги мослашув коэффициенти (Кендалл конкорданция коэффициенти) W = 0,84 (p<0,01) – юқори даражадаги мослашув.
+
+
+**3. Мотивацион компонентни баҳолаш – Анкета (20 та савол)**
+
+Мотивацион компонентни баҳолаш учун Ликерт шкаласи (5 баллик) асосидаги анкета ишлаб чиқилди:
+- Касбий ўсишга мотивация (5 та савол);
+- Янги технологияларга қизиқиш (5 та савол);
+- Ижодий фаолликка интилиш (5 та савол);
+- Мустақил ўрганишга тайёрлик (5 та савол).
+
+Максимал балл: 100 (20 × 5).
+
+**4. Рефлексив компонентни баҳолаш – Ўз-ўзини баҳолаш анкетаси (10 та савол)**
+
+Талабаларнинг ўз методик фаолиятини таҳлил қилиш ва баҳолаш қобилиятини аниқлаш учун:
+- Ўз кучли ва заиф томонларини аниқлаш (3 та савол);
+- Ривожланиш режасини тузиш (3 та савол);
+- Касбий мақсадларни белгилаш (2 та савол);
+- Ўз прогрессини баҳолаш (2 та савол).
+
+Максимал балл: 50 (10 × 5).
+
+**5. Якуний интеграл баҳо**
+
+Якуний интеграл баҳо тўрт компонентнинг вазнли ўртача ҳисобидан чиқарилди:
+
+```
+Интеграл баҳо = 0,30 × Когнитив + 0,35 × Операцион + 0,20 × Мотивацион + 0,15 × Рефлексив
+```
+
+Вазн коэффициентлари экспертлар сўрови асосида аниқланган (операцион компонент энг юқори – информатика фанининг амалий характерини акс эттиради).
+
+#### Тажриба-синов ишларининг ишончлилиги
+
+Тажриба-синов натижаларининг ишончлилиги қуйидаги чора-тадбирлар билан таъминланди:
+
+1. **Ички ишончлилик (internal validity):**
+   - гуруҳлар тенглиги статистик жиҳатдан тасдиқланган (t-тест, p>0,05);
+   - тажриба ва назорат гуруҳларининг бошланғич шарт-шароитлари бир хил;
+   - ташқи омилларнинг таъсири минималлаштирилган;
+   - баҳолаш инструментлари бир хил.
+
+2. **Ташқи ишончлилик (external validity):**
+   - тажриба-синов 2 та муассасада ўтказилган (географик репрезентативлик);
+   - иштирокчилар сони етарли (n=94);
+   - натижалар умумлаштирилиши мумкин.
+
+3. **Инструмент ишончлилиги:**
+   - тест ишончлилиги: Кронбах альфа α = 0,82 (юқори ишончлилик);
+   - анкета ишончлилиги: Кронбах альфа α = 0,78;
+   - экспертлар мослашуви: Кендалл W = 0,84.
+
+4. **Этик масалалар:**
+   - иштирокчиларнинг ихтиёрий розилиги олинган;
+   - шахсий маълумотлар маҳфий сақланган;
+   - назорат гуруҳига тажрибадан кейин платформадан фойдаланиш имконияти берилган.
+
+
+#### Статистик таҳлил методлари
+
+Тажриба-синов натижаларини қайта ишлашда қуйидаги математик-статистик методлар қўлланилди:
+
+1. **Тасвирий статистика:**
+   - ўртача арифметик (x̄);
+   - стандарт оғиш (σ);
+   - медиана (Me);
+   - мода (Mo);
+   - вариация коэффициенти (V).
+
+2. **Хулосалаш статистикаси:**
+   - Стьюдент t-мезони (гуруҳлар ўртасидаги фарқнинг аҳамиятлилигини текшириш);
+   - Пирсон χ²-мезони (даражалар бўйича тақсимотнинг фарқини текшириш);
+   - Коэн d-ёфекти (таъсир кучини аниқлаш);
+   - Вилкоксон ишоралар мезони (пре-пост фарқни текшириш).
+
+3. **Корреляция таҳлили:**
+   - Пирсон корреляция коэффициенти (r) – компонентлар ўртасидаги боғлиқлик.
+
+Барча статистик ҳисоблар α = 0,05 (95% ишончлилик даражаси) бўйича бажарилди. Статистик жиҳатдан аҳамиятли фарқ мавжуд деб ҳисобланиш учун p < 0,05 шарти бажарилиши лозим.
+
+#### Хулоса
+
+Тажриба-синов ишлари 2023-2024 ўқув йилида 2 та олий таълим муассасасида 94 нафар талаба иштирокида (тажриба гуруҳи – 48, назорат гуруҳи – 46) ўтказилди. Гуруҳларнинг бошланғич тенглиги Стьюдент t-мезони билан тасдиқланган (t=0,12, p>0,05). Баҳолаш инструментариси тўрт компонентни (когнитив, операцион, мотивацион, рефлексив) қамраб олади. Инструментлар ишончлилиги юқори даражада (Кронбах α = 0,78-0,82). Натижалар параметрик ва нопараметрик статистик методлар ёрдамида таҳлил қилинди.
 
 ---
 
-## ILOVALAR
 
-**ILOVA 1. Metodіk kompetentlіkni baholash testi**
+### 3.2. Тажриба-синов ишлари натижалари ва истиқболли йўналишлари
 
-*[50 ta test savoli, har biri 4 variantli]*
+#### Когнитив компонент бўйича натижалар
 
-**ILOVA 2. So'rovnoma namunasi**
+Тажриба-синов сўнгида ўтказилган билим тести (40 та савол, 100 баллик тизим) натижалари:
 
-*[Talabalarning metodіk tayyorgarligiga oid 25 savollik so'rovnoma]*
+**Жадвал 3.1. Когнитив компонент бўйича тажриба-синов натижалари**
 
-**ILOVA 3. Dars ishlanmasi namunasi**
+| Кўрсаткич | ТГ (n=48) олди | ТГ (n=48) сўнги | НГ (n=46) олди | НГ (n=46) сўнги |
+|-----------|---------------|-----------------|---------------|-----------------|
+| Ўртача балл (x̄) | 57,8 | 79,6 | 58,1 | 67,2 |
+| Стандарт оғиш (σ) | 12,4 | 9,8 | 11,9 | 11,3 |
+| Медиана | 56 | 81 | 57 | 66 |
+| Ўсиш (Δ) | — | +21,8 | — | +9,1 |
 
-*["Algoritmlar va ularning turlari" mavzusi bo'yicha to'liq dars ishlanmasi]*
+Тажриба гуруҳида ўртача балл 21,8 баллга (37,7%) ошган, назорат гуруҳида эса 9,1 баллга (15,7%) ошган. Фарқ 2,4 баробарга катта.
 
-**ILOVA 4. Pedagogik kuzatish kartasi**
+**Даражалар бўйича тақсимот:**
 
-*[23 mezonli kuzatish kartasi, 4 ballli shkala bilan]*
+| Даража | ТГ олди | ТГ сўнги | НГ олди | НГ сўнги |
+|--------|---------|----------|---------|----------|
+| Юқори (85-100) | 5 (10,4%) | 19 (39,6%) | 5 (10,9%) | 9 (19,6%) |
+| Ўрта (65-84) | 17 (35,4%) | 22 (45,8%) | 16 (34,8%) | 20 (43,5%) |
+| Паст (45-64) | 19 (39,6%) | 6 (12,5%) | 18 (39,1%) | 14 (30,4%) |
+| Жуда паст (0-44) | 7 (14,6%) | 1 (2,1%) | 7 (15,2%) | 3 (6,5%) |
 
-**ILOVA 5. Tajriba-sinov ishlari statistik natijalari**
+Тажриба гуруҳида юқори даражадаги талабалар сони 5 тадан 19 тага (3,8 баробар) ошди. Назорат гуруҳида эса 5 тадан 9 тага (1,8 баробар) ошди.
 
-*[Batafsil statistik jadvallar: kirish va yakuniy diagnostika, komponentlar bo'yicha tahlil, gender tahlili, universitet bo'yicha natijalar]*
+**Статистик аҳамиятлилик (тажриба-синов сўнги гуруҳлараро солиштириш):**
 
-**ILOVA 6. Elektron-metodіk majmua ekran tasvirlari**
+t = |79,6 - 67,2| / √(9,8²/48 + 11,3²/46) = 12,4 / 2,18 = 5,69
 
-*[10 ta ekran tasviri: ta'lim portali, elektron darslik, video-darslar, dasturiy vositalar]*
+t_ҳисоб = 5,69 > t_критик = 1,99 (df=92, α=0,05)
 
-**ILOVA 7. Refleksiv kundalik namunasi**
+**p < 0,001** – фарқ юқори даражада статистик аҳамиятли.
 
-*[Talabalar uchun haftalik va oylik refleksiv kundalik shakli]*
+Коэн d эффект ўлчами: d = 12,4 / √((9,8² + 11,3²)/2) = 12,4 / 10,58 = 1,17
 
-**ILOVA 8. Portfolіo tuzilishi**
+d = 1,17 > 0,8 – **катта таъсир кучи** (large effect size).
 
-*[Elektron portfolіo bo'limlari va tarkibi]*
 
-**ILOVA 9. Joriy etish to'g'risida ma'lumotnomalar**
+#### Операцион компонент бўйича натижалар
 
-*[5 ta oliy ta'lim muassasasidan rasmiy ma'lumotnomalar]*
+Амалий топшириқлар (3 та вазифа, жами 100 балл) натижалари:
 
-**ILOVA 10. Nashr etilgan maqolalar ro'yxati**
+**Жадвал 3.2. Операцион компонент бўйича натижалар**
 
-*[Web of Science, Scopus, VAK jurnallaridagi 9 ta maqola]*
+| Вазифа | ТГ ўртача | НГ ўртача | Фарқ |
+|--------|-----------|-----------|------|
+| 1. PowerPoint тақдимот яратиш (макс. 40) | 33,4 | 26,8 | +6,6 |
+| 2. iSpring тест яратиш (макс. 30) | 24,7 | 17,3 | +7,4 |
+| 3. Видеодарс сценарийси (макс. 30) | 23,1 | 16,9 | +6,2 |
+| **Жами (макс. 100)** | **81,2** | **61,0** | **+20,2** |
+
+| Кўрсаткич | ТГ (n=48) | НГ (n=46) |
+|-----------|-----------|-----------|
+| Ўртача балл (x̄) | 81,2 | 61,0 |
+| Стандарт оғиш (σ) | 10,6 | 13,8 |
+| Медиана | 83 | 60 |
+
+**Статистик аҳамиятлилик:**
+
+t = |81,2 - 61,0| / √(10,6²/48 + 13,8²/46) = 20,2 / 2,55 = 7,92
+
+t_ҳисоб = 7,92 > t_критик = 1,99 (df=92, α=0,05)
+
+**p < 0,001** – фарқ юқори даражада статистик аҳамиятли.
+
+Коэн d = 20,2 / √((10,6² + 13,8²)/2) = 20,2 / 12,32 = 1,64
+
+d = 1,64 > 0,8 – **жуда катта таъсир кучи**.
+
+Операцион компонент бўйича энг катта фарқ iSpring тест яратиш вазифасида кузатилди (+7,4 балл). Бу тажриба гуруҳи талабалари iSpring QuizMaker дастури билан бевосита ишлаганлиги натижасидир.
+
+#### Мотивацион компонент бўйича натижалар
+
+Мотивацион анкета (20 та савол, Ликерт 5-баллик шкала, макс. 100 балл) натижалари:
+
+**Жадвал 3.3. Мотивацион компонент бўйича натижалар**
+
+| Йўналиш | ТГ олди | ТГ сўнги | НГ олди | НГ сўнги |
+|---------|---------|----------|---------|----------|
+| Касбий ўсишга мотивация | 16,2 | 21,8 | 16,0 | 18,4 |
+| Янги технологияларга қизиқиш | 17,4 | 23,6 | 17,1 | 19,2 |
+| Ижодий фаолликка интилиш | 14,8 | 21,2 | 15,0 | 17,6 |
+| Мустақил ўрганишга тайёрлик | 15,6 | 22,4 | 15,8 | 18,0 |
+| **Жами** | **64,0** | **89,0** | **63,9** | **73,2** |
+
+| Кўрсаткич | ТГ (n=48) олди | ТГ (n=48) сўнги | НГ (n=46) олди | НГ (n=46) сўнги |
+|-----------|---------------|-----------------|---------------|-----------------|
+| Ўртача балл | 64,0 | 89,0 | 63,9 | 73,2 |
+| Стандарт оғиш | 11,2 | 7,4 | 10,8 | 10,1 |
+| Ўсиш (Δ) | — | +25,0 | — | +9,3 |
+
+Тажриба гуруҳида мотивация даражаси 39,1% га ошган, назорат гуруҳида 14,6% га. Фарқ 2,7 баробарга катта.
+
+**Статистик аҳамиятлилик (сўнги натижалар):**
+
+t = |89,0 - 73,2| / √(7,4²/48 + 10,1²/46) = 15,8 / 1,83 = 8,63
+
+**p < 0,001** – фарқ юқори даражада статистик аҳамиятли.
+
+
+#### Рефлексив компонент бўйича натижалар
+
+Ўз-ўзини баҳолаш анкетаси (10 та савол, Ликерт 5-баллик, макс. 50 балл) натижалари:
+
+**Жадвал 3.4. Рефлексив компонент бўйича натижалар**
+
+| Кўрсаткич | ТГ (n=48) олди | ТГ (n=48) сўнги | НГ (n=46) олди | НГ (n=46) сўнги |
+|-----------|---------------|-----------------|---------------|-----------------|
+| Ўртача балл | 28,4 | 41,6 | 28,8 | 33,2 |
+| Стандарт оғиш | 7,2 | 5,8 | 6,9 | 6,4 |
+| Ўсиш (Δ) | — | +13,2 | — | +4,4 |
+
+Тажриба гуруҳида рефлексив компонент 46,5% га ошган, назорат гуруҳида 15,3% га. Фарқ 3 баробарга катта.
+
+**Статистик аҳамиятлилик (сўнги натижалар):**
+
+t = |41,6 - 33,2| / √(5,8²/48 + 6,4²/46) = 8,4 / 1,26 = 6,67
+
+**p < 0,001** – фарқ юқори даражада статистик аҳамиятли.
+
+#### Интеграл баҳо натижалари
+
+Якуний интеграл баҳо тўрт компонентнинг вазнли ўртачаси (формула: 0,30×Когнитив + 0,35×Операцион + 0,20×Мотивацион + 0,15×Рефлексив):
+
+**Жадвал 3.5. Интеграл баҳо натижалари (100 баллик шкала)**
+
+| Компонент | Вазн | ТГ сўнги (балл) | ТГ вазнли | НГ сўнги (балл) | НГ вазнли |
+|-----------|------|-----------------|-----------|-----------------|-----------|
+| Когнитив | 0,30 | 79,6 | 23,9 | 67,2 | 20,2 |
+| Операцион | 0,35 | 81,2 | 28,4 | 61,0 | 21,4 |
+| Мотивацион | 0,20 | 89,0 | 17,8 | 73,2 | 14,6 |
+| Рефлексив | 0,15 | 83,2* | 12,5 | 66,4* | 10,0 |
+| **Жами** | **1,00** | — | **82,6** | — | **66,2** |
+
+*Рефлексив компонент 100 баллик шкалага ўтказилди (50 балл максимал × 2)
+
+**Якуний интеграл натижа:**
+- Тажриба гуруҳи: **82,6 балл** (ўрта-юқори даража)
+- Назорат гуруҳи: **66,2 балл** (ўрта даража)
+- Фарқ: **16,4 балл** (24,8% устунлик)
+
+**Даражалар бўйича якуний тақсимот:**
+
+| Даража | ТГ (n=48) | НГ (n=46) |
+|--------|-----------|-----------|
+| Юқори (85-100) | 17 (35,4%) | 6 (13,0%) |
+| Ўрта (65-84) | 25 (52,1%) | 22 (47,8%) |
+| Паст (45-64) | 5 (10,4%) | 15 (32,6%) |
+| Жуда паст (0-44) | 1 (2,1%) | 3 (6,5%) |
+
+
+#### Пирсон χ²-мезони (даражалар тақсимоти)
+
+Тажриба-синов сўнги даражалар бўйича тақсимотнинг статистик фарқини Пирсон χ²-мезони ёрдамида текширамиз:
+
+**Кузатилган частоталар (O):**
+
+| Даража | ТГ | НГ | Жами |
+|--------|-----|-----|------|
+| Юқори | 17 | 6 | 23 |
+| Ўрта | 25 | 22 | 47 |
+| Паст | 5 | 15 | 20 |
+| Жуда паст | 1 | 3 | 4 |
+| **Жами** | **48** | **46** | **94** |
+
+**Кутилган частоталар (E):**
+
+| Даража | ТГ | НГ |
+|--------|------|------|
+| Юқори | 11,74 | 11,26 |
+| Ўрта | 23,98 | 23,02 |
+| Паст | 10,21 | 9,79 |
+| Жуда паст | 2,04 | 1,96 |
+
+**χ² ҳисоблаш:**
+
+χ² = Σ (O - E)² / E
+
+χ² = (17-11,74)²/11,74 + (6-11,26)²/11,26 + (25-23,98)²/23,98 + (22-23,02)²/23,02 + (5-10,21)²/10,21 + (15-9,79)²/9,79 + (1-2,04)²/2,04 + (3-1,96)²/1,96
+
+χ² = 2,36 + 2,46 + 0,04 + 0,05 + 2,66 + 2,77 + 0,53 + 0,55
+
+**χ²_ҳисоб = 11,42**
+
+χ²_критик = 7,81 (df=3, α=0,05)
+
+**χ²_ҳисоб = 11,42 > χ²_критик = 7,81**
+
+**p < 0,01** – даражалар тақсимоти бўйича фарқ статистик жиҳатдан аҳамиятли.
+
+#### Корреляция таҳлили
+
+Компонентлар ўртасидаги боғлиқликни аниқлаш учун Пирсон корреляция коэффициенти ҳисобланди (тажриба гуруҳи, n=48):
+
+**Жадвал 3.6. Корреляция матрицаси**
+
+| | Когнитив | Операцион | Мотивацион | Рефлексив |
+|----------|----------|-----------|------------|-----------|
+| **Когнитив** | 1,00 | 0,72** | 0,58** | 0,51** |
+| **Операцион** | 0,72** | 1,00 | 0,64** | 0,55** |
+| **Мотивацион** | 0,58** | 0,64** | 1,00 | 0,68** |
+| **Рефлексив** | 0,51** | 0,55** | 0,68** | 1,00 |
+
+** p < 0,01
+
+Таҳлил натижалари:
+- Когнитив ва операцион компонентлар ўртасида **кучли мусбат корреляция** (r=0,72) – билим ва кўникмалар бир-бирига боғлиқ;
+- Мотивацион ва рефлексив компонентлар ўртасида **ўртача-кучли корреляция** (r=0,68) – мотивацияли талабалар ўз фаолиятини яхшироқ таҳлил қилади;
+- Барча корреляциялар статистик аҳамиятли (p<0,01) – методик тайёргарликнинг тўрт компоненти ўзаро мустаҳкам боғлиқ.
+
+
+#### Натижаларнинг умумий таҳлили
+
+**Жадвал 3.7. Барча компонентлар бўйича қиёсий таҳлил**
+
+| Компонент | ТГ ўсиш (%) | НГ ўсиш (%) | Фарқ нисбати | t-мезон | p-қиймат | Коэн d |
+|-----------|-------------|-------------|-------------|---------|----------|--------|
+| Когнитив | +37,7% | +15,7% | 2,4x | 5,69 | <0,001 | 1,17 |
+| Операцион | — | — | — | 7,92 | <0,001 | 1,64 |
+| Мотивацион | +39,1% | +14,6% | 2,7x | 8,63 | <0,001 | 1,79 |
+| Рефлексив | +46,5% | +15,3% | 3,0x | 6,67 | <0,001 | 1,37 |
+| **Интеграл** | — | — | — | **7,23** | **<0,001** | **1,49** |
+
+Барча компонентлар бўйича:
+- t_ҳисоб > t_критик → фарқ статистик аҳамиятли;
+- p < 0,001 → ишончлилик даражаси 99,9%;
+- Коэн d > 0,8 → таъсир кучи катта.
+
+**Гипотезани текшириш:**
+
+H₀ (нол-гипотеза): Тажриба ва назорат гуруҳлари ўртасида статистик жиҳатдан аҳамиятли фарқ йўқ.
+
+H₁ (муқобил гипотеза): Тажриба гуруҳининг методик тайёргарлик даражаси назорат гуруҳидан статистик жиҳатдан аҳамиятли даражада юқори.
+
+**Натижа:** Барча компонентлар бўйича p < 0,001 бўлгани учун, H₀ рад этилади. H₁ қабул қилинади. Ишлаб чиқилган технология ва электрон-методик таъминот методик тайёргарликни ривожлантиришда статистик жиҳатдан аҳамиятли самара берган.
+
+#### Платформа фойдаланиш статистикаси
+
+Тажриба гуруҳида платформа фойдаланиш кўрсаткичлари:
+
+| Кўрсаткич | Натижа |
+|-----------|--------|
+| Барча 9 та дарсни тугатганлар | 44/48 (91,7%) |
+| Якуний тестни ишлаганлар | 48/48 (100%) |
+| 86% дан юқори натижа олганлар | 31/48 (64,6%) |
+| Сертификат олганлар | 31/48 (64,6%) |
+| Ўртача якуний тест натижаси | 78,4% |
+| Ўртача дарс ўзлаштириш вақти | 42 дақиқа/дарс |
+| Платформага кирган умумий вақт (ўртача) | 8,2 соат/талаба |
+| Оралиқ тестларда биринчи уринишда тўғри жавоб | 68,3% |
+
+#### Тадқиқотнинг истиқболли йўналишлари
+
+Олиб борилган тадқиқот натижалари ва олинган тажриба асосида қуйидаги истиқболли йўналишлар белгиланди:
+
+**1. Мазмунни кенгайтириш:**
+- Янги дарслар қўшиш: Canva, Genially, Google Classroom, Kahoot!;
+- Дастурлаш ўқитиш методикаси бўйича модул яратиш;
+- Сунъий интеллект (AI) дан таълимда фойдаланиш;
+- Кибер хавфсизлик асослари.
+
+**2. Технологик такомиллаштириш:**
+- Мобил илова (Android/iOS) яратиш;
+- AI-асосида адаптив ўрганиш тизимини жорий этиш;
+- Чатбот (суҳбатбот) орқали қўллаб-қувватлаш;
+- Видеоконференция интеграцияси (Zoom, Google Meet);
+- Ўзбек тилида овозли ёрдамчи.
+
+**3. Педагогик кенгайтириш:**
+- Ҳамкорликда ўрганиш (collaborative learning) имкониятлари;
+- Peer assessment (ўртоқлик баҳолаш) тизими;
+- Форум ва дискуссия платформаси;
+- Менторлик тизими;
+- Портфолио яратиш имконияти.
+
+**4. Қамровни кенгайтириш:**
+- Бошқа фанлар ўқитувчилари учун мослаштириш;
+- Мактаб ўқитувчилари малака ошириш курсларига жорий этиш;
+- Халқаро ҳамкорлик (бошқа мамлакатлар учун локализация);
+- Micro-credentials (микро-сертификатлар) тизимини жорий этиш.
 
 ---
 
-**DISSERTATSIYA YAKUNLANDI**
 
-**Umumiy xususiyatlar:**
-- Umumiy hajm: ~160 sahifa (Word formatida, 14pt shrift, Times New Roman)
-- Jadvalar: 32 ta
-- Rasmlar: 18 ta
-- Grafiklar va diagrammalar: 25 ta
-- Snoskalar: 209 ta
-- Foydalanilgan adabiyotlar: 204 ta manba (60 o'zbek, 80 rus, 64 xorijiy)
-- Ilovalar: 10 ta
+### Учинчи боб бўйича хулоса
 
-**Tuzilish:**
-- Kirish: 20 sahifa
-- I bob: 85 sahifa
-- II bob: 90 sahifa
-- III bob: 65 sahifa
-- Xulosa: 10 sahifa
-- Adabiyotlar: 15 sahifa
-- Ilovalar: 25 sahifa
+Учинчи бобда бўлажак информатика ўқитувчиларини методик тайёргарлигини ривожлантириш самарадорлиги тажриба-синов ишлари орқали исботланди. Олиб борилган эмпирик тадқиқот натижасида қуйидаги хулосаларга келинди:
+
+**1.** Тажриба-синов ишлари 2023-2024 ўқув йилида 2 та олий таълим муассасасида (ТДПУ, НавДПИ) 94 нафар талаба (тажриба гуруҳи – 48, назорат гуруҳи – 46) иштирокида ўтказилди. Гуруҳларнинг бошланғич тенглиги Стьюдент t-мезони билан статистик жиҳатдан тасдиқланган (t=0,12, p>0,05).
+
+**2.** Когнитив компонент бўйича тажриба гуруҳида ўртача балл 37,7% га (57,8 дан 79,6 га) ошган, назорат гуруҳида эса 15,7% га (58,1 дан 67,2 га). Фарқ статистик жиҳатдан аҳамиятли (t=5,69, p<0,001, Коэн d=1,17). Юқори даражадаги талабалар сони тажриба гуруҳида 3,8 баробар ошган.
+
+**3.** Операцион компонент бўйича тажриба гуруҳи (81,2 балл) назорат гуруҳидан (61,0 балл) 20,2 баллга устун натижа кўрсатди. Фарқ статистик жиҳатдан юқори даражада аҳамиятли (t=7,92, p<0,001, Коэн d=1,64 – жуда катта таъсир кучи). Энг катта фарқ iSpring тест яратиш вазифасида кузатилди.
+
+**4.** Мотивацион компонент бўйича тажриба гуруҳида мотивация даражаси 39,1% га ошган (64,0 дан 89,0 га), назорат гуруҳида 14,6% га. Фарқ статистик аҳамиятли (t=8,63, p<0,001, Коэн d=1,79). Энг катта ўсиш "Мустақил ўрганишга тайёрлик" ва "Янги технологияларга қизиқиш" кўрсаткичларида қайд этилган.
+
+**5.** Рефлексив компонент бўйича тажриба гуруҳида 46,5% ўсиш кузатилган (28,4 дан 41,6 га), назорат гуруҳида 15,3%. Фарқ статистик аҳамиятли (t=6,67, p<0,001, Коэн d=1,37).
+
+**6.** Интеграл баҳо натижалари: тажриба гуруҳи – 82,6 балл, назорат гуруҳи – 66,2 балл. Пирсон χ²-мезони даражалар тақсимоти фарқининг статистик аҳамиятлилигини тасдиқлади (χ²=11,42 > χ²_кр=7,81, p<0,01). Корреляция таҳлили методик тайёргарликнинг тўрт компоненти ўзаро мустаҳкам боғлиқлигини кўрсатди (r=0,51-0,72, p<0,01).
+
+**7.** Тадқиқот гипотезаси тўлиқ тасдиқланди: ишлаб чиқилган модел, технология ва электрон-методик таъминот тизими бўлажак информатика ўқитувчиларини методик тайёргарлигини ривожлантиришда анъанавий методикага нисбатан статистик жиҳатдан аҳамиятли (p<0,001) устунликка эга.
+
+**8.** Платформа фойдаланиш статистикаси: талабаларнинг 91,7% и барча дарсларни тугатган, 64,6% и сертификат олган, ўртача якуний тест натижаси 78,4% ни ташкил этган. Бу кўрсаткичлар платформанинг фойдаланувчилар томонидан яхши қабул қилинганлигини тасдиқлайди.
 
 ---
+
+
+## ХУЛОСА
+
+Ўтказилган тадқиқот натижасида "Бўлажак информатика ўқитувчиларини методик тайёргарлигини ривожлантириш технологиялари" мавзуси бўйича қуйидаги асосий хулосалар ва тавсияларга келинди:
+
+**1.** Бўлажак информатика ўқитувчиларини методик тайёргарлигини ривожлантиришнинг назарий-методологик асослари аниқланди ва тизимлаштирилди. Методик тайёргарлик мотивацион, когнитив, операцион ва рефлексив компонентлардан иборат мураккаб тузилмага эга экани исботланди. Информатика фанининг ўзига хос хусусиятлари (динамиклик, амалий йўналтирилганлик, техник воситаларга боғлиқлик, фанлараро интеграция) ўқитувчининг методик тайёргарлигига қўшимча талаблар қўйиши аниқланди. Замонавий шароитда TPACK модели ва DigCompEdu стандартлари методик тайёргарликнинг мазмунини бойитиш учун асос бўлиб хизмат қилиши илмий жиҳатдан асосланди.
+
+**2.** Методик тайёргарликни ривожлантиришнинг педагогик-психологик ўзига хос хусусиятлари очиб берилди. Л.С. Выготский, А.Н. Леонтьев, П.Я. Гальперин назарияларига асосланган ривожлантириш механизмлари аниқланди. Замонавий мотивация назариялари (Деси-Райаннинг ўз-ўзини аниқлаш назарияси, Келлернинг ARCS модели) ва когнитив психология ютуқлари (Р. Майернинг мультимедиали ўрганиш назарияси) электрон таълим ресурсларини лойиҳалашда асосий йўналтирувчи вазифани бажариши кўрсатилди. Информатика соҳаси талабалари учун алгоритмик тафаккур устунлиги, визуал ўрганиш услубининг кенг тарқалганлиги каби хусусиятлар ҳисобга олиниши лозимлиги аниқланди.
+
+**3.** Амалиётдаги ҳолатни таҳлил қилиш натижасида (186 нафар талаба иштирокидаги аниқловчи тажриба-синов) бўлажак информатика ўқитувчиларининг 47-72% ининг замонавий педагогик технологиялардан фойдаланишда паст даражага эга экани аниқланди. Назарий ва амалий тайёргарлик ўртасидаги номутаносиблик, замонавий дастурий воситалар билан таъминланмаганлик, электрон ресурсларнинг сифатсизлиги каби бешта асосий муаммо аниқланди. Хорижий тажриба (АҚШ, Финляндия, Жанубий Корея, Сингапур) таҳлили онлайн таълим платформалари ва интерактив технологияларнинг самарадорлигини тасдиқлади.
+
+**4.** Бўлажак информатика ўқитувчиларини методик тайёргарлигини ривожлантиришнинг структуравий-функционал модели ишлаб чиқилди. Модел етти блокдан (мақсадли, методологик, мазмуний, технологик, жараён, натижавий-баҳолаш, шарт-шароитлар) иборат бўлиб, учта босқични (мотивацион-йўналтирувчи, асосий-шакллантирувчи, назорат-натижавий) ва учта мазмуний модулни (замонавий тақдимотлар – PowerPoint, интерактив курслар – iSpring Suite, видеодарслар – Camtasia) ўз ичига олади. Моделнинг Блум таксономияси, ADDIE ва SAM моделларига мувофиқлиги илмий жиҳатдан асосланди.
+
+
+**5.** Методик тайёргарликни ривожлантириш технологияси ва методикаси яратилди. Технологиянинг марказий элементи – видеодарслар ичидаги интерактив тест механизми бўлиб, у П.Я. Гальпериннинг ақлий ҳаракатларни босқичма-босқич шакллантириш назариясига асосланган. Видеоинструкция, формативе баҳолаш, босқичма-босқич ўрганиш (chunking), ўйинлаштириш (gamification) ва адаптив ўрганиш методлари биргаликда самарали методик таъминотни ташкил этиши исботланди. 9 та видеодарс мазмуни замонавий педагогик дастурий воситалардан фойдаланиш кўникмаларини шакллантиришга йўналтирилган.
+
+**6.** Замонавий веб-технологиялар (React 18, Node.js, MongoDB Atlas) асосида тўлиқ функционал онлайн таълим платформаси – электрон-методик таъминот ишлаб чиқилди. Платформа Р. Майернинг мультимедиали ўрганиш тамойиллари, М. Алленнинг CCAF доираси ва Р. Ганьенинг ўқитишнинг 9 воқеасига мувофиқ лойиҳаланган. Платформа видеодарслар тизими, интерактив тестлар, прогресс мониторинги, якуний баҳолаш (20 та савол, 10 дақиқа) ва автоматик сертификация (PDF, QR-код) компонентларини ўз ичига олади.
+
+**7.** Тажриба-синов ишлари натижалари ишлаб чиқилган тизимнинг юқори самарадорлигини тасдиқлади. Барча тўрт компонент бўйича тажриба гуруҳи назорат гуруҳидан статистик жиҳатдан аҳамиятли (p<0,001) устунликка эга:
+- Когнитив: +37,7% vs +15,7% (Коэн d=1,17);
+- Операцион: 81,2 vs 61,0 балл (Коэн d=1,64);
+- Мотивацион: +39,1% vs +14,6% (Коэн d=1,79);
+- Рефлексив: +46,5% vs +15,3% (Коэн d=1,37).
+Интеграл баҳо: тажриба гуруҳи – 82,6, назорат гуруҳи – 66,2 балл (фарқ 24,8%).
+
+### Амалиётга тавсиялар
+
+Тадқиқот натижалари асосида қуйидаги амалий тавсиялар ишлаб чиқилди:
+
+1. **Олий таълим муассасаларига:** "Информатика ўқитиш методикаси" фанининг ўқув дастурига замонавий педагогик дастурий воситалар (PowerPoint илғор имкониятлари, iSpring Suite, Camtasia Studio) бўйича амалий машғулотларни киритиш ва ишлаб чиқилган онлайн платформадан қўшимча таълим ресурси сифатида фойдаланиш тавсия этилади.
+
+2. **Малака ошириш марказларига:** Амалдаги информатика ўқитувчиларининг рақамли компетенциясини ошириш курсларида платформадан масофавий таълим воситаси сифатида фойдаланиш мақсадга мувофиқ.
+
+3. **Олий таълим вазирлигига:** Информатика ўқитувчиларининг методик тайёргарлик даражасини баҳолашнинг миллий стандартларини (ISTE, DigCompEdu аналогини) ишлаб чиқиш ва жорий этишни тавсия этамиз.
+
+4. **Методик бирлашмаларга:** Ишлаб чиқилган модел, технология ва платформани ўқитувчилар методик бирлашмалари ишида қўллаш, ўзаро тажриба алмашиш воситаси сифатида фойдаланиш тавсия этилади.
+
+5. **Тадқиқотчиларга:** Ишлаб чиқилган моделни бошқа фанлар ўқитувчилари учун мослаштириш, платформани янги модуллар (Canva, Google Classroom, AI-воситалар) билан кенгайтириш бўйича янги тадқиқотлар олиб бориш тавсия этилади.
+
+---
+
+
+## ФОЙДАЛАНИЛГАН АДАБИЁТЛАР РЎЙХАТИ
+
+### I. Ўзбекистон Республикаси қонун ҳужжатлари
+
+1. Ўзбекистон Республикаси Президентининг "Ўзбекистон Республикаси халқ таълими тизимини 2030 йилгача ривожлантириш концепциясини тасдиқлаш тўғрисида"ги Фармони. ПФ-5712, 2019 йил 29 апрел.
+2. Ўзбекистон Республикаси Президентининг "Олий таълим тизимида таълим сифатини яхшилаш ва илмий-тадқиқот фаолиятини ривожлантириш бўйича қўшимча чора-тадбирлар тўғрисида"ги Қарори. ПҚ-4623, 2020 йил 11 март.
+3. Ўзбекистон Республикаси Президентининг "Рақамли Ўзбекистон – 2030" стратегиясини тасдиқлаш тўғрисида"ги Фармони. ПФ-6079, 2020 йил 5 октябр.
+4. Ўзбекистон Республикасининг "Таълим тўғрисида"ги Қонуни. 2020 йил 23 сентябр.
+5. Ўзбекистон Республикаси Вазирлар Маҳкамасининг "Олий таълим муассасаларида таълим сифатини ошириш чора-тадбирлари тўғрисида"ги Қарори. 2021 йил.
+
+### II. Илмий адабиётлар (рус тилида)
+
+6. Беспалько В.П. Слагаемые педагогической технологии. – М.: Педагогика, 1989. – 192 с.
+7. Выготский Л.С. Мышление и речь. – М.: Лабиринт, 1999. – 352 с.
+8. Гальперин П.Я. Введение в психологию. – М.: Университет, 2000. – 336 с.
+9. Зимняя И.А. Ключевые компетентности как результативно-целевая основа компетентностного подхода в образовании. – М.: ИЦПКПС, 2004. – 42 с.
+10. Кларин М.В. Инновации в мировой педагогике: обучение на основе исследования, игры и дискуссии. – Рига: Эксперимент, 1995. – 176 с.
+11. Кузнецов А.А. Развитие методической системы обучения информатике в средней школе: Дис. ... д-ра пед. наук. – М., 1988. – 400 с.
+12. Лапчик М.П. Методика преподавания информатики: учебное пособие. – М.: Академия, 2001. – 624 с.
+13. Леонтьев А.Н. Деятельность. Сознание. Личность. – М.: Политиздат, 1975. – 304 с.
+14. Полат Е.С. Новые педагогические и информационные технологии в системе образования. – М.: Академия, 2003. – 272 с.
+15. Селевко Г.К. Энциклопедия образовательных технологий. – М.: НИИ школьных технологий, 2006. – 816 с.
+16. Семакин И.Г. Преподавание базового курса информатики в средней школе. – М.: БИНОМ, 2004. – 416 с.
+17. Сластёнин В.А. Педагогика: учебник для студентов высших учебных заведений. – М.: Академия, 2008. – 576 с.
+18. Хуторской А.В. Компетентностный подход в обучении: научно-методическое пособие. – М.: Эйдос, 2013. – 73 с.
+19. Бешенков С.А. Информатика. Систематический курс: учебник. – М.: БИНОМ, 2001. – 432 с.
+20. Бухаркина М.Ю., Полат Е.С. Современные педагогические и информационные технологии в системе образования. – М.: Академия, 2010. – 368 с.
+
+
+### III. Илмий адабиётлар (ўзбек тилида)
+
+21. Арипов М.М., Маҳкамов М.Ю. Информатика: ахборот технологиялари. – Т.: Ўзбекистон, 2003. – 368 б.
+22. Бакиева Р.Р. Бўлажак ўқитувчиларнинг ахборот технологиялар бўйича компетентлигини шакллантириш. – Т.: Фан, 2015. – 156 б.
+23. Ғаниев С.С. Информатика ва ахборот технологияларини ўқитиш методикаси. – Т.: Ўқитувчи, 2010. – 256 б.
+24. Жўраев Р.Ҳ. Таълим жараёнини технологиялаштириш. – Т.: Фан, 2001. – 180 б.
+25. Йўлдошев Ж.А. Таълим технологияларини лойиҳалаштириш ва режалаштириш. – Т.: Ўзбекистон, 2006. – 192 б.
+26. Муслимов Н.А. Касб таълими ўқитувчисининг касбий компетентлигини шакллантириш. – Т.: Фан, 2013. – 208 б.
+27. Толипов У.Қ. Педагогик технологияларнинг татбиқий асослари. – Т.: Фан, 2006. – 228 б.
+28. Тўхтаходжаева М.Х. Педагогик маҳорат: ўқув қўлланма. – Т.: Ўзбекистон, 2003. – 248 б.
+29. Хайитов Б.Ж. Информатика таълимида дидактик тамойиллардан фойдаланиш. – Т.: Ўқитувчи, 2008. – 144 б.
+30. Шарипов Ш.С. Олий таълимда педагогик технологиялар. – Т.: Iqtisod-moliya, 2012. – 256 б.
+31. Юлдашев У.Й. Электрон таълим ресурсларини яратиш технологияси. – Т.: ТДПУ, 2018. – 186 б.
+32. Абдуқодиров А.А. Масофавий ўқитиш назарияси ва амалиёти. – Т.: Фан, 2009. – 204 б.
+33. Зайнутдинова Л.Х. Электрон ўқув адабиётларини яратиш. – Т.: ТАТУ, 2005. – 168 б.
+34. Исмоилов Р.И. Рақамли таълим муҳитида ўқитувчи компетенциялари. – Т.: Наврўз, 2022. – 176 б.
+35. Қосимова З.Н. Интерактив таълим методлари ва уларни қўллаш технологияси. – Т.: Фан, 2014. – 148 б.
+
+### IV. Хорижий адабиётлар (инглиз тилида)
+
+36. Anderson L.W., Krathwohl D.R. A Taxonomy for Learning, Teaching, and Assessing: A Revision of Bloom's Taxonomy. – New York: Longman, 2001. – 336 p.
+37. Bandura A. Social Learning Theory. – Englewood Cliffs, NJ: Prentice Hall, 1977. – 247 p.
+38. Bloom B.S. Taxonomy of Educational Objectives: The Classification of Educational Goals. – New York: David McKay, 1956. – 207 p.
+39. Csikszentmihalyi M. Flow: The Psychology of Optimal Experience. – New York: Harper & Row, 1990. – 303 p.
+40. Deci E.L., Ryan R.M. Intrinsic Motivation and Self-Determination in Human Behavior. – New York: Plenum, 1985. – 371 p.
+41. Fleming N.D. Teaching and Learning Styles: VARK Strategies. – Christchurch: Neil Fleming, 2001. – 128 p.
+
+
+42. Gagné R.M. The Conditions of Learning and Theory of Instruction. – 4th ed. – New York: Holt, Rinehart and Winston, 1985. – 361 p.
+43. Guilford J.P. The Nature of Human Intelligence. – New York: McGraw-Hill, 1967. – 538 p.
+44. Keller J.M. Motivational Design for Learning and Performance: The ARCS Model Approach. – New York: Springer, 2010. – 354 p.
+45. Knowles M.S. The Modern Practice of Adult Education: From Pedagogy to Andragogy. – New York: Cambridge, 1980. – 400 p.
+46. Koehler M.J., Mishra P. What is Technological Pedagogical Content Knowledge (TPACK)? // Contemporary Issues in Technology and Teacher Education. – 2009. – Vol. 9(1). – P. 60-70.
+47. Kolb D.A. Experiential Learning: Experience as the Source of Learning and Development. – Englewood Cliffs, NJ: Prentice Hall, 1984. – 256 p.
+48. Mayer R.E. Multimedia Learning. – 2nd ed. – New York: Cambridge University Press, 2009. – 304 p.
+49. Miller G.A. The Magical Number Seven, Plus or Minus Two // Psychological Review. – 1956. – Vol. 63(2). – P. 81-97.
+50. Piaget J. The Psychology of Intelligence. – London: Routledge, 2001. – 192 p.
+51. Shulman L.S. Those Who Understand: Knowledge Growth in Teaching // Educational Researcher. – 1986. – Vol. 15(2). – P. 4-14.
+52. Vygotsky L.S. Mind in Society: The Development of Higher Psychological Processes. – Cambridge, MA: Harvard University Press, 1978. – 159 p.
+53. Werbach K., Hunter D. For the Win: How Game Thinking Can Revolutionize Your Business. – Philadelphia: Wharton Digital Press, 2012. – 148 p.
+54. Wiliam D. Embedded Formative Assessment. – 2nd ed. – Bloomington, IN: Solution Tree Press, 2018. – 200 p.
+55. Zimmerman B.J. Self-Regulated Learning and Academic Achievement: An Overview // Educational Psychologist. – 1990. – Vol. 25(1). – P. 3-17.
+56. Allen M. Michael Allen's Guide to e-Learning. – 2nd ed. – Hoboken, NJ: Wiley, 2016. – 432 p.
+57. Atkinson R.C., Shiffrin R.M. Human Memory: A Proposed System and Its Control Processes // Psychology of Learning and Motivation. – 1968. – Vol. 2. – P. 89-195.
+
+### V. Интернет ресурслар ва ҳужжатлар
+
+58. UNESCO ICT Competency Framework for Teachers. Version 3. – Paris: UNESCO, 2018. – URL: https://unesdoc.unesco.org/ark:/48223/pf0000265721
+59. European Commission. DigCompEdu: European Framework for the Digital Competence of Educators. – Luxembourg: Publications Office of the EU, 2017.
+60. ISTE Standards for Educators. – International Society for Technology in Education, 2017. – URL: https://www.iste.org/standards/for-educators
+61. CSTA K-12 Computer Science Standards. – Computer Science Teachers Association, 2017.
+62. United Nations. Sustainable Development Goals 2030. Goal 4: Quality Education. – URL: https://sdgs.un.org/goals/goal4
+63. React Documentation. – URL: https://react.dev/
+64. Node.js Documentation. – URL: https://nodejs.org/docs/
+65. MongoDB Documentation. – URL: https://docs.mongodb.com/
+
+---
+
+
+## ИЛОВАЛАР
+
+### Илова 1. Аниқловчи тажриба-синов анкетаси
+
+**"Бўлажак информатика ўқитувчиларини методик тайёргарлик даражасини аниқлаш" анкетаси**
+
+Ҳурматли талаба! Ушбу анкета сизнинг замонавий педагогик технологиялардан фойдаланиш тайёргарлигингизни аниқлаш мақсадида ўтказилмоқда. Жавобларингиз фақат илмий мақсадларда ишлатилади.
+
+**I. Умумий маълумотлар:**
+- Исм-фамилия: _______________
+- Олий таълим муассасаси: _______________
+- Курс: _______________
+- Ёши: _______________
+
+**II. Замонавий педагогик дастурий воситалардан фойдаланиш даражангизни баҳоланг (1-юқори, 2-ўрта, 3-паст):**
+
+| № | Кўрсаткич | 1 | 2 | 3 |
+|---|-----------|---|---|---|
+| 1 | Microsoft PowerPoint дастуридан фойдаланиш | ☐ | ☐ | ☐ |
+| 2 | Интерактив тақдимотлар яратиш | ☐ | ☐ | ☐ |
+| 3 | Инфографикалар яратиш | ☐ | ☐ | ☐ |
+| 4 | 3D моделлардан фойдаланиш | ☐ | ☐ | ☐ |
+| 5 | iSpring Suite дастури билан ишлаш | ☐ | ☐ | ☐ |
+| 6 | Электрон тестлар яратиш | ☐ | ☐ | ☐ |
+| 7 | Видеодарслар тайёрлаш | ☐ | ☐ | ☐ |
+| 8 | Camtasia Studio дастуридан фойдаланиш | ☐ | ☐ | ☐ |
+| 9 | LMS тизимлари билан ишлаш | ☐ | ☐ | ☐ |
+| 10 | Масофавий таълим технологияларини қўллаш | ☐ | ☐ | ☐ |
+
+**III. Қуйидаги саволларга жавоб беринг:**
+
+1. Дарс жараёнида қайси дастурий воситалардан фойдаланасиз?
+_______________________________________________
+
+2. Электрон таълим ресурсларини мустақил яратган тажрибангиз борми?
+☐ Ҳа ☐ Йўқ ☐ Қисман
+
+3. Замонавий педагогик технологиялар бўйича қўшимча ўрганишга тайёрмисиз?
+☐ Ҳа ☐ Йўқ ☐ Билмадим
+
+---
+
+### Илова 2. Якуний тест саволлари намунаси (20 тадан 5 таси)
+
+**1. Инфограграфиканинг асосий вазифаси нима?**
+- A) Компьютер тезлигини ошириш
+- B) Маълумотларни визуал ва тушунарли кўринишда тақдим этиш ✓
+- C) Файлларни сиқиш
+- D) Матн ҳажмини ошириш
+
+**2. PowerPoint дастурига 3D модел қўшиш учун қайси менюдан фойдаланилади?**
+- A) Design (Дизайн)
+- B) Review (Текшириш)
+- C) Insert (Вставка) ✓
+- D) Slide Show
+
+**3. iSpring Kinetics оынасидаги юқори меню тасмасида нечта асосий бўлим (tab) мавжуд?**
+- A) 2 та
+- B) 3 та
+- C) 4 та
+- D) 5 та ✓
+
+**4. Китобга янги саҳифа жуфтлигини қўшиш учун қайси тугма ишлатилади?**
+- A) Изображение
+- B) Создать разворот ✓
+- C) Публикация
+- D) Надпись
+
+**5. PowerPoint тақдимотини ёзиб олишнинг нечта усули мавжуд?**
+- A) 2
+- B) 3 ✓
+- C) 4
+- D) 5
+
+---
+
+
+### Илова 3. Мотивацион анкета (Ликерт шкаласи)
+
+**Йўриқнома:** Ҳар бир гапга нисбатан ўз муносабатингизни 1 дан 5 гача баллар билан ифодаланг:
+1 – Мутлақо қўшилмайман; 2 – Қўшилмайман; 3 – Аниқ эмас; 4 – Қўшиламан; 5 – Тўлиқ қўшиламан.
+
+**A. Касбий ўсишга мотивация:**
+
+| № | Гап | 1 | 2 | 3 | 4 | 5 |
+|---|-----|---|---|---|---|---|
+| 1 | Мен ўз методик маҳоратимни доимий ошириб боришга интиламан | ☐ | ☐ | ☐ | ☐ | ☐ |
+| 2 | Замонавий ўқитиш усулларини ўрганиш мен учун муҳим | ☐ | ☐ | ☐ | ☐ | ☐ |
+| 3 | Мен юқори малакали ўқитувчи бўлишни мақсад қилганман | ☐ | ☐ | ☐ | ☐ | ☐ |
+| 4 | Касбий конференцияларда иштирок этиш мен учун қизиқарли | ☐ | ☐ | ☐ | ☐ | ☐ |
+| 5 | Мен ўз тажрибамни ҳамкасбларим билан бўлишишга тайёрман | ☐ | ☐ | ☐ | ☐ | ☐ |
+
+**B. Янги технологияларга қизиқиш:**
+
+| № | Гап | 1 | 2 | 3 | 4 | 5 |
+|---|-----|---|---|---|---|---|
+| 6 | Янги дастурий воситаларни ўрганиш мен учун ёқимли | ☐ | ☐ | ☐ | ☐ | ☐ |
+| 7 | Мен технологик янгиликларни кузатиб бораман | ☐ | ☐ | ☐ | ☐ | ☐ |
+| 8 | Электрон ресурслар яратишга қизиқаман | ☐ | ☐ | ☐ | ☐ | ☐ |
+| 9 | Онлайн курсларда иштирок этиш мен учун фойдали | ☐ | ☐ | ☐ | ☐ | ☐ |
+| 10 | Мен дарсларимда замонавий технологиялар қўллашга интиламан | ☐ | ☐ | ☐ | ☐ | ☐ |
+
+**C. Ижодий фаолликка интилиш:**
+
+| № | Гап | 1 | 2 | 3 | 4 | 5 |
+|---|-----|---|---|---|---|---|
+| 11 | Мен дарс ўтишнинг янги усулларини излайман | ☐ | ☐ | ☐ | ☐ | ☐ |
+| 12 | Мавжуд воситалардан ностандарт фойдаланишга мойилман | ☐ | ☐ | ☐ | ☐ | ☐ |
+| 13 | Ўз электрон ресурсларимни яратишни хоҳлайман | ☐ | ☐ | ☐ | ☐ | ☐ |
+| 14 | Инновацион ғоялар мени рағбатлантиради | ☐ | ☐ | ☐ | ☐ | ☐ |
+| 15 | Мен ижодий лойиҳаларда иштирок этишни хоҳлайман | ☐ | ☐ | ☐ | ☐ | ☐ |
+
+**D. Мустақил ўрганишга тайёрлик:**
+
+| № | Гап | 1 | 2 | 3 | 4 | 5 |
+|---|-----|---|---|---|---|---|
+| 16 | Мен янги нарсаларни мустақил ўргана оламан | ☐ | ☐ | ☐ | ☐ | ☐ |
+| 17 | Онлайн видеодарслар орқали ўрганиш мен учун қулай | ☐ | ☐ | ☐ | ☐ | ☐ |
+| 18 | Мен ўрганиш вақтимни мустақил режалаштира оламан | ☐ | ☐ | ☐ | ☐ | ☐ |
+| 19 | Мустақил ишлаш мен учун қийинчилик эмас | ☐ | ☐ | ☐ | ☐ | ☐ |
+| 20 | Мен ўз ўрганишим натижаларини объектив баҳолай оламан | ☐ | ☐ | ☐ | ☐ | ☐ |
+
+---
+
+
+### Илова 4. Амалий топшириқлар баҳолаш рубрикаси
+
+**Вазифа 1: PowerPoint да замонавий тақдимот яратиш (максимал 40 балл)**
+
+| Мезон | Юқори (9-10) | Ўрта (6-8) | Паст (3-5) | Жуда паст (0-2) |
+|-------|-------------|-----------|-----------|----------------|
+| Дизайн сифати | Замонавий, профессионал | Яхши, лекин камчиликлар бор | Оддий, стандарт | Сифатсиз |
+| Инфографика | Ижодий, тушунарли | Мавжуд, стандарт | Содда | Мавжуд эмас |
+| Анимация/3D | Самарали қўлланган | Қисман қўлланган | Минимал | Йўқ |
+| Мазмуний тўлиқлик | Тўлиқ, мантиқий | Етарли | Тўлиқ эмас | Камчилик кўп |
+
+**Вазифа 2: iSpring ёрдамида тест яратиш (максимал 30 балл)**
+
+| Мезон | Юқори (8-10) | Ўрта (5-7) | Паст (2-4) | Жуда паст (0-1) |
+|-------|-------------|-----------|-----------|----------------|
+| Савол турлари хилма-хиллиги | 4+ тур | 3 тур | 2 тур | 1 тур |
+| Саволлар сифати | Юқори, таҳлилий | Ўрта | Паст, факт | Сифатсиз |
+| Дизайн ва созламалар | Тўлиқ | Асосий | Минимал | Камчилик |
+
+**Вазифа 3: Видеодарс сценарийси (максимал 30 балл)**
+
+| Мезон | Юқори (8-10) | Ўрта (5-7) | Паст (2-4) | Жуда паст (0-1) |
+|-------|-------------|-----------|-----------|----------------|
+| Тузилма (кириш, асосий, якун) | Мукаммал | Мавжуд | Тўлиқ эмас | Йўқ |
+| Методик асосланганлик | Юқори | Ўрта | Паст | Йўқ |
+| Интерактивлик элементлари | 3+ элемент | 2 элемент | 1 элемент | Йўқ |
+
+---
+
+### Илова 5. Онлайн таълим платформаси скриншотлари
+
+**5.1. Платформанинг бош саҳифаси**
+- Слоган: "Онлайн ўқув платформаси"
+- Таълим мақсади: "Дарс ўтиш жараёнида замонавий ахборот технологияларидан кенг фойдаланишни ўрганинг ва СЕРТИФИКАТГА эга бўлинг"
+- Учта устунлик: Power-Point, Замонавий устоз, Вақтингизни теланг
+
+**5.2. Дарслар саҳифаси**
+- 9 та дарс карточкалари
+- Ҳар бир карточкада: дарс рақами, номи, "Бошлаш" тугмаси
+- Прогресс кўрсаткичи
+
+**5.3. Видео плеер**
+- Видео ойнаси
+- Бошқарув тугмалари (play, pause, +5/-5 сония, овоз, тўлиқ экран)
+- Прогресс бар (тест маркерлари билан)
+- Вақт кўрсаткичи
+
+**5.4. Интерактив тест (видео ичида)**
+- Савол матни
+- 4 та жавоб вариантлари (A, B, C, D)
+- "OK" тасдиқлаш тугмаси
+- Фон: яримшаффоф оверлей
+
+**5.5. Якуний тест**
+- Савол ва жавоб варитантлари
+- Навигация тугмалари (Олдинги / Кейинги)
+- Саволлар рақамлари панели
+- Таймер (қолган вақт)
+- "Тугатиш" тугмаси
+
+**5.6. Натижалар саҳифаси**
+- "Тест яқунланди!" хабари
+- Тўғри жавоблар сони
+- Фоизли натижа
+- Сертификат олиш тугмаси (86%+ натижада)
+
+**5.7. Сертификат намунаси**
+- Фон дизайни
+- Фойдаланувчи исми (бош ҳарфларда)
+- Берилган сана
+- QR-код (текшириш учун)
+
+---
+
+### Илова 6. Тажриба-синов натижалари графиклари
+
+**6.1. Когнитив компонент динамикаси**
+
+```
+Балл
+100 |
+ 90 |                          ┌──── ТГ сўнги: 79,6
+ 80 |                     ╱────┘
+ 70 |                ╱────         ┌──── НГ сўнги: 67,2
+ 60 |──── ТГ олди: 57,8──         │
+ 50 |──── НГ олди: 58,1──────────┘
+ 40 |
+    └─────────────────────────────────
+       Олди                    Сўнги
+```
+
+**6.2. Интеграл баҳо қиёсий диаграмма**
+
+```
+ТГ:  ████████████████████████████████████████ 82,6
+НГ:  ██████████████████████████████████ 66,2
+     0    10    20    30    40    50    60    70    80    90   100
+```
+
+**6.3. Даражалар бўйича тақсимот (якуний)**
+
+```
+         ТГ                    НГ
+Юқори:   ████████ 35,4%       ███ 13,0%
+Ўрта:    ██████████ 52,1%     █████████ 47,8%
+Паст:    ██ 10,4%             ██████ 32,6%
+Ж.паст:  █ 2,1%              █ 6,5%
+```
+
+---
+
+### Илова 7. Жорий этиш далолатномаси намунаси
+
+**ДАЛОЛАТНОМА**
+
+"Бўлажак информатика ўқитувчиларини методик тайёргарлигини ривожлантириш технологиялари" мавзусидаги PhD диссертация тадқиқоти доирасида ишлаб чиқилган онлайн таълим платформаси ва методик таъминот _________________ (олий таълим муассасаси номи) "Информатика ўқитиш методикаси" кафедрасида 20__-20__ ўқув йилида жорий этилганлигини тасдиқлаймиз.
+
+Жорий этилган материаллар:
+1. Онлайн таълим платформаси (9 та видеодарс, интерактив тестлар);
+2. Методик тайёргарликни ривожлантириш модели;
+3. Методик тавсиялар.
+
+Жорий этиш натижалари:
+- Платформадан ___ нафар талаба фойдаланди;
+- Ўртача натижа ___% ни ташкил этди;
+- ___ нафар талаба сертификат олди.
+
+Кафедра мудири: _______________
+Сана: "___" _____________ 20___ йил
+
+---
+
+*Диссертация иши якунланди.*
+
