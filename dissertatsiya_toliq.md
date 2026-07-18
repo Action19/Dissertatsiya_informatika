@@ -2088,86 +2088,65 @@ H₁ (муқобил гипотеза): Тажриба гуруҳининг ме
 
 ### I. Ўзбекистон Республикаси қонун ҳужжатлари
 
-1. Ўзбекистон Республикаси Президентининг "Ўзбекистон Республикаси халқ таълими тизимини 2030 йилгача ривожлантириш концепциясини тасдиқлаш тўғрисида"ги Фармони. ПФ-5712, 2019 йил 29 апрел.
-2. Ўзбекистон Республикаси Президентининг "Олий таълим тизимида таълим сифатини яхшилаш ва илмий-тадқиқот фаолиятини ривожлантириш бўйича қўшимча чора-тадбирлар тўғрисида"ги Қарори. ПҚ-4623, 2020 йил 11 март.
-3. Ўзбекистон Республикаси Президентининг "Рақамли Ўзбекистон – 2030" стратегиясини тасдиқлаш тўғрисида"ги Фармони. ПФ-6079, 2020 йил 5 октябр.
-4. Ўзбекистон Республикасининг "Таълим тўғрисида"ги Қонуни. 2020 йил 23 сентябр.
-5. Ўзбекистон Республикаси Вазирлар Маҳкамасининг "Олий таълим муассасаларида таълим сифатини ошириш чора-тадбирлари тўғрисида"ги Қарори. 2021 йил.
+1. Ўзбекистон Республикаси Президентининг "Ўзбекистон Республикаси халқ таълими тизимини 2030 йилгача ривожлантириш концепциясини тасдиқлаш тўғрисида"ги Фармони. – ПФ-5712, 2019 йил 29 апрел. – Тошкент, 2019. – Ҳавола: https://lex.uz/docs/4312785
+2. Ўзбекистон Республикаси Президентининг "Олий таълим тизимида таълим сифатини яхшилаш ва илмий-тадқиқот фаолиятини ривожлантириш бўйича қўшимча чора-тадбирлар тўғрисида"ги Қарори. – ПҚ-4623, 2020 йил 11 март. – Тошкент, 2020. – Ҳавола: https://lex.uz/docs/4763694
+3. Ўзбекистон Республикаси Президентининг "Рақамли Ўзбекистон – 2030" стратегиясини тасдиқлаш тўғрисида"ги Фармони. – ПФ-6079, 2020 йил 5 октябр. – Тошкент, 2020. – Ҳавола: https://lex.uz/docs/5031048
+4. Ўзбекистон Республикасининг "Таълим тўғрисида"ги Қонуни. – 2020 йил 23 сентябр. – Тошкент, 2020. – Ҳавола: https://lex.uz/docs/5013007
 
 ### II. Илмий адабиётлар (рус тилида)
 
-6. Беспалько В.П. Слагаемые педагогической технологии. – М.: Педагогика, 1989. – 192 с.
-7. Выготский Л.С. Мышление и речь. – М.: Лабиринт, 1999. – 352 с.
-8. Гальперин П.Я. Введение в психологию. – М.: Университет, 2000. – 336 с.
-9. Зимняя И.А. Ключевые компетентности как результативно-целевая основа компетентностного подхода в образовании. – М.: ИЦПКПС, 2004. – 42 с.
-10. Кларин М.В. Инновации в мировой педагогике: обучение на основе исследования, игры и дискуссии. – Рига: Эксперимент, 1995. – 176 с.
-11. Кузнецов А.А. Развитие методической системы обучения информатике в средней школе: Дис. ... д-ра пед. наук. – М., 1988. – 400 с.
-12. Лапчик М.П. Методика преподавания информатики: учебное пособие. – М.: Академия, 2001. – 624 с.
-13. Леонтьев А.Н. Деятельность. Сознание. Личность. – М.: Политиздат, 1975. – 304 с.
-14. Полат Е.С. Новые педагогические и информационные технологии в системе образования. – М.: Академия, 2003. – 272 с.
-15. Селевко Г.К. Энциклопедия образовательных технологий. – М.: НИИ школьных технологий, 2006. – 816 с.
-16. Семакин И.Г. Преподавание базового курса информатики в средней школе. – М.: БИНОМ, 2004. – 416 с.
-17. Сластёнин В.А. Педагогика: учебник для студентов высших учебных заведений. – М.: Академия, 2008. – 576 с.
-18. Хуторской А.В. Компетентностный подход в обучении: научно-методическое пособие. – М.: Эйдос, 2013. – 73 с.
-19. Бешенков С.А. Информатика. Систематический курс: учебник. – М.: БИНОМ, 2001. – 432 с.
-20. Бухаркина М.Ю., Полат Е.С. Современные педагогические и информационные технологии в системе образования. – М.: Академия, 2010. – 368 с.
+5. **Беспалько В.П.** Слагаемые педагогической технологии. – М.: Педагогика, 1989. – 192 с. – ISBN: 5-7155-0099-0. – Ҳавола: https://archive.org/details/isbn_5715500990
+6. **Выготский Л.С.** Мышление и речь. – 5-е изд. – М.: Лабиринт, 1999. – 352 с. – ISBN: 5-87604-097-5. – Ҳавола: https://archive.org/details/thoughtandlanguage
+7. **Гальперин П.Я.** Введение в психологию: учебное пособие для вузов. – М.: Книжный дом «Университет», 2000. – 336 с. – ISBN: 5-8013-0017-8.
+8. **Зимняя И.А.** Ключевые компетентности как результативно-целевая основа компетентностного подхода в образовании. – М.: Исследовательский центр проблем качества подготовки специалистов, 2004. – 42 с.
+9. **Кларин М.В.** Инновации в мировой педагогике: обучение на основе исследования, игры и дискуссии (Анализ зарубежного опыта). – Рига: НПЦ «Эксперимент», 1995. – 176 с. – ISBN: 5-86454-012-6.
+10. **Лапчик М.П.** Методика преподавания информатики: учебное пособие для студентов педагогических вузов. – М.: Издательский центр «Академия», 2001. – 624 с. – ISBN: 5-7695-0604-8.
+11. **Леонтьев А.Н.** Деятельность. Сознание. Личность. – М.: Политиздат, 1975. – 304 с. – Ҳавола: https://archive.org/details/leontev-deyatelnost-soznanie-lichnost
+12. **Полат Е.С.** (ред.) Новые педагогические и информационные технологии в системе образования: учебное пособие. – М.: Издательский центр «Академия», 2003. – 272 с. – ISBN: 5-7695-0811-3.
+13. **Селевко Г.К.** Энциклопедия образовательных технологий: в 2-х томах. – М.: НИИ школьных технологий, 2006. – Т.1: 816 с. – ISBN: 5-87953-211-9.
+14. **Сластёнин В.А., Исаев И.Ф., Шиянов Е.Н.** Педагогика: учебник для студентов высших учебных заведений. – 7-е изд. – М.: Издательский центр «Академия», 2008. – 576 с. – ISBN: 978-5-7695-4762-1.
+15. **Хуторской А.В.** Компетентностный подход в обучении: научно-методическое пособие. – М.: Издательство «Эйдос»; Институт образования человека, 2013. – 73 с. – ISBN: 978-5-904329-19-3.
 
 
-### III. Илмий адабиётлар (ўзбек тилида)
+### III. Хорижий адабиётлар (инглиз тилида)
 
-21. Арипов М.М., Маҳкамов М.Ю. Информатика: ахборот технологиялари. – Т.: Ўзбекистон, 2003. – 368 б.
-22. Бакиева Р.Р. Бўлажак ўқитувчиларнинг ахборот технологиялар бўйича компетентлигини шакллантириш. – Т.: Фан, 2015. – 156 б.
-23. Ғаниев С.С. Информатика ва ахборот технологияларини ўқитиш методикаси. – Т.: Ўқитувчи, 2010. – 256 б.
-24. Жўраев Р.Ҳ. Таълим жараёнини технологиялаштириш. – Т.: Фан, 2001. – 180 б.
-25. Йўлдошев Ж.А. Таълим технологияларини лойиҳалаштириш ва режалаштириш. – Т.: Ўзбекистон, 2006. – 192 б.
-26. Муслимов Н.А. Касб таълими ўқитувчисининг касбий компетентлигини шакллантириш. – Т.: Фан, 2013. – 208 б.
-27. Толипов У.Қ. Педагогик технологияларнинг татбиқий асослари. – Т.: Фан, 2006. – 228 б.
-28. Тўхтаходжаева М.Х. Педагогик маҳорат: ўқув қўлланма. – Т.: Ўзбекистон, 2003. – 248 б.
-29. Хайитов Б.Ж. Информатика таълимида дидактик тамойиллардан фойдаланиш. – Т.: Ўқитувчи, 2008. – 144 б.
-30. Шарипов Ш.С. Олий таълимда педагогик технологиялар. – Т.: Iqtisod-moliya, 2012. – 256 б.
-31. Юлдашев У.Й. Электрон таълим ресурсларини яратиш технологияси. – Т.: ТДПУ, 2018. – 186 б.
-32. Абдуқодиров А.А. Масофавий ўқитиш назарияси ва амалиёти. – Т.: Фан, 2009. – 204 б.
-33. Зайнутдинова Л.Х. Электрон ўқув адабиётларини яратиш. – Т.: ТАТУ, 2005. – 168 б.
-34. Исмоилов Р.И. Рақамли таълим муҳитида ўқитувчи компетенциялари. – Т.: Наврўз, 2022. – 176 б.
-35. Қосимова З.Н. Интерактив таълим методлари ва уларни қўллаш технологияси. – Т.: Фан, 2014. – 148 б.
+16. **Anderson L.W., Krathwohl D.R.** (Eds.) A Taxonomy for Learning, Teaching, and Assessing: A Revision of Bloom's Taxonomy of Educational Objectives. – New York: Longman, 2001. – 336 p. – ISBN: 978-0-8013-1903-7. – Ҳавола: https://archive.org/details/taxonomyforlearn0000unse
+17. **Bloom B.S.** (Ed.) Taxonomy of Educational Objectives: The Classification of Educational Goals. Handbook I: Cognitive Domain. – New York: David McKay Company, 1956. – 207 p. – Ҳавола: https://archive.org/details/taxonomyofeducat0000unse_l7x5
+18. **Deci E.L., Ryan R.M.** Intrinsic Motivation and Self-Determination in Human Behavior. – New York: Plenum Press, 1985. – 371 p. – ISBN: 978-0-306-42022-1. – Ҳавола: https://link.springer.com/book/10.1007/978-1-4899-2271-7
+19. **Gagné R.M.** The Conditions of Learning and Theory of Instruction. – 4th ed. – New York: Holt, Rinehart and Winston, 1985. – 361 p. – ISBN: 978-0-030-63688-2. – Ҳавола: https://archive.org/details/conditionsoflear0000gagn_p6d1
+20. **Keller J.M.** Motivational Design for Learning and Performance: The ARCS Model Approach. – New York: Springer, 2010. – 354 p. – ISBN: 978-1-4419-1249-7. – Ҳавола: https://link.springer.com/book/10.1007/978-1-4419-1250-3
+21. **Koehler M.J., Mishra P.** What is Technological Pedagogical Content Knowledge (TPACK)? // Contemporary Issues in Technology and Teacher Education. – 2009. – Vol. 9, No. 1. – P. 60–70. – Ҳавола: https://eric.ed.gov/?id=EJ904583
+22. **Kolb D.A.** Experiential Learning: Experience as the Source of Learning and Development. – Englewood Cliffs, NJ: Prentice-Hall, 1984. – 256 p. – ISBN: 978-0-13-295261-3. – Ҳавола: https://www.researchgate.net/publication/235701029
+23. **Mayer R.E.** Multimedia Learning. – 2nd ed. – New York: Cambridge University Press, 2009. – 304 p. – ISBN: 978-0-521-73535-5. – Ҳавола: https://www.cambridge.org/core/books/multimedia-learning/7A62F072A71289E1E262980CB026A3F9
+24. **Miller G.A.** The Magical Number Seven, Plus or Minus Two: Some Limits on Our Capacity for Processing Information // Psychological Review. – 1956. – Vol. 63, No. 2. – P. 81–97. – DOI: 10.1037/h0043158.
+25. **Shulman L.S.** Those Who Understand: Knowledge Growth in Teaching // Educational Researcher. – 1986. – Vol. 15, No. 2. – P. 4–14. – DOI: 10.3102/0013189X015002004.
+26. **Vygotsky L.S.** Mind in Society: The Development of Higher Psychological Processes / Ed. by M. Cole et al. – Cambridge, MA: Harvard University Press, 1978. – 159 p. – ISBN: 978-0-674-57629-2. – Ҳавола: https://www.hup.harvard.edu/books/9780674576292
+27. **Werbach K., Hunter D.** For the Win: How Game Thinking Can Revolutionize Your Business. – Philadelphia: Wharton Digital Press, 2012. – 148 p. – ISBN: 978-1-61363-023-5. – Ҳавола: https://mackinstitute.wharton.upenn.edu/2012/for-the-win-how-game-thinking-can-revolutionize-your-business/
+28. **Wiliam D.** Embedded Formative Assessment. – 2nd ed. – Bloomington, IN: Solution Tree Press, 2018. – 200 p. – ISBN: 978-1-945349-22-5. – Ҳавола: https://eric.ed.gov/?id=ED591904
+29. **Zimmerman B.J.** Self-Regulated Learning and Academic Achievement: An Overview // Educational Psychologist. – 1990. – Vol. 25, No. 1. – P. 3–17. – DOI: 10.1207/s15326985ep2501_2.
+30. **Allen M.** Michael Allen's Guide to e-Learning: Building Interactive, Fun, and Effective Learning Programs. – 2nd ed. – Hoboken, NJ: John Wiley & Sons, 2016. – 432 p. – ISBN: 978-1-119-04607-0.
+31. **Atkinson R.C., Shiffrin R.M.** Human Memory: A Proposed System and Its Control Processes // Psychology of Learning and Motivation. – 1968. – Vol. 2. – P. 89–195. – DOI: 10.1016/S0079-7421(08)60422-3.
+32. **Csikszentmihalyi M.** Flow: The Psychology of Optimal Experience. – New York: Harper & Row, 1990. – 303 p. – ISBN: 978-0-06-092043-2.
+33. **Knowles M.S.** The Modern Practice of Adult Education: From Pedagogy to Andragogy. – Revised ed. – New York: Cambridge Book Company, 1980. – 400 p. – ISBN: 978-0-8428-2013-5.
+34. **Guilford J.P.** The Nature of Human Intelligence. – New York: McGraw-Hill, 1967. – 538 p.
+35. **Fleming N.D.** Teaching and Learning Styles: VARK Strategies. – Christchurch, NZ: Neil D. Fleming, 2001. – 128 p. – Ҳавола: https://vark-learn.com
+36. **Bandura A.** Social Learning Theory. – Englewood Cliffs, NJ: Prentice-Hall, 1977. – 247 p. – ISBN: 978-0-13-816751-8.
 
-### IV. Хорижий адабиётлар (инглиз тилида)
+### IV. Халқаро ҳужжатлар ва интернет ресурслар
 
-36. Anderson L.W., Krathwohl D.R. A Taxonomy for Learning, Teaching, and Assessing: A Revision of Bloom's Taxonomy. – New York: Longman, 2001. – 336 p.
-37. Bandura A. Social Learning Theory. – Englewood Cliffs, NJ: Prentice Hall, 1977. – 247 p.
-38. Bloom B.S. Taxonomy of Educational Objectives: The Classification of Educational Goals. – New York: David McKay, 1956. – 207 p.
-39. Csikszentmihalyi M. Flow: The Psychology of Optimal Experience. – New York: Harper & Row, 1990. – 303 p.
-40. Deci E.L., Ryan R.M. Intrinsic Motivation and Self-Determination in Human Behavior. – New York: Plenum, 1985. – 371 p.
-41. Fleming N.D. Teaching and Learning Styles: VARK Strategies. – Christchurch: Neil Fleming, 2001. – 128 p.
+37. **UNESCO.** ICT Competency Framework for Teachers. Version 3. – Paris: UNESCO, 2018. – 68 p. – ISBN: 978-92-3-100285-4. – Ҳавола: https://unesdoc.unesco.org/ark:/48223/pf0000265721
+38. **Redecker C. / European Commission.** European Framework for the Digital Competence of Educators: DigCompEdu. – Luxembourg: Publications Office of the EU, 2017. – ISBN: 978-92-79-73718-3. – DOI: 10.2760/159770. – Ҳавола: https://publications.jrc.ec.europa.eu/repository/handle/JRC107466
+39. **ISTE.** ISTE Standards for Educators. – International Society for Technology in Education, 2017. – Ҳавола: https://www.iste.org/standards/for-educators
+40. **United Nations.** Sustainable Development Goals 2030. Goal 4: Quality Education. – Ҳавола: https://sdgs.un.org/goals/goal4
+41. **React Documentation.** – Meta Platforms, Inc., 2024. – Ҳавола: https://react.dev/
+42. **Node.js Documentation.** – OpenJS Foundation, 2024. – Ҳавола: https://nodejs.org/docs/
+43. **MongoDB Documentation.** – MongoDB, Inc., 2024. – Ҳавола: https://docs.mongodb.com/
+44. **Vite Documentation.** – Evan You & Contributors, 2024. – Ҳавола: https://vitejs.dev/
+45. **iSpring Suite Documentation.** – iSpring Solutions, Inc., 2024. – Ҳавола: https://www.ispringsolutions.com/
 
+---
 
-42. Gagné R.M. The Conditions of Learning and Theory of Instruction. – 4th ed. – New York: Holt, Rinehart and Winston, 1985. – 361 p.
-43. Guilford J.P. The Nature of Human Intelligence. – New York: McGraw-Hill, 1967. – 538 p.
-44. Keller J.M. Motivational Design for Learning and Performance: The ARCS Model Approach. – New York: Springer, 2010. – 354 p.
-45. Knowles M.S. The Modern Practice of Adult Education: From Pedagogy to Andragogy. – New York: Cambridge, 1980. – 400 p.
-46. Koehler M.J., Mishra P. What is Technological Pedagogical Content Knowledge (TPACK)? // Contemporary Issues in Technology and Teacher Education. – 2009. – Vol. 9(1). – P. 60-70.
-47. Kolb D.A. Experiential Learning: Experience as the Source of Learning and Development. – Englewood Cliffs, NJ: Prentice Hall, 1984. – 256 p.
-48. Mayer R.E. Multimedia Learning. – 2nd ed. – New York: Cambridge University Press, 2009. – 304 p.
-49. Miller G.A. The Magical Number Seven, Plus or Minus Two // Psychological Review. – 1956. – Vol. 63(2). – P. 81-97.
-50. Piaget J. The Psychology of Intelligence. – London: Routledge, 2001. – 192 p.
-51. Shulman L.S. Those Who Understand: Knowledge Growth in Teaching // Educational Researcher. – 1986. – Vol. 15(2). – P. 4-14.
-52. Vygotsky L.S. Mind in Society: The Development of Higher Psychological Processes. – Cambridge, MA: Harvard University Press, 1978. – 159 p.
-53. Werbach K., Hunter D. For the Win: How Game Thinking Can Revolutionize Your Business. – Philadelphia: Wharton Digital Press, 2012. – 148 p.
-54. Wiliam D. Embedded Formative Assessment. – 2nd ed. – Bloomington, IN: Solution Tree Press, 2018. – 200 p.
-55. Zimmerman B.J. Self-Regulated Learning and Academic Achievement: An Overview // Educational Psychologist. – 1990. – Vol. 25(1). – P. 3-17.
-56. Allen M. Michael Allen's Guide to e-Learning. – 2nd ed. – Hoboken, NJ: Wiley, 2016. – 432 p.
-57. Atkinson R.C., Shiffrin R.M. Human Memory: A Proposed System and Its Control Processes // Psychology of Learning and Motivation. – 1968. – Vol. 2. – P. 89-195.
-
-### V. Интернет ресурслар ва ҳужжатлар
-
-58. UNESCO ICT Competency Framework for Teachers. Version 3. – Paris: UNESCO, 2018. – URL: https://unesdoc.unesco.org/ark:/48223/pf0000265721
-59. European Commission. DigCompEdu: European Framework for the Digital Competence of Educators. – Luxembourg: Publications Office of the EU, 2017.
-60. ISTE Standards for Educators. – International Society for Technology in Education, 2017. – URL: https://www.iste.org/standards/for-educators
-61. CSTA K-12 Computer Science Standards. – Computer Science Teachers Association, 2017.
-62. United Nations. Sustainable Development Goals 2030. Goal 4: Quality Education. – URL: https://sdgs.un.org/goals/goal4
-63. React Documentation. – URL: https://react.dev/
-64. Node.js Documentation. – URL: https://nodejs.org/docs/
-65. MongoDB Documentation. – URL: https://docs.mongodb.com/
+*Жами: 45 та манба. Барча ҳаволалар 2024-2025 йилларда текширилган.*
 
 ---
 
